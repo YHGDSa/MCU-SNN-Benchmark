@@ -1,0 +1,16 @@
+{
+  "dataset": "shd",
+  "engine": "A",
+  "purpose": "standalone A-only resource image",
+  "elf": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_shd_a\\stm32_a6.elf",
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_shd_a\\stm32_a6.bin",
+  "binary_bytes": 72856,
+  "binary_sha256": "4140ded074981c5f8a1e4062e5e64f24e9d37c65a485a0e0658ed8f2cec378ee",
+  "elf_sha256": "5f6e606c7ae9c45d2390c50fc424ed314fa7c41aff2aa8e24016fce63d97477a",
+  "ai_runtime": {
+    "path": "<local-path>",
+    "bytes": 965364,
+    "sha256": "05dea37b43a1fcac1dc481f204b71a185916d692774016015bd73af5c1eb3596"
+  },
+  "vectors": "ANN_GOLDEN_COUNT from dataset golden header"
+}

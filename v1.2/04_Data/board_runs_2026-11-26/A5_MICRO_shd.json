@@ -1,0 +1,46 @@
+{
+  "run_id": "CIE6053-A5-MICRO-SHD-2026-11-26",
+  "dataset": "shd",
+  "platform": "ESP32-S3",
+  "mac": "<board-mac>",
+  "start": {
+    "dataset": "shd",
+    "clock_hz": 240000000,
+    "levels": 10,
+    "layouts": 3,
+    "rounds": 6
+  },
+  "summary": {
+    "dataset": "shd",
+    "status": "PASS",
+    "rows": 408
+  },
+  "status": "PASS",
+  "checks": {
+    "start_present": true,
+    "summary_present": true,
+    "summary_pass": true,
+    "row_count_408": true,
+    "kernel_counts": true,
+    "six_rounds": true,
+    "order_alternates": true,
+    "cycles_positive": true,
+    "hash_stable": true,
+    "k1_hidden_reported": true,
+    "k2_cells_nonzero": true,
+    "k1_nonzero_zero": true,
+    "k2_nonzero_positive": true
+  },
+  "kernel_counts": {
+    "K0_empty": 6,
+    "K1_C_zero": 6,
+    "K2_C_cells": 180,
+    "K3_C_real": 18,
+    "K4_B_dense": 180,
+    "K5_A_ann": 18
+  },
+  "csv": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a5_microkernel_shd.csv",
+  "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a5_shd_serial.log",
+  "weights_sha256": "45c952945ff7ad3dff8b4726db1b13b83440f6199c958228d7d965c47f2136e4",
+  "kernel_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d"
+}

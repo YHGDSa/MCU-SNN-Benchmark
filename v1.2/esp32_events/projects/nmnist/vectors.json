@@ -1,0 +1,249 @@
+{
+  "target": "ESP32-S3",
+  "dataset": "nmnist",
+  "clock_hz": 240000000,
+  "data": {
+    "dataset": "nmnist",
+    "split": "test",
+    "samples": 10000,
+    "raw_events": 42036067,
+    "steps": 25,
+    "window_seconds": 0.35,
+    "channels": 2312,
+    "classes": 10,
+    "last_event_seconds": 0.33604,
+    "source_md5": "69ca8762b2fe404d9b9bad1103e97832",
+    "representation": "Binary time/channel cell occupancy, packed little-endian within each byte"
+  },
+  "selection": "Seed 42, equal sample count per class; identical to STM32 benchmark",
+  "input_semantics": "Binary event-raster occupancy; input_ones/(T*channels), not raw event count",
+  "firmware_selftest": {
+    "serial": "UART0, 115200 8N1",
+    "repeat_command": "R",
+    "cases": [
+      {
+        "name": "nmnist-00",
+        "hash": 523391966,
+        "input_spike_rate": 0.04903114186851211,
+        "zero_bits": 54966,
+        "test_index": 87,
+        "label": 0,
+        "snn_prediction": 0,
+        "input_ones": 2834,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-01",
+        "hash": 1670723901,
+        "input_spike_rate": 0.05683391003460208,
+        "zero_bits": 54515,
+        "test_index": 758,
+        "label": 0,
+        "snn_prediction": 0,
+        "input_ones": 3285,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-02",
+        "hash": 4127369137,
+        "input_spike_rate": 0.022145328719723183,
+        "zero_bits": 56520,
+        "test_index": 1477,
+        "label": 1,
+        "snn_prediction": 1,
+        "input_ones": 1280,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-03",
+        "hash": 2975186389,
+        "input_spike_rate": 0.021089965397923877,
+        "zero_bits": 56581,
+        "test_index": 1471,
+        "label": 1,
+        "snn_prediction": 1,
+        "input_ones": 1219,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-04",
+        "hash": 1617868330,
+        "input_spike_rate": 0.04214532871972319,
+        "zero_bits": 55364,
+        "test_index": 2834,
+        "label": 2,
+        "snn_prediction": 2,
+        "input_ones": 2436,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-05",
+        "hash": 1638622643,
+        "input_spike_rate": 0.0535121107266436,
+        "zero_bits": 54707,
+        "test_index": 2203,
+        "label": 2,
+        "snn_prediction": 2,
+        "input_ones": 3093,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-06",
+        "hash": 296006821,
+        "input_spike_rate": 0.05570934256055363,
+        "zero_bits": 54580,
+        "test_index": 3242,
+        "label": 3,
+        "snn_prediction": 3,
+        "input_ones": 3220,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-07",
+        "hash": 196331147,
+        "input_spike_rate": 0.05121107266435986,
+        "zero_bits": 54840,
+        "test_index": 3678,
+        "label": 3,
+        "snn_prediction": 3,
+        "input_ones": 2960,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-08",
+        "hash": 3456512511,
+        "input_spike_rate": 0.04607266435986159,
+        "zero_bits": 55137,
+        "test_index": 4878,
+        "label": 4,
+        "snn_prediction": 4,
+        "input_ones": 2663,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-09",
+        "hash": 3106177320,
+        "input_spike_rate": 0.036557093425605536,
+        "zero_bits": 55687,
+        "test_index": 4904,
+        "label": 4,
+        "snn_prediction": 4,
+        "input_ones": 2113,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-10",
+        "hash": 163231170,
+        "input_spike_rate": 0.043910034602076126,
+        "zero_bits": 55262,
+        "test_index": 5596,
+        "label": 5,
+        "snn_prediction": 5,
+        "input_ones": 2538,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-11",
+        "hash": 2944695951,
+        "input_spike_rate": 0.046211072664359865,
+        "zero_bits": 55129,
+        "test_index": 5839,
+        "label": 5,
+        "snn_prediction": 5,
+        "input_ones": 2671,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-12",
+        "hash": 2296172335,
+        "input_spike_rate": 0.04209342560553633,
+        "zero_bits": 55367,
+        "test_index": 6834,
+        "label": 6,
+        "snn_prediction": 6,
+        "input_ones": 2433,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-13",
+        "hash": 4170121940,
+        "input_spike_rate": 0.03875432525951557,
+        "zero_bits": 55560,
+        "test_index": 6462,
+        "label": 6,
+        "snn_prediction": 6,
+        "input_ones": 2240,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-14",
+        "hash": 4064796023,
+        "input_spike_rate": 0.030709342560553632,
+        "zero_bits": 56025,
+        "test_index": 7369,
+        "label": 7,
+        "snn_prediction": 7,
+        "input_ones": 1775,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-15",
+        "hash": 2327015973,
+        "input_spike_rate": 0.035813148788927336,
+        "zero_bits": 55730,
+        "test_index": 7176,
+        "label": 7,
+        "snn_prediction": 7,
+        "input_ones": 2070,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-16",
+        "hash": 2337303489,
+        "input_spike_rate": 0.04679930795847751,
+        "zero_bits": 55095,
+        "test_index": 8644,
+        "label": 8,
+        "snn_prediction": 8,
+        "input_ones": 2705,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-17",
+        "hash": 1928893358,
+        "input_spike_rate": 0.057439446366782006,
+        "zero_bits": 54480,
+        "test_index": 8777,
+        "label": 8,
+        "snn_prediction": 8,
+        "input_ones": 3320,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-18",
+        "hash": 3262148504,
+        "input_spike_rate": 0.03847750865051903,
+        "zero_bits": 55576,
+        "test_index": 9541,
+        "label": 9,
+        "snn_prediction": 9,
+        "input_ones": 2224,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "nmnist-19",
+        "hash": 2147529002,
+        "input_spike_rate": 0.04124567474048443,
+        "zero_bits": 55416,
+        "test_index": 9820,
+        "label": 9,
+        "snn_prediction": 9,
+        "input_ones": 2384,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      }
+    ]
+  },
+  "weights_sha256": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+  "kernel_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+  "golden_sha256": "318cebcaae37dee3bb252cf278724c9b1badfd61035c31ded794a9bbd0d1739f"
+}

@@ -1,0 +1,10 @@
+{
+  "dataset": "shd",
+  "engine": "B",
+  "purpose": "standalone resource image; one engine only",
+  "elf": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_shd_b\\stm32_a6.elf",
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_shd_b\\stm32_a6.bin",
+  "binary_bytes": 91696,
+  "binary_sha256": "ff9641c67a91cac37c7679b8861d411167c58e6fcbb8bc1860ca286e66474356",
+  "elf_sha256": "1b234fd996f2122b4d799313e9084f08ac85233d635bb2950ff6dc9d0704e280"
+}

@@ -1,0 +1,434 @@
+{
+  "report_id": "CIE6053-TIER2-RECOMPUTE-2026-11-27",
+  "generated_at": "2026-11-29T02:43:08.971766+00:00",
+  "root_locator": "command-line --root or script-derived project root",
+  "board_access": "NONE_FOR_THIS_RECOMPUTATION",
+  "status": "PASS",
+  "checks": {
+    "tier2_manifest": {
+      "status": "PASS",
+      "declared": 93,
+      "missing": [],
+      "mismatch": [],
+      "manifest_sha256": "bfae19709b62e74320531afda4123822b7fe19f18a1a4977f565868de4826a48"
+    },
+    "phase1_portable_index": {
+      "status": "PASS",
+      "project_entries": 480,
+      "external_entries": 21,
+      "checked": 480,
+      "unchecked_external": 21,
+      "external_env_set": false,
+      "missing": [],
+      "mismatch": [],
+      "note": "External Codex archives are optional; set CIE6053_CODEX_ROOT to recheck them."
+    },
+    "a2_cache_audit": {
+      "status": "PASS",
+      "mismatches": [],
+      "hygiene": {
+        "mnist": "STABLE",
+        "shd": "CACHE_CROSSTALK_SUSPECTED",
+        "nmnist": "STABLE"
+      },
+      "a2_status": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN",
+      "audit_sha256": "2ba21817026f1900ca12f30b6e226aec8a36ba1950971b60c65f82294eeef5fe"
+    },
+    "a4_bc_recomputation": {
+      "status": "PASS",
+      "row_status": "PASS",
+      "hygiene_status": "PASS",
+      "shd_conditional_asserted": true,
+      "datasets": {
+        "mnist": {
+          "hash_equal": true,
+          "expected_pass": true,
+          "bc_ratio_recomputed": true,
+          "medians_recomputed": true,
+          "a_source": true,
+          "timing_status": "PASS",
+          "embedded_audit_sha": true,
+          "ci_in_report": true,
+          "expected_timing_status": "PASS",
+          "hygiene": {
+            "4": {
+              "B": {
+                "max_range_pct": 0.04237371368489019,
+                "max_abs_order_diff_pct": 0.042382693245434075
+              },
+              "C": {
+                "max_range_pct": 0.06780045124138011,
+                "max_abs_order_diff_pct": 0.06777747452459625
+              },
+              "flag": "STABLE"
+            },
+            "8": {
+              "B": {
+                "max_range_pct": 0.02546892165362564,
+                "max_abs_order_diff_pct": 0.025471236018593132
+              },
+              "C": {
+                "max_range_pct": 0.04798870976233348,
+                "max_abs_order_diff_pct": 0.04800022710716934
+              },
+              "flag": "STABLE"
+            },
+            "16": {
+              "B": {
+                "max_range_pct": 0.013933323687186165,
+                "max_abs_order_diff_pct": 0.013934294442360256
+              },
+              "C": {
+                "max_range_pct": 0.03064823512544865,
+                "max_abs_order_diff_pct": 0.030643539273465005
+              },
+              "flag": "STABLE"
+            },
+            "25": {
+              "B": {
+                "max_range_pct": 0.00539625779291149,
+                "max_abs_order_diff_pct": 0.005396403394830855
+              },
+              "C": {
+                "max_range_pct": 0.02395005536387889,
+                "max_abs_order_diff_pct": 0.02394718768152498
+              },
+              "flag": "STABLE"
+            }
+          },
+          "C_over_B_ci95": {
+            "4": [
+              0.6694984383505445,
+              0.6769099284597474
+            ],
+            "8": [
+              0.6681053396723229,
+              0.6801603548054093
+            ],
+            "16": [
+              0.6666559831833183,
+              0.6795965012123707
+            ],
+            "25": [
+              0.6672304408963813,
+              0.6776192944468686
+            ]
+          }
+        },
+        "shd": {
+          "hash_equal": true,
+          "expected_pass": true,
+          "bc_ratio_recomputed": true,
+          "medians_recomputed": true,
+          "a_source": true,
+          "timing_status": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+          "embedded_audit_sha": true,
+          "ci_in_report": true,
+          "expected_timing_status": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+          "hygiene": {
+            "4": {
+              "B": {
+                "max_range_pct": 5.575835149279613,
+                "max_abs_order_diff_pct": 4.494745518236143
+              },
+              "C": {
+                "max_range_pct": 8.96486167881684,
+                "max_abs_order_diff_pct": 5.3606436372973825
+              },
+              "flag": "CONDITIONAL"
+            },
+            "8": {
+              "B": {
+                "max_range_pct": 2.3720626605871593,
+                "max_abs_order_diff_pct": 2.2262935233587124
+              },
+              "C": {
+                "max_range_pct": 4.192950421687554,
+                "max_abs_order_diff_pct": 3.2121669038630554
+              },
+              "flag": "CONDITIONAL"
+            },
+            "16": {
+              "B": {
+                "max_range_pct": 4.830617643348374,
+                "max_abs_order_diff_pct": 4.4765925497896
+              },
+              "C": {
+                "max_range_pct": 2.5537570116052297,
+                "max_abs_order_diff_pct": 2.239133514926749
+              },
+              "flag": "CONDITIONAL"
+            },
+            "25": {
+              "B": {
+                "max_range_pct": 2.067502520175501,
+                "max_abs_order_diff_pct": 2.0890986033117116
+              },
+              "C": {
+                "max_range_pct": 2.156802600232733,
+                "max_abs_order_diff_pct": 1.985171471846777
+              },
+              "flag": "CONDITIONAL"
+            }
+          },
+          "C_over_B_ci95": {
+            "4": [
+              0.6848012568563242,
+              0.8104892493925057
+            ],
+            "8": [
+              0.667863176876889,
+              0.7514986341230833
+            ],
+            "16": [
+              0.41814849808566423,
+              0.5333911627966488
+            ],
+            "25": [
+              0.2701861022155284,
+              0.34397114542556073
+            ]
+          }
+        },
+        "nmnist": {
+          "hash_equal": true,
+          "expected_pass": true,
+          "bc_ratio_recomputed": true,
+          "medians_recomputed": true,
+          "a_source": true,
+          "timing_status": "PASS",
+          "embedded_audit_sha": true,
+          "ci_in_report": true,
+          "expected_timing_status": "PASS",
+          "hygiene": {
+            "4": {
+              "B": {
+                "max_range_pct": 0.16815249034331314,
+                "max_abs_order_diff_pct": 0.16829398560726144
+              },
+              "C": {
+                "max_range_pct": 0.6682482344027393,
+                "max_abs_order_diff_pct": 0.468068913028437
+              },
+              "flag": "STABLE"
+            },
+            "8": {
+              "B": {
+                "max_range_pct": 0.0890036145233479,
+                "max_abs_order_diff_pct": 0.08896402392488863
+              },
+              "C": {
+                "max_range_pct": 0.04392553269962389,
+                "max_abs_order_diff_pct": 0.043915887555849555
+              },
+              "flag": "STABLE"
+            },
+            "16": {
+              "B": {
+                "max_range_pct": 0.04691376729895841,
+                "max_abs_order_diff_pct": 0.04692477438868954
+              },
+              "C": {
+                "max_range_pct": 0.032599995478405225,
+                "max_abs_order_diff_pct": 0.03260531014322143
+              },
+              "flag": "STABLE"
+            },
+            "25": {
+              "B": {
+                "max_range_pct": 0.02877924792878556,
+                "max_abs_order_diff_pct": 0.028775107299049876
+              },
+              "C": {
+                "max_range_pct": 0.03144982524890527,
+                "max_abs_order_diff_pct": 0.031454771484237386
+              },
+              "flag": "STABLE"
+            }
+          },
+          "C_over_B_ci95": {
+            "4": [
+              0.4162971371805511,
+              0.4643891649874209
+            ],
+            "8": [
+              0.4145343675453887,
+              0.45308524730720073
+            ],
+            "16": [
+              0.42225529976145254,
+              0.4639890344426908
+            ],
+            "25": [
+              0.3975431860445888,
+              0.42224983889288764
+            ]
+          }
+        }
+      }
+    },
+    "a4_a3_cache_audit": {
+      "status": "PASS",
+      "A4": {
+        "shd": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+        "mnist": "PASS",
+        "nmnist": "PASS"
+      },
+      "A3_full": {
+        "mnist": "CONDITIONAL_TIMING",
+        "shd": "CONDITIONAL_TIMING",
+        "nmnist": "CONDITIONAL_TIMING"
+      },
+      "A3_fine": {
+        "mnist": "STABLE",
+        "shd": "STABLE",
+        "nmnist": "STABLE"
+      },
+      "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485"
+    },
+    "a3_csv_recomputation": {
+      "status": "PASS",
+      "datasets": {
+        "mnist": {
+          "grid_flag": "CONDITIONAL",
+          "fine_flag": "STABLE",
+          "envelope": {
+            "lower_bp": 9700,
+            "upper_bp": 9750,
+            "width_pp": 0.5,
+            "stable": true
+          },
+          "ok": true
+        },
+        "shd": {
+          "grid_flag": "CONDITIONAL",
+          "fine_flag": "STABLE",
+          "envelope": {
+            "lower_bp": 9500,
+            "upper_bp": 9600,
+            "width_pp": 1.0,
+            "stable": true
+          },
+          "ok": true
+        },
+        "nmnist": {
+          "grid_flag": "CONDITIONAL",
+          "fine_flag": "STABLE",
+          "envelope": {
+            "lower_bp": 9000,
+            "upper_bp": 9900,
+            "width_pp": 9.0,
+            "stable": false
+          },
+          "ok": true
+        }
+      },
+      "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485"
+    },
+    "a3_brackets": {
+      "status": "PASS",
+      "terminal": "COMPLETE_WITH_NMNIST_UNRESOLVED_LAYOUT_DEPENDENT",
+      "datasets": {
+        "mnist": {
+          "fine_scan_status": "STABLE",
+          "stable": true,
+          "layout_bracket_envelope_width_pp": 0.5,
+          "density_brackets": 1,
+          "ok": true
+        },
+        "shd": {
+          "fine_scan_status": "STABLE",
+          "stable": true,
+          "layout_bracket_envelope_width_pp": 1.0,
+          "density_brackets": 1,
+          "ok": true
+        },
+        "nmnist": {
+          "fine_scan_status": "UNRESOLVED_LAYOUT_DEPENDENT",
+          "stable": false,
+          "layout_bracket_envelope_width_pp": 9.0,
+          "density_brackets": 1,
+          "ok": true
+        }
+      },
+      "A3_fine_timing": {
+        "mnist": "STABLE",
+        "shd": "STABLE",
+        "nmnist": "STABLE"
+      },
+      "A3_full_timing": {
+        "mnist": "CONDITIONAL_TIMING",
+        "shd": "CONDITIONAL_TIMING",
+        "nmnist": "CONDITIONAL_TIMING"
+      },
+      "protocol_note": "Brackets are three-site layout-set sensitivity from stable fine scan; full-grid curves are conditional."
+    },
+    "a6_inventory": {
+      "status": "PASS",
+      "independent": 18,
+      "gate": "PASS"
+    },
+    "path_portability": {
+      "status": "PASS",
+      "issues": [],
+      "active_checked": 16,
+      "legacy_backslash_files": 104,
+      "legacy_examples": [
+        {
+          "file": "acceptance/tier2/a4_full_accuracy/manifest.json",
+          "backslashes": 402
+        },
+        {
+          "file": "acceptance/tier2/a4_full_accuracy/validation_report.json",
+          "backslashes": 368
+        },
+        {
+          "file": "acceptance/tier2/tier2_input_manifest.json",
+          "backslashes": 227
+        },
+        {
+          "file": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/board_ann_summary.json",
+          "backslashes": 216
+        },
+        {
+          "file": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_mnist_flash_report.json",
+          "backslashes": 64
+        }
+      ]
+    },
+    "protocol_v1.2": {
+      "status": "PASS",
+      "sha256": "cf17372df642cac379732d057a86d754f1bbdc24dc0372e17d5869722db839e1",
+      "md_sha256_recorded": "852e10d859ac7d1a54dcd4f84d8fb7bf12f81253ad82ec52456a482cb8d14b6d",
+      "md_sha256_actual": "852e10d859ac7d1a54dcd4f84d8fb7bf12f81253ad82ec52456a482cb8d14b6d",
+      "supervisor_counter_sign": "SIGNED_FOR_TIER2_ANALYSIS_ONLY",
+      "gates": {
+        "A2_output_equality": "PASS",
+        "A2_SHD_timing": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN",
+        "A3_dual_platform": "PASS_WITH_REPORTED_UNRESOLVED_LAYOUT_SENSITIVITY_ONLY",
+        "A4_BC_variable_T": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+        "A4_ratios_with_A": "PROVISIONAL_CROSS_FIRMWARE",
+        "A5": "PENDING_CALIBRATION",
+        "A6": "PASS_SUPERVISOR_APPROVED_RESOURCE_ACCOUNTING_WITH_VECTORS",
+        "RQ5": "UNANSWERED",
+        "A3_gate_scope": "LAYOUT_SET_SENSITIVITY_ONLY",
+        "A3_full_grid_timing": "CONDITIONAL_TIMING",
+        "A3_fine_scan_timing": "STABLE",
+        "A4_BC_by_dataset": {
+          "mnist": "PASS",
+          "shd": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+          "nmnist": "PASS"
+        },
+        "A6_scope": "RESOURCE_ACCOUNTING_WITH_VECTORS_LINKED",
+        "A6_scope_confirmation": "SUPERVISOR_ACCEPTED_2026-11-27"
+      }
+    }
+  },
+  "interpretation": {
+    "A2": "Output equality unchanged; SHD timing conditional pending cache-hygiene rerun.",
+    "A3": "Fine-scan brackets stable; full-grid density curves conditional on SHD/MNIST/N-MNIST timing.",
+    "A4": "B/C recomputed; SHD B/C conditional. The 2026-11-27 A4 hygiene run is same-firmware A/B/C; historical 2026-11-26 cross-firmware A ratios remain provisional.",
+    "A5": "PENDING_CALIBRATION; physical c1 is not refuted.",
+    "RQ5": "Protocol v1.2 baseline is UNANSWERED; the 2026-11-27 final board acceptance records ESP32 flash/DRAM descriptively and STM32 as runtime/library-only."
+  }
+}

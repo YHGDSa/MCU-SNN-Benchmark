@@ -1,0 +1,249 @@
+{
+  "target": "ESP32-S3",
+  "dataset": "shd",
+  "clock_hz": 240000000,
+  "data": {
+    "dataset": "shd",
+    "split": "test",
+    "samples": 2264,
+    "raw_events": 18631462,
+    "steps": 25,
+    "window_seconds": 1.4,
+    "channels": 700,
+    "classes": 20,
+    "last_event_seconds": 1.169921875,
+    "source_md5": "3062a80ec0c5719404d5b02e166543b1",
+    "representation": "Binary time/channel cell occupancy, packed little-endian within each byte"
+  },
+  "selection": "Seed 42, equal sample count per class; identical to STM32 benchmark",
+  "input_semantics": "Binary event-raster occupancy; input_ones/(T*channels), not raw event count",
+  "firmware_selftest": {
+    "serial": "UART0, 115200 8N1",
+    "repeat_command": "R",
+    "cases": [
+      {
+        "name": "shd-00",
+        "hash": 883232325,
+        "input_spike_rate": 0.16565714285714286,
+        "zero_bits": 14601,
+        "test_index": 123,
+        "label": 0,
+        "snn_prediction": 0,
+        "input_ones": 2899,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-01",
+        "hash": 183923533,
+        "input_spike_rate": 0.132,
+        "zero_bits": 15190,
+        "test_index": 1650,
+        "label": 1,
+        "snn_prediction": 1,
+        "input_ones": 2310,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-02",
+        "hash": 960122395,
+        "input_spike_rate": 0.13954285714285714,
+        "zero_bits": 15058,
+        "test_index": 1551,
+        "label": 2,
+        "snn_prediction": 3,
+        "input_ones": 2442,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-03",
+        "hash": 2565532480,
+        "input_spike_rate": 0.16965714285714287,
+        "zero_bits": 14531,
+        "test_index": 879,
+        "label": 3,
+        "snn_prediction": 10,
+        "input_ones": 2969,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-04",
+        "hash": 38291943,
+        "input_spike_rate": 0.11531428571428572,
+        "zero_bits": 15482,
+        "test_index": 1176,
+        "label": 4,
+        "snn_prediction": 4,
+        "input_ones": 2018,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-05",
+        "hash": 520690867,
+        "input_spike_rate": 0.11177142857142858,
+        "zero_bits": 15544,
+        "test_index": 1892,
+        "label": 5,
+        "snn_prediction": 5,
+        "input_ones": 1956,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-06",
+        "hash": 56756730,
+        "input_spike_rate": 0.06542857142857143,
+        "zero_bits": 16355,
+        "test_index": 202,
+        "label": 6,
+        "snn_prediction": 16,
+        "input_ones": 1145,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-07",
+        "hash": 2391929569,
+        "input_spike_rate": 0.1288,
+        "zero_bits": 15246,
+        "test_index": 1597,
+        "label": 7,
+        "snn_prediction": 12,
+        "input_ones": 2254,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-08",
+        "hash": 1621810725,
+        "input_spike_rate": 0.14285714285714285,
+        "zero_bits": 15000,
+        "test_index": 506,
+        "label": 8,
+        "snn_prediction": 8,
+        "input_ones": 2500,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-09",
+        "hash": 1871440346,
+        "input_spike_rate": 0.18485714285714286,
+        "zero_bits": 14265,
+        "test_index": 181,
+        "label": 9,
+        "snn_prediction": 9,
+        "input_ones": 3235,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-10",
+        "hash": 3186050726,
+        "input_spike_rate": 0.14502857142857142,
+        "zero_bits": 14962,
+        "test_index": 1121,
+        "label": 10,
+        "snn_prediction": 10,
+        "input_ones": 2538,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-11",
+        "hash": 3365284596,
+        "input_spike_rate": 0.15337142857142858,
+        "zero_bits": 14816,
+        "test_index": 2250,
+        "label": 11,
+        "snn_prediction": 11,
+        "input_ones": 2684,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-12",
+        "hash": 1781791257,
+        "input_spike_rate": 0.18291428571428572,
+        "zero_bits": 14299,
+        "test_index": 1686,
+        "label": 12,
+        "snn_prediction": 11,
+        "input_ones": 3201,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-13",
+        "hash": 2659199900,
+        "input_spike_rate": 0.20325714285714286,
+        "zero_bits": 13943,
+        "test_index": 1818,
+        "label": 13,
+        "snn_prediction": 1,
+        "input_ones": 3557,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-14",
+        "hash": 89253952,
+        "input_spike_rate": 0.1172,
+        "zero_bits": 15449,
+        "test_index": 1706,
+        "label": 14,
+        "snn_prediction": 19,
+        "input_ones": 2051,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-15",
+        "hash": 2989499106,
+        "input_spike_rate": 0.09811428571428571,
+        "zero_bits": 15783,
+        "test_index": 1871,
+        "label": 15,
+        "snn_prediction": 5,
+        "input_ones": 1717,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-16",
+        "hash": 3890986719,
+        "input_spike_rate": 0.09342857142857143,
+        "zero_bits": 15865,
+        "test_index": 1199,
+        "label": 16,
+        "snn_prediction": 16,
+        "input_ones": 1635,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-17",
+        "hash": 3334450722,
+        "input_spike_rate": 0.16565714285714286,
+        "zero_bits": 14601,
+        "test_index": 280,
+        "label": 17,
+        "snn_prediction": 17,
+        "input_ones": 2899,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-18",
+        "hash": 382422962,
+        "input_spike_rate": 0.10765714285714285,
+        "zero_bits": 15616,
+        "test_index": 1945,
+        "label": 18,
+        "snn_prediction": 18,
+        "input_ones": 1884,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      },
+      {
+        "name": "shd-19",
+        "hash": 301766619,
+        "input_spike_rate": 0.19445714285714286,
+        "zero_bits": 14097,
+        "test_index": 831,
+        "label": 19,
+        "snn_prediction": 13,
+        "input_ones": 3403,
+        "native_c_parity": "PASS: logits, all hidden spikes, final membranes; dense and sparse"
+      }
+    ]
+  },
+  "weights_sha256": "45c952945ff7ad3dff8b4726db1b13b83440f6199c958228d7d965c47f2136e4",
+  "kernel_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+  "golden_sha256": "b55423d828e4eb9e2914cea1460ebd3b1cb0a77c9afc6be05779bf83e33c4511"
+}

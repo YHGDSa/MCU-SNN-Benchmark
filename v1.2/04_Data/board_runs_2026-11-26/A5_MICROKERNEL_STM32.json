@@ -1,0 +1,536 @@
+{
+  "run_id": "CIE6053-A5-MICROKERNEL-STM32-2026-11-26",
+  "generated_at": "2026-11-26T14:51:05.389019+00:00",
+  "platform": "STM32F407VGT6",
+  "stm32_status": "AVAILABLE",
+  "datasets": {
+    "mnist": {
+      "N": 784,
+      "H": 128,
+      "O": 10,
+      "M": 101632,
+      "conditions": 34,
+      "control_cells_measured": [
+        765.0,
+        765.0,
+        765.0,
+        768.0,
+        768.0,
+        768.0
+      ],
+      "control_window": [
+        764.4,
+        768.3199999999999
+      ],
+      "K0_median_cycles": 28.0,
+      "K1_C_zero_median_cycles": 194926.0,
+      "K4_B_median_cycles": 26281519.0,
+      "K5_A_median_cycles": 292810.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            483228.7890118839,
+            32942.04607476888
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.9997862463507675,
+          "max_abs_rel_error": 1.4790371167103613,
+          "median_abs_rel_error": 0.0013212779673005281,
+          "loo_max_abs_rel_error": 1.689595980559205,
+          "residual_std": 143245.43555457675,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            470603.7169487932,
+            32811.62318490974,
+            101.48586203667044
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9997865973752622,
+          "max_abs_rel_error": 1.4142685785826068,
+          "median_abs_rel_error": 0.0012849932248230344,
+          "loo_max_abs_rel_error": 1.9438528766891674,
+          "residual_std": 145417.95870737065,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            295162.85663318617,
+            31972.147587294738,
+            378.4259082632998
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.999977253898019,
+          "max_abs_rel_error": 0.5142303060299096,
+          "median_abs_rel_error": 0.00048553064259435443,
+          "loo_max_abs_rel_error": 0.6308805045318123,
+          "residual_std": 47475.73057999711,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            244377.06393205625,
+            31465.56486245004,
+            385.44988658956476,
+            380.17868771996297
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9999821141782027,
+          "max_abs_rel_error": 0.25369147231285843,
+          "median_abs_rel_error": 0.0006515410984174526,
+          "loo_max_abs_rel_error": 0.39494486086414765,
+          "residual_std": 42794.98070330446,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero+hidden",
+      "chosen_terms": [
+        "cells",
+        "nonzero",
+        "hidden"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 2829660.0,
+          "max": 3406513.0,
+          "ratio": 1.2038594742831294
+        },
+        "1": {
+          "min": 6772138.0,
+          "max": 7337660.0,
+          "ratio": 1.0835071583006726
+        },
+        "2": {
+          "min": 13284880.0,
+          "max": 13661494.0,
+          "ratio": 1.028349070522278
+        },
+        "3": {
+          "min": 19796304.0,
+          "max": 19977632.0,
+          "ratio": 1.0091596896067063
+        },
+        "4": {
+          "min": 23717437.0,
+          "max": 23780217.0,
+          "ratio": 1.0026469976498726
+        },
+        "5": {
+          "min": 25012024.0,
+          "max": 25036987.0,
+          "ratio": 1.0009980399826899
+        },
+        "6": {
+          "min": 25677646.0,
+          "max": 25681486.0,
+          "ratio": 1.000149546418702
+        },
+        "7": {
+          "min": 25776882.0,
+          "max": 25778162.0,
+          "ratio": 1.000049656897991
+        },
+        "8": {
+          "min": 26035961.0,
+          "max": 26035962.0,
+          "ratio": 1.0000000384084151
+        },
+        "9": {
+          "min": 26293761.0,
+          "max": 26293761.0,
+          "ratio": 1.0
+        }
+      }
+    },
+    "shd": {
+      "N": 700,
+      "H": 64,
+      "O": 20,
+      "M": 46080,
+      "conditions": 34,
+      "control_cells_measured": [
+        683.0,
+        683.0,
+        683.0,
+        686.0,
+        686.0,
+        686.0
+      ],
+      "control_window": [
+        682.5,
+        686.0
+      ],
+      "K0_median_cycles": 19.0,
+      "K1_C_zero_median_cycles": 113875.0,
+      "K4_B_median_cycles": 11849599.0,
+      "K5_A_median_cycles": 139152.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            216997.49121241382,
+            16626.20355533805
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.9997938063763441,
+          "max_abs_rel_error": 0.9055762126227339,
+          "median_abs_rel_error": 0.001246960123463738,
+          "loo_max_abs_rel_error": 1.0386998714406939,
+          "residual_std": 62555.68104766746,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            132655.66205538338,
+            16487.732020055242,
+            223.67039217389822
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9998172026407569,
+          "max_abs_rel_error": 0.22581290197825882,
+          "median_abs_rel_error": 0.0011111961382168976,
+          "loo_max_abs_rel_error": 0.5016695217610095,
+          "residual_std": 59842.295193077975,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            138190.81810882554,
+            16122.236178174046,
+            191.36761580010935
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9999911131322164,
+          "max_abs_rel_error": 0.21353078470977419,
+          "median_abs_rel_error": 0.0004325131464429611,
+          "loo_max_abs_rel_error": 0.2604012015169421,
+          "residual_std": 13194.642956836455,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            141368.3446263296,
+            16125.492141409999,
+            192.3693856944623,
+            -9.520671316352999
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9999911501155296,
+          "max_abs_rel_error": 0.2388426240660607,
+          "median_abs_rel_error": 0.00030598804827497406,
+          "loo_max_abs_rel_error": 0.5306411268920885,
+          "residual_std": 13384.812863700578,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero",
+      "chosen_terms": [
+        "cells",
+        "nonzero"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 1296157.0,
+          "max": 1556159.5,
+          "ratio": 1.200594912499026
+        },
+        "1": {
+          "min": 3067162.0,
+          "max": 3322970.0,
+          "ratio": 1.0834021809086054
+        },
+        "2": {
+          "min": 5995743.0,
+          "max": 6166618.0,
+          "ratio": 1.0284993869817303
+        },
+        "3": {
+          "min": 8924253.0,
+          "max": 9006033.0,
+          "ratio": 1.009163792196389
+        },
+        "4": {
+          "min": 10681422.0,
+          "max": 10709677.0,
+          "ratio": 1.0026452470466947
+        },
+        "5": {
+          "min": 11267185.0,
+          "max": 11277544.0,
+          "ratio": 1.000919395572186
+        },
+        "6": {
+          "min": 11568460.0,
+          "max": 11569601.0,
+          "ratio": 1.0000986302411903
+        },
+        "7": {
+          "min": 11618135.0,
+          "max": 11618271.0,
+          "ratio": 1.0000117058374687
+        },
+        "8": {
+          "min": 11731846.0,
+          "max": 11731851.0,
+          "ratio": 1.000000426190388
+        },
+        "9": {
+          "min": 11845421.0,
+          "max": 11845426.0,
+          "ratio": 1.000000422104035
+        }
+      }
+    },
+    "nmnist": {
+      "N": 2312,
+      "H": 64,
+      "O": 10,
+      "M": 148608,
+      "conditions": 34,
+      "control_cells_measured": [
+        2255.0,
+        2255.0,
+        2255.0,
+        2265.0,
+        2265.0,
+        2265.0
+      ],
+      "control_window": [
+        2254.2,
+        2265.7599999999998
+      ],
+      "K0_median_cycles": 26.5,
+      "K1_C_zero_median_cycles": 168716.0,
+      "K4_B_median_cycles": 38884767.0,
+      "K5_A_median_cycles": 428849.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            479026.42725402734,
+            18206.177324726916
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.9998473357559337,
+          "max_abs_rel_error": 1.8392471801964683,
+          "median_abs_rel_error": 0.0013961908309483373,
+          "loo_max_abs_rel_error": 2.086695317472056,
+          "residual_std": 202061.8564321711,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            393172.5178828277,
+            18188.48312861349,
+            180.81378441525572
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9998486288857916,
+          "max_abs_rel_error": 1.3561016661655911,
+          "median_abs_rel_error": 0.001523484279659268,
+          "loo_max_abs_rel_error": 4.825807360691816,
+          "residual_std": 204423.73502278156,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            245078.60721107468,
+            17721.516504749106,
+            183.6200276402031
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9999926837043818,
+          "max_abs_rel_error": 0.45261034644654136,
+          "median_abs_rel_error": 0.00031520594564005133,
+          "loo_max_abs_rel_error": 0.5404839866007582,
+          "residual_std": 44942.31482478957,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            236238.145705726,
+            17720.06050914096,
+            183.4660479178995,
+            19.031748169372953
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9999926979285501,
+          "max_abs_rel_error": 0.4029191520768093,
+          "median_abs_rel_error": 0.0003248577584130446,
+          "loo_max_abs_rel_error": 1.5494816435549168,
+          "residual_std": 45640.78167218232,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero",
+      "chosen_terms": [
+        "cells",
+        "nonzero"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 4431441.0,
+          "max": 5245214.0,
+          "ratio": 1.1836362032124539
+        },
+        "1": {
+          "min": 10789390.0,
+          "max": 11633044.0,
+          "ratio": 1.078192928423201
+        },
+        "2": {
+          "min": 21379706.0,
+          "max": 21945820.0,
+          "ratio": 1.0264790357734572
+        },
+        "3": {
+          "min": 31969761.0,
+          "max": 32249276.0,
+          "ratio": 1.0087431057116756
+        },
+        "4": {
+          "min": 38327416.0,
+          "max": 38434632.0,
+          "ratio": 1.002797370947209
+        },
+        "5": {
+          "min": 40434306.0,
+          "max": 40484408.0,
+          "ratio": 1.0012390963257785
+        },
+        "6": {
+          "min": 41515399.0,
+          "max": 41536206.0,
+          "ratio": 1.0005011875232128
+        },
+        "7": {
+          "min": 41698560.0,
+          "max": 41714411.0,
+          "ratio": 1.0003801330309727
+        },
+        "8": {
+          "min": 42138294.0,
+          "max": 42142277.0,
+          "ratio": 1.0000945220990674
+        },
+        "9": {
+          "min": 42552285.0,
+          "max": 42552285.0,
+          "ratio": 1.0
+        }
+      }
+    }
+  },
+  "dense_fit": {
+    "a_cycles_per_synapse_step": 10.534523180532227,
+    "b_cycles_per_hidden_step": -157.13127275823203,
+    "R_fixed": 0,
+    "rank": 2,
+    "records": [
+      {
+        "dataset": "mnist",
+        "measured": 26281519.0,
+        "predicted": 26263296.42426994,
+        "rel_error": 0.0006933608262923957
+      },
+      {
+        "dataset": "shd",
+        "measured": 11849599.0,
+        "predicted": 11884360.667559955,
+        "rel_error": 0.0029335733268235718
+      },
+      {
+        "dataset": "nmnist",
+        "measured": 38884767.0,
+        "predicted": 38886450.48390016,
+        "rel_error": 4.329417481554145e-05
+      }
+    ]
+  },
+  "ann_fit": {
+    "aA_cycles_per_synapse": 2.823746207805764,
+    "cA_cycles": 8026.174567665272,
+    "cA_status": "POSITIVE_WITHIN_RESIDUAL",
+    "rank": 2,
+    "records": [
+      {
+        "dataset": "mnist",
+        "measured": 292810.0,
+        "predicted": 295009.1491593807,
+        "rel_error": 0.00751049881964653
+      },
+      {
+        "dataset": "shd",
+        "measured": 139152.0,
+        "predicted": 138144.39982335488,
+        "rel_error": 0.007241003914030145
+      },
+      {
+        "dataset": "nmnist",
+        "measured": 428849.0,
+        "predicted": 427657.4510172643,
+        "rel_error": 0.002778481429910582
+      }
+    ]
+  },
+  "model_adequate_all_datasets": false,
+  "A5_status": "PARTIAL_STM32_MICROKERNEL_MEASURED_MODEL_INADEQUATE",
+  "gate_status": "PENDING_CALIBRATION",
+  "limitations": [
+    "STM32 layout spread is 1.18-1.20x at the same cell count, much less than ESP32's 9.6-12.5x.",
+    "The linear/covariate C model is still inadequate on STM32: max relative error 21-45%, LOO 26-54%, above the 20% target.",
+    "STM32 is AVAILABLE; K5 A reuses frozen A2 ANN medians because the ANN model is T-independent.",
+    "STM32 timing uses DWT CYCCNT at 168 MHz.",
+    "No closed c1 calibration or A5 pass is claimed; both platforms remain PENDING_CALIBRATION."
+  ]
+}

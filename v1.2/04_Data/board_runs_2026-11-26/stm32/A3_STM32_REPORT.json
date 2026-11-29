@@ -1,0 +1,220 @@
+{
+  "run_id": "CIE6053-A3-STM32-2026-11-26",
+  "generated_at": "2026-11-26T14:05:01.965894+00:00",
+  "platform": "STM32F407VGT6",
+  "status": "COMPLETE",
+  "datasets": {
+    "mnist": {
+      "status": "STABLE_BRACKET",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 18,
+      "density_C_over_B": {
+        "0": 0.007415839633642706,
+        "100": 0.018903214711956898,
+        "500": 0.05810455030030523,
+        "1000": 0.10844635373587315,
+        "2500": 0.25824492724685083,
+        "5000": 0.5060306713701187,
+        "7500": 0.7538374423802187,
+        "9000": 0.9030004894527005,
+        "9500": 0.9523043204990341,
+        "9550": 0.9573550648752184,
+        "9600": 0.9624053166989679,
+        "9650": 0.9673590202989842,
+        "9700": 0.9710370238930223,
+        "9750": 0.9771680973914211,
+        "9800": 0.9808464681283857,
+        "9900": 0.9906556877632782,
+        "9990": 0.999238722925794,
+        "10000": 1.0004648708061534
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9990,
+          "upper_rate_bp": 10000,
+          "width_percentage_points": 0.1,
+          "lower_C_over_B": 0.999238722925794,
+          "upper_C_over_B": 1.0004648708061534
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9990,
+        10000
+      ],
+      "layout_bracket_envelope_width_pp": 0.1,
+      "stable": true,
+      "sources": [
+        "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a3_mnist.csv"
+      ]
+    },
+    "shd": {
+      "status": "NO_CROSSING_IN_0_100_UNRESOLVED",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 18,
+      "density_C_over_B": {
+        "0": 0.009603229559226942,
+        "100": 0.02103673241010368,
+        "500": 0.06057314813978687,
+        "1000": 0.11015798094823677,
+        "2500": 0.259477802751721,
+        "5000": 0.5066293735919628,
+        "7500": 0.7537756064199255,
+        "9000": 0.9020602452617473,
+        "9500": 0.9514832910600831,
+        "9550": 0.9557234172606227,
+        "9600": 0.9612883246762968,
+        "9650": 0.9667706821229314,
+        "9700": 0.9708791682219353,
+        "9750": 0.9763597696954097,
+        "9800": 0.9804746247720058,
+        "9900": 0.9900599896957982,
+        "9990": 0.9982755019500765,
+        "10000": 0.9996447539924562
+      },
+      "density_brackets": [],
+      "layout_brackets": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "layout_bracket_envelope_bp": null,
+      "layout_bracket_envelope_width_pp": null,
+      "stable": false,
+      "sources": [
+        "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a3_shd.csv"
+      ]
+    },
+    "nmnist": {
+      "status": "STABLE_BRACKET",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 27,
+      "density_C_over_B": {
+        "0": 0.0043384170243363695,
+        "100": 0.015582542799513398,
+        "500": 0.05976425705258,
+        "1000": 0.11395130455973615,
+        "2500": 0.2774583682904002,
+        "5000": 0.5498076375055777,
+        "7500": 0.8221463043956209,
+        "9000": 0.9856465248153994,
+        "9050": 0.990834792025607,
+        "9100": 0.9964876547983407,
+        "9150": 1.0016737797817628,
+        "9200": 1.0073248602814124,
+        "9250": 1.0129804626668246,
+        "9300": 1.0181641017234855,
+        "9350": 1.0238187170363897,
+        "9400": 1.0289999771889733,
+        "9450": 1.0346575090333043,
+        "9500": 1.0398393239809207,
+        "9550": 1.0454957887054461,
+        "9600": 1.0511479750633406,
+        "9650": 1.056333461567512,
+        "9700": 1.061984482543794,
+        "9750": 1.0676416843225447,
+        "9800": 1.0723521026923795,
+        "9900": 1.0835692771692407,
+        "9990": 1.0927388532705844,
+        "10000": 1.0941141161035195
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9100,
+          "upper_rate_bp": 9150,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9964876547983407,
+          "upper_C_over_B": 1.0016737797817628
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.998764024771813,
+            "upper_C_over_B": 1.0038073414137085
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9962997751383517,
+            "upper_C_over_B": 1.0014852981699653
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9964876547983407,
+            "upper_C_over_B": 1.0016737797817628
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9100,
+        9150
+      ],
+      "layout_bracket_envelope_width_pp": 0.5,
+      "stable": true,
+      "sources": [
+        "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a3_nmnist.csv",
+        "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a3fine_nmnist.csv"
+      ]
+    }
+  },
+  "A3_STM32": "COMPLETE_WITH_REPORTED_UNRESOLVED",
+  "stm32_status": "AVAILABLE",
+  "limitations": [
+    "MNIST closes at 99.9-100% (0.1pp).",
+    "SHD C/B stays below 1 through 100%; no crossing exists in the measured 0-100% range, reported unresolved.",
+    "N-MNIST closes at 91.0-91.5% (0.5pp) after a data-driven fine scan; the requested 95.5-97% scan was also measured but is above the crossing.",
+    "All 54 shared STM32 full/fine rasters (including 95.5-97%) are byte-identical to ESP32; the extra N-MNIST 90.5-94.5% points have no ESP32 counterpart."
+  ],
+  "supervisor_approved": true
+}

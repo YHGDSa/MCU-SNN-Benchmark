@@ -1,0 +1,51 @@
+{
+  "target": "ESP32-S3",
+  "dataset": "shd",
+  "clock_hz": 240000000,
+  "device_mac": "<board-mac>",
+  "samples": 20,
+  "rounds": 6,
+  "engines": [
+    "dense",
+    "sparse"
+  ],
+  "verified_output_checks": 240,
+  "all_hashes_match_stm32_and_native_c": true,
+  "run_start_engines": [
+    "dense",
+    "sparse",
+    "dense",
+    "sparse",
+    "dense",
+    "sparse"
+  ],
+  "timing_scope": "C kernel only; includes all hidden spike writes; excludes raster copy, digest and UART",
+  "interrupts_disabled_during_timing": false,
+  "execution_memory": "Internal Flash through I-cache; board PSRAM present but disabled in this build",
+  "toolchain": "Xtensa GCC 8.4.0, Arduino-ESP32 2.0.17, -O2",
+  "input_rate_definition": "Mean binary occupied channel-time cells / (T*channels)",
+  "sample_input_rate_mean": 0.14084857142857143,
+  "sample_input_rate_min": 0.06542857142857143,
+  "sample_input_rate_max": 0.20325714285714286,
+  "median_cycles_over_all_sample_medians": {
+    "dense": 18715515.75,
+    "sparse": 5563050.0
+  },
+  "median_ms_over_all_sample_medians": {
+    "dense": 77.981315625,
+    "sparse": 23.179375
+  },
+  "sparse_faster_than_dense_samples": 20,
+  "sparse_speedup_median": 3.3716983285437987,
+  "selected_sample_snn_accuracy": 0.55,
+  "selected_sample_stm32_ann_accuracy": 0.55,
+  "selected_sample_snn_ann_top1_agreement": 0.7,
+  "esp32_ann_measured": false,
+  "paired_sparse_minus_dense_cycles_median": -13151105.5,
+  "stm32_reference": "Same 20 selected test samples and 6 existing rounds; cycles paired by case name",
+  "stm32_median_cycles_over_all_sample_medians": {
+    "dense": 11849699.0,
+    "sparse": 1834989.0
+  },
+  "firmware_sha256": "caf342bfa8d60fe6c28ba857d583108edd0ef301a0d7a90ac7e4a5bffd181ae8"
+}

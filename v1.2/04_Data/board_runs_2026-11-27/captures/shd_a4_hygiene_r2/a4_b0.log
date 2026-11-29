@@ -1,0 +1,1452 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x41c
+load:0x403c9700,len:0x9a8
+load:0x403cc700,len:0x28ac
+entry 0x403c98b8
+A4_READY
+A4_START dataset=shd clock_hz=240000000 cases=80 rounds=6
+A4_ROW dataset=shd T=4 sample=0 round=0 order=BC engine=A cycles=1014936 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=0 order=BC engine=B cycles=3089102 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=0 order=BC engine=C cycles=2093302 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=0 order=BC engine=A cycles=1015557 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=0 order=BC engine=B cycles=6151984 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=0 order=BC engine=C cycles=4267501 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=0 order=BC engine=A cycles=1015488 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=0 order=BC engine=B cycles=12281638 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=0 order=BC engine=C cycles=6897283 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=0 order=BC engine=A cycles=1015629 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=0 order=BC engine=B cycles=19175566 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=0 order=BC engine=C cycles=7002430 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=0 order=BC engine=A cycles=1014048 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=0 order=BC engine=B cycles=3089023 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=0 order=BC engine=C cycles=2397526 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=0 order=BC engine=A cycles=1014165 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=0 order=BC engine=B cycles=6152833 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=0 order=BC engine=C cycles=4529299 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=0 order=BC engine=A cycles=1014222 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=0 order=BC engine=B cycles=12282079 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=0 order=BC engine=C cycles=5089170 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=0 order=BC engine=A cycles=1014024 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=0 order=BC engine=B cycles=19176265 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=0 order=BC engine=C cycles=5171194 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=0 order=BC engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=0 order=BC engine=B cycles=3089041 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=0 order=BC engine=C cycles=1993450 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=0 order=BC engine=A cycles=1014573 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=0 order=BC engine=B cycles=6152362 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=0 order=BC engine=C cycles=4172596 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=0 order=BC engine=A cycles=1014285 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=0 order=BC engine=B cycles=12282106 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=0 order=BC engine=C cycles=5154718 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=0 order=BC engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=0 order=BC engine=B cycles=19176043 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=0 order=BC engine=C cycles=5228305 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=0 order=BC engine=A cycles=1018698 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=0 order=BC engine=B cycles=3088171 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=0 order=BC engine=C cycles=1795033 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=0 order=BC engine=A cycles=1018605 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=0 order=BC engine=B cycles=6152701 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=0 order=BC engine=C cycles=3966049 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=0 order=BC engine=A cycles=1018455 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=0 order=BC engine=B cycles=12282601 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=0 order=BC engine=C cycles=6328378 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=0 order=BC engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=0 order=BC engine=B cycles=19175953 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=0 order=BC engine=C cycles=6367987 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=0 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=0 order=BC engine=B cycles=3088894 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=0 order=BC engine=C cycles=2084521 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=0 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=0 order=BC engine=B cycles=6152845 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=0 order=BC engine=C cycles=4335808 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=0 order=BC engine=A cycles=1018662 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=0 order=BC engine=B cycles=12280729 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=0 order=BC engine=C cycles=4811863 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=0 order=BC engine=A cycles=1017990 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=0 order=BC engine=B cycles=19175017 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=0 order=BC engine=C cycles=4797844 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=0 order=BC engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=0 order=BC engine=B cycles=3088999 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=0 order=BC engine=C cycles=2584789 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=0 order=BC engine=A cycles=1020696 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=0 order=BC engine=B cycles=6152725 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=0 order=BC engine=C cycles=3893152 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=0 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=0 order=BC engine=B cycles=12282052 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=0 order=BC engine=C cycles=4470682 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=0 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=0 order=BC engine=B cycles=19175977 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=0 order=BC engine=C cycles=4478146 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=0 order=BC engine=A cycles=1022052 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=0 order=BC engine=B cycles=3088540 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=0 order=BC engine=C cycles=1824829 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=0 order=BC engine=A cycles=1021746 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=0 order=BC engine=B cycles=6152809 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=0 order=BC engine=C cycles=2952064 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=0 order=BC engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=0 order=BC engine=B cycles=12281314 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=0 order=BC engine=C cycles=3851857 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=0 order=BC engine=A cycles=1021947 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=0 order=BC engine=B cycles=19175164 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=0 order=BC engine=C cycles=3837100 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=0 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=0 order=BC engine=B cycles=3088987 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=0 order=BC engine=C cycles=1893382 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=0 order=BC engine=A cycles=1021473 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=0 order=BC engine=B cycles=6152926 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=0 order=BC engine=C cycles=3943627 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=0 order=BC engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=0 order=BC engine=B cycles=12282439 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=0 order=BC engine=C cycles=5702725 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=0 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=0 order=BC engine=B cycles=19175656 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=0 order=BC engine=C cycles=5615464 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=0 order=BC engine=A cycles=1025166 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=0 order=BC engine=B cycles=3088060 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=0 order=BC engine=C cycles=2765047 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=0 order=BC engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=0 order=BC engine=B cycles=6152254 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=0 order=BC engine=C cycles=4411597 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=0 order=BC engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=0 order=BC engine=B cycles=12281101 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=0 order=BC engine=C cycles=5070094 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=0 order=BC engine=A cycles=1024689 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=0 order=BC engine=B cycles=19176064 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=0 order=BC engine=C cycles=5073754 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=0 order=BC engine=A cycles=1022751 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=0 order=BC engine=B cycles=3088426 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=0 order=BC engine=C cycles=2276944 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=0 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=0 order=BC engine=B cycles=6152851 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=0 order=BC engine=C cycles=4599265 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=0 order=BC engine=A cycles=1022979 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=0 order=BC engine=B cycles=12281674 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=0 order=BC engine=C cycles=6306301 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=0 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=0 order=BC engine=B cycles=19175845 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=0 order=BC engine=C cycles=6393607 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=0 order=BC engine=A cycles=1013274 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=0 order=BC engine=B cycles=3088621 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=0 order=BC engine=C cycles=2391631 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=0 order=BC engine=A cycles=1013367 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=0 order=BC engine=B cycles=6152836 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=0 order=BC engine=C cycles=4778692 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=0 order=BC engine=A cycles=1013250 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=0 order=BC engine=B cycles=12281980 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=0 order=BC engine=C cycles=5908288 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=0 order=BC engine=A cycles=1012911 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=0 order=BC engine=B cycles=19175545 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=0 order=BC engine=C cycles=5981887 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=0 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=0 order=BC engine=B cycles=3088960 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=0 order=BC engine=C cycles=2703505 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=0 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=0 order=BC engine=B cycles=6152695 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=0 order=BC engine=C cycles=4749658 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=0 order=BC engine=A cycles=1021230 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=0 order=BC engine=B cycles=12282511 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=0 order=BC engine=C cycles=5964616 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=0 order=BC engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=0 order=BC engine=B cycles=19175377 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=0 order=BC engine=C cycles=6094216 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=0 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=0 order=BC engine=B cycles=3088927 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=0 order=BC engine=C cycles=1623838 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=0 order=BC engine=A cycles=1020996 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=0 order=BC engine=B cycles=6152782 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=0 order=BC engine=C cycles=4127671 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=0 order=BC engine=A cycles=1020798 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=0 order=BC engine=B cycles=12281563 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=0 order=BC engine=C cycles=6871114 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=0 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=0 order=BC engine=B cycles=19175002 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=0 order=BC engine=C cycles=7016212 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=0 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=0 order=BC engine=B cycles=3088993 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=0 order=BC engine=C cycles=2514718 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=0 order=BC engine=A cycles=1019025 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=0 order=BC engine=B cycles=6152716 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=0 order=BC engine=C cycles=4800598 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=0 order=BC engine=A cycles=1019646 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=0 order=BC engine=B cycles=12282433 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=0 order=BC engine=C cycles=6504301 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=0 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=0 order=BC engine=B cycles=19175233 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=0 order=BC engine=C cycles=6642352 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=0 order=BC engine=A cycles=1015263 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=0 order=BC engine=B cycles=3088111 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=0 order=BC engine=C cycles=1696246 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=0 order=BC engine=A cycles=1014957 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=0 order=BC engine=B cycles=6152809 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=0 order=BC engine=C cycles=3750976 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=0 order=BC engine=A cycles=1014777 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=0 order=BC engine=B cycles=12281914 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=0 order=BC engine=C cycles=4724740 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=0 order=BC engine=A cycles=1015233 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=0 order=BC engine=B cycles=19176265 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=0 order=BC engine=C cycles=4808143 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=0 order=BC engine=A cycles=1012527 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=0 order=BC engine=B cycles=3088927 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=0 order=BC engine=C cycles=2148874 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=0 order=BC engine=A cycles=1012902 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=0 order=BC engine=B cycles=6152872 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=0 order=BC engine=C cycles=3669247 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=0 order=BC engine=A cycles=1012815 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=0 order=BC engine=B cycles=12281539 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=0 order=BC engine=C cycles=4216615 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=0 order=BC engine=A cycles=1012770 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=0 order=BC engine=B cycles=19175827 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=0 order=BC engine=C cycles=4303282 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=0 order=BC engine=A cycles=1018953 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=0 order=BC engine=B cycles=3088600 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=0 order=BC engine=C cycles=2380342 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=0 order=BC engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=0 order=BC engine=B cycles=6152887 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=0 order=BC engine=C cycles=3471226 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=0 order=BC engine=A cycles=1019013 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=0 order=BC engine=B cycles=12282628 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=0 order=BC engine=C cycles=4674562 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=0 order=BC engine=A cycles=1018863 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=0 order=BC engine=B cycles=19175551 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=0 order=BC engine=C cycles=4725862 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=0 order=BC engine=A cycles=1014534 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=0 order=BC engine=B cycles=3089011 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=0 order=BC engine=C cycles=2467342 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=0 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=0 order=BC engine=B cycles=6152917 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=0 order=BC engine=C cycles=4446364 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=0 order=BC engine=A cycles=1014678 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=0 order=BC engine=B cycles=12281668 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=0 order=BC engine=C cycles=6287854 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=0 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=0 order=BC engine=B cycles=19175593 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=0 order=BC engine=C cycles=6318112 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=0 order=BC engine=A cycles=1030713 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=0 order=BC engine=B cycles=3088936 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=0 order=BC engine=C cycles=2632336 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=0 order=BC engine=A cycles=1030497 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=0 order=BC engine=B cycles=6152314 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=0 order=BC engine=C cycles=3431125 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=0 order=BC engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=0 order=BC engine=B cycles=12280927 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=0 order=BC engine=C cycles=4930186 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=0 order=BC engine=A cycles=1030566 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=0 order=BC engine=B cycles=19175804 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=0 order=BC engine=C cycles=4919692 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=0 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=0 order=BC engine=B cycles=3088099 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=0 order=BC engine=C cycles=2503048 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=0 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=0 order=BC engine=B cycles=6152872 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=0 order=BC engine=C cycles=5040580 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=0 order=BC engine=A cycles=1028055 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=0 order=BC engine=B cycles=12280543 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=0 order=BC engine=C cycles=6556270 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=0 order=BC engine=A cycles=1028925 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=0 order=BC engine=B cycles=19175770 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=0 order=BC engine=C cycles=6491653 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=1 order=CB engine=A cycles=1015557 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=1 order=CB engine=C cycles=2067825 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=1 order=CB engine=B cycles=2994485 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=1 order=CB engine=A cycles=1015560 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=1 order=CB engine=C cycles=4178080 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=1 order=CB engine=B cycles=5996567 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=1 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=1 order=CB engine=C cycles=6726928 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=1 order=CB engine=B cycles=11780138 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=1 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=1 order=CB engine=C cycles=6825082 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=1 order=CB engine=B cycles=18568979 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=1 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=1 order=CB engine=C cycles=2367616 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=1 order=CB engine=B cycles=2966783 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=1 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=1 order=CB engine=C cycles=4420573 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=1 order=CB engine=B cycles=5954591 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=1 order=CB engine=A cycles=1014507 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=1 order=CB engine=C cycles=4957792 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=1 order=CB engine=B cycles=11540342 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=1 order=CB engine=A cycles=1013724 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=1 order=CB engine=C cycles=5044594 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=1 order=CB engine=B cycles=18409277 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=1 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=1 order=CB engine=C cycles=1973257 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=1 order=CB engine=B cycles=2991842 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=1 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=1 order=CB engine=C cycles=4143470 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=1 order=CB engine=B cycles=6013955 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=1 order=CB engine=A cycles=1013823 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=1 order=CB engine=C cycles=5095838 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=1 order=CB engine=B cycles=11925053 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=1 order=CB engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=1 order=CB engine=C cycles=5173606 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=1 order=CB engine=B cycles=18868268 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=1 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=1 order=CB engine=C cycles=1719058 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=1 order=CB engine=B cycles=2866781 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=1 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=1 order=CB engine=C cycles=3792475 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=1 order=CB engine=B cycles=5848514 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=1 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=1 order=CB engine=C cycles=6082939 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=1 order=CB engine=B cycles=11632136 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=1 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=1 order=CB engine=C cycles=6145189 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=1 order=CB engine=B cycles=18448403 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=1 order=CB engine=A cycles=1018254 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=1 order=CB engine=C cycles=1990363 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=1 order=CB engine=B cycles=2894213 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=1 order=CB engine=A cycles=1017945 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=1 order=CB engine=C cycles=4112764 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=1 order=CB engine=B cycles=5763047 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=1 order=CB engine=A cycles=1017768 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=1 order=CB engine=C cycles=4601392 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=1 order=CB engine=B cycles=11560073 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=1 order=CB engine=A cycles=1018281 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=1 order=CB engine=C cycles=4627195 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=1 order=CB engine=B cycles=18471245 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=1 order=CB engine=A cycles=1020081 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=1 order=CB engine=C cycles=2558416 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=1 order=CB engine=B cycles=3030932 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=1 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=1 order=CB engine=C cycles=3842716 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=1 order=CB engine=B cycles=5969165 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=1 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=1 order=CB engine=C cycles=4403674 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=1 order=CB engine=B cycles=11926520 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=1 order=CB engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=1 order=CB engine=C cycles=4464760 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=1 order=CB engine=B cycles=18711515 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=1 order=CB engine=A cycles=1022148 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=1 order=CB engine=C cycles=1769275 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=1 order=CB engine=B cycles=2946539 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=1 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=1 order=CB engine=C cycles=2879098 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=1 order=CB engine=B cycles=5834528 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=1 order=CB engine=A cycles=1021914 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=1 order=CB engine=C cycles=3719323 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=1 order=CB engine=B cycles=11554619 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=1 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=1 order=CB engine=C cycles=3773299 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=1 order=CB engine=B cycles=18485318 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=1 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=1 order=CB engine=C cycles=1859035 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=1 order=CB engine=B cycles=2933522 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=1 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=1 order=CB engine=C cycles=3810961 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=1 order=CB engine=B cycles=5849852 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=1 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=1 order=CB engine=C cycles=5496088 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=1 order=CB engine=B cycles=11603906 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=1 order=CB engine=A cycles=1021329 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=1 order=CB engine=C cycles=5515774 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=1 order=CB engine=B cycles=18439640 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=1 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=1 order=CB engine=C cycles=2748751 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=1 order=CB engine=B cycles=3058772 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=1 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=1 order=CB engine=C cycles=4375747 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=1 order=CB engine=B cycles=6097733 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=1 order=CB engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=1 order=CB engine=C cycles=5044348 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=1 order=CB engine=B cycles=12123113 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=1 order=CB engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=1 order=CB engine=C cycles=5052733 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=1 order=CB engine=B cycles=18897683 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=1 order=CB engine=A cycles=1022304 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=1 order=CB engine=C cycles=2247532 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=1 order=CB engine=B cycles=2996297 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=1 order=CB engine=A cycles=1022454 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=1 order=CB engine=C cycles=4530715 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=1 order=CB engine=B cycles=5957684 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=1 order=CB engine=A cycles=1022925 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=1 order=CB engine=C cycles=6208762 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=1 order=CB engine=B cycles=11981015 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=1 order=CB engine=A cycles=1022304 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=1 order=CB engine=C cycles=6288958 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=1 order=CB engine=B cycles=18749108 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=1 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=1 order=CB engine=C cycles=2369377 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=1 order=CB engine=B cycles=3041825 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=1 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=1 order=CB engine=C cycles=4727393 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=1 order=CB engine=B cycles=6047093 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=1 order=CB engine=A cycles=1012920 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=1 order=CB engine=C cycles=5872549 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=1 order=CB engine=B cycles=12103676 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=1 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=1 order=CB engine=C cycles=5922604 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=1 order=CB engine=B cycles=18898928 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=1 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=1 order=CB engine=C cycles=2691640 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=1 order=CB engine=B cycles=3068645 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=1 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=1 order=CB engine=C cycles=4717990 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=1 order=CB engine=B cycles=6096398 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=1 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=1 order=CB engine=C cycles=5929087 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=1 order=CB engine=B cycles=11900252 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=1 order=CB engine=A cycles=1020471 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=1 order=CB engine=C cycles=6054916 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=1 order=CB engine=B cycles=18753566 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=1 order=CB engine=A cycles=1020171 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=1 order=CB engine=C cycles=1524193 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=1 order=CB engine=B cycles=2857295 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=1 order=CB engine=A cycles=1020969 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=1 order=CB engine=C cycles=3877675 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=1 order=CB engine=B cycles=5743415 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=1 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=1 order=CB engine=C cycles=6553000 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=1 order=CB engine=B cycles=11592557 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=1 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=1 order=CB engine=C cycles=6622240 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=1 order=CB engine=B cycles=18179738 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=1 order=CB engine=A cycles=1019370 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=1 order=CB engine=C cycles=2476147 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=1 order=CB engine=B cycles=2990072 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=1 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=1 order=CB engine=C cycles=4730266 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=1 order=CB engine=B cycles=5936432 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=1 order=CB engine=A cycles=1019661 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=1 order=CB engine=C cycles=6407827 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=1 order=CB engine=B cycles=11815460 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=1 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=1 order=CB engine=C cycles=6524569 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=1 order=CB engine=B cycles=18636653 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=1 order=CB engine=A cycles=1014633 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=1 order=CB engine=C cycles=1680904 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=1 order=CB engine=B cycles=2891564 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=1 order=CB engine=A cycles=1015230 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=1 order=CB engine=C cycles=3634411 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=1 order=CB engine=B cycles=5754221 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=1 order=CB engine=A cycles=1015134 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=1 order=CB engine=C cycles=4583965 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=1 order=CB engine=B cycles=11528255 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=1 order=CB engine=A cycles=1014639 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=1 order=CB engine=C cycles=4676704 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=1 order=CB engine=B cycles=18305884 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=1 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=1 order=CB engine=C cycles=2099965 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=1 order=CB engine=B cycles=2991800 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=1 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=1 order=CB engine=C cycles=3604285 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=1 order=CB engine=B cycles=5926463 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=1 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=1 order=CB engine=C cycles=4136485 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=1 order=CB engine=B cycles=11712530 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=1 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=1 order=CB engine=C cycles=4219687 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=1 order=CB engine=B cycles=18508988 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=1 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=1 order=CB engine=C cycles=2337688 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=1 order=CB engine=B cycles=2982647 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=1 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=1 order=CB engine=C cycles=3402028 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=1 order=CB engine=B cycles=5850476 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=1 order=CB engine=A cycles=1018956 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=1 order=CB engine=C cycles=4566355 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=1 order=CB engine=B cycles=11789060 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=1 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=1 order=CB engine=C cycles=4621936 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=1 order=CB engine=B cycles=18503891 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=1 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=1 order=CB engine=C cycles=2448466 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=1 order=CB engine=B cycles=3026045 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=1 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=1 order=CB engine=C cycles=4398679 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=1 order=CB engine=B cycles=5996840 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=1 order=CB engine=A cycles=1014381 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=1 order=CB engine=C cycles=6177313 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=1 order=CB engine=B cycles=11955779 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=1 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=1 order=CB engine=C cycles=6240736 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=1 order=CB engine=B cycles=18820532 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=1 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=1 order=CB engine=C cycles=2621170 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=1 order=CB engine=B cycles=3034805 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=1 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=1 order=CB engine=C cycles=3411262 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=1 order=CB engine=B cycles=5959811 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=1 order=CB engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=1 order=CB engine=C cycles=4895416 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=1 order=CB engine=B cycles=12042182 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=1 order=CB engine=A cycles=1030701 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=1 order=CB engine=C cycles=4894144 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=1 order=CB engine=B cycles=18706700 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=1 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=1 order=CB engine=C cycles=2465971 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=1 order=CB engine=B cycles=3003371 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=1 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=1 order=CB engine=C cycles=4936354 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=1 order=CB engine=B cycles=6000092 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=1 order=CB engine=A cycles=1028316 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=1 order=CB engine=C cycles=6434518 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=1 order=CB engine=B cycles=11843969 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=1 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=1 order=CB engine=C cycles=6429487 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=1 order=CB engine=B cycles=18769919 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=2 order=BC engine=A cycles=1015566 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=2 order=BC engine=B cycles=3088903 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=2 order=BC engine=C cycles=2092969 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=2 order=BC engine=A cycles=1015440 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=2 order=BC engine=B cycles=6152869 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=2 order=BC engine=C cycles=4269343 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=2 order=BC engine=A cycles=1015557 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=2 order=BC engine=B cycles=12281275 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=2 order=BC engine=C cycles=6895711 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=2 order=BC engine=A cycles=1015629 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=2 order=BC engine=B cycles=19175566 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=2 order=BC engine=C cycles=7002430 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=2 order=BC engine=A cycles=1014048 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=2 order=BC engine=B cycles=3089023 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=2 order=BC engine=C cycles=2397526 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=2 order=BC engine=A cycles=1014165 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=2 order=BC engine=B cycles=6152833 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=2 order=BC engine=C cycles=4529299 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=2 order=BC engine=A cycles=1014222 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=2 order=BC engine=B cycles=12282079 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=2 order=BC engine=C cycles=5089170 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=2 order=BC engine=A cycles=1014024 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=2 order=BC engine=B cycles=19176265 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=2 order=BC engine=C cycles=5171194 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=2 order=BC engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=2 order=BC engine=B cycles=3089041 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=2 order=BC engine=C cycles=1993450 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=2 order=BC engine=A cycles=1014573 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=2 order=BC engine=B cycles=6152362 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=2 order=BC engine=C cycles=4172596 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=2 order=BC engine=A cycles=1014285 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=2 order=BC engine=B cycles=12282106 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=2 order=BC engine=C cycles=5154718 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=2 order=BC engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=2 order=BC engine=B cycles=19176043 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=2 order=BC engine=C cycles=5228305 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=2 order=BC engine=A cycles=1018698 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=2 order=BC engine=B cycles=3088171 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=2 order=BC engine=C cycles=1795033 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=2 order=BC engine=A cycles=1018605 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=2 order=BC engine=B cycles=6152701 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=2 order=BC engine=C cycles=3966049 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=2 order=BC engine=A cycles=1018455 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=2 order=BC engine=B cycles=12282601 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=2 order=BC engine=C cycles=6328378 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=2 order=BC engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=2 order=BC engine=B cycles=19175953 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=2 order=BC engine=C cycles=6367987 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=2 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=2 order=BC engine=B cycles=3088894 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=2 order=BC engine=C cycles=2084521 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=2 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=2 order=BC engine=B cycles=6152845 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=2 order=BC engine=C cycles=4335808 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=2 order=BC engine=A cycles=1018662 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=2 order=BC engine=B cycles=12280729 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=2 order=BC engine=C cycles=4811863 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=2 order=BC engine=A cycles=1017990 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=2 order=BC engine=B cycles=19175017 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=2 order=BC engine=C cycles=4797844 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=2 order=BC engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=2 order=BC engine=B cycles=3088999 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=2 order=BC engine=C cycles=2584789 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=2 order=BC engine=A cycles=1020696 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=2 order=BC engine=B cycles=6152725 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=2 order=BC engine=C cycles=3893152 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=2 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=2 order=BC engine=B cycles=12282052 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=2 order=BC engine=C cycles=4470682 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=2 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=2 order=BC engine=B cycles=19175977 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=2 order=BC engine=C cycles=4478146 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=2 order=BC engine=A cycles=1022052 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=2 order=BC engine=B cycles=3088540 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=2 order=BC engine=C cycles=1824829 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=2 order=BC engine=A cycles=1021746 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=2 order=BC engine=B cycles=6152809 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=2 order=BC engine=C cycles=2952064 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=2 order=BC engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=2 order=BC engine=B cycles=12281314 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=2 order=BC engine=C cycles=3851857 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=2 order=BC engine=A cycles=1021947 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=2 order=BC engine=B cycles=19175164 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=2 order=BC engine=C cycles=3837100 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=2 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=2 order=BC engine=B cycles=3088987 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=2 order=BC engine=C cycles=1893382 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=2 order=BC engine=A cycles=1021473 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=2 order=BC engine=B cycles=6152926 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=2 order=BC engine=C cycles=3943627 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=2 order=BC engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=2 order=BC engine=B cycles=12282439 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=2 order=BC engine=C cycles=5702725 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=2 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=2 order=BC engine=B cycles=19175656 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=2 order=BC engine=C cycles=5615464 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=2 order=BC engine=A cycles=1025166 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=2 order=BC engine=B cycles=3088060 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=2 order=BC engine=C cycles=2765047 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=2 order=BC engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=2 order=BC engine=B cycles=6152254 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=2 order=BC engine=C cycles=4411597 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=2 order=BC engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=2 order=BC engine=B cycles=12281101 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=2 order=BC engine=C cycles=5070094 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=2 order=BC engine=A cycles=1024689 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=2 order=BC engine=B cycles=19176064 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=2 order=BC engine=C cycles=5073754 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=2 order=BC engine=A cycles=1022751 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=2 order=BC engine=B cycles=3088426 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=2 order=BC engine=C cycles=2276944 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=2 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=2 order=BC engine=B cycles=6152851 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=2 order=BC engine=C cycles=4599265 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=2 order=BC engine=A cycles=1022979 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=2 order=BC engine=B cycles=12281674 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=2 order=BC engine=C cycles=6306301 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=2 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=2 order=BC engine=B cycles=19175845 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=2 order=BC engine=C cycles=6393607 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=2 order=BC engine=A cycles=1013274 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=2 order=BC engine=B cycles=3088621 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=2 order=BC engine=C cycles=2391631 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=2 order=BC engine=A cycles=1013367 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=2 order=BC engine=B cycles=6152836 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=2 order=BC engine=C cycles=4778692 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=2 order=BC engine=A cycles=1013250 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=2 order=BC engine=B cycles=12281980 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=2 order=BC engine=C cycles=5908288 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=2 order=BC engine=A cycles=1012911 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=2 order=BC engine=B cycles=19175545 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=2 order=BC engine=C cycles=5981887 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=2 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=2 order=BC engine=B cycles=3088960 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=2 order=BC engine=C cycles=2703505 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=2 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=2 order=BC engine=B cycles=6152695 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=2 order=BC engine=C cycles=4749658 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=2 order=BC engine=A cycles=1021230 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=2 order=BC engine=B cycles=12282511 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=2 order=BC engine=C cycles=5964616 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=2 order=BC engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=2 order=BC engine=B cycles=19175377 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=2 order=BC engine=C cycles=6094216 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=2 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=2 order=BC engine=B cycles=3088927 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=2 order=BC engine=C cycles=1623838 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=2 order=BC engine=A cycles=1020996 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=2 order=BC engine=B cycles=6152782 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=2 order=BC engine=C cycles=4127671 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=2 order=BC engine=A cycles=1020798 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=2 order=BC engine=B cycles=12281563 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=2 order=BC engine=C cycles=6871114 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=2 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=2 order=BC engine=B cycles=19175002 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=2 order=BC engine=C cycles=7016212 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=2 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=2 order=BC engine=B cycles=3088993 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=2 order=BC engine=C cycles=2514718 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=2 order=BC engine=A cycles=1019025 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=2 order=BC engine=B cycles=6152716 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=2 order=BC engine=C cycles=4800598 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=2 order=BC engine=A cycles=1019646 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=2 order=BC engine=B cycles=12282433 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=2 order=BC engine=C cycles=6504301 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=2 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=2 order=BC engine=B cycles=19175233 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=2 order=BC engine=C cycles=6642352 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=2 order=BC engine=A cycles=1015263 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=2 order=BC engine=B cycles=3088111 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=2 order=BC engine=C cycles=1696246 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=2 order=BC engine=A cycles=1014957 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=2 order=BC engine=B cycles=6152809 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=2 order=BC engine=C cycles=3750976 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=2 order=BC engine=A cycles=1014777 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=2 order=BC engine=B cycles=12281914 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=2 order=BC engine=C cycles=4724740 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=2 order=BC engine=A cycles=1015233 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=2 order=BC engine=B cycles=19176265 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=2 order=BC engine=C cycles=4808143 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=2 order=BC engine=A cycles=1012527 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=2 order=BC engine=B cycles=3088927 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=2 order=BC engine=C cycles=2148874 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=2 order=BC engine=A cycles=1012902 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=2 order=BC engine=B cycles=6152872 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=2 order=BC engine=C cycles=3669247 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=2 order=BC engine=A cycles=1012815 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=2 order=BC engine=B cycles=12281539 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=2 order=BC engine=C cycles=4216615 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=2 order=BC engine=A cycles=1012770 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=2 order=BC engine=B cycles=19175827 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=2 order=BC engine=C cycles=4303282 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=2 order=BC engine=A cycles=1018953 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=2 order=BC engine=B cycles=3088600 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=2 order=BC engine=C cycles=2380342 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=2 order=BC engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=2 order=BC engine=B cycles=6152887 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=2 order=BC engine=C cycles=3471226 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=2 order=BC engine=A cycles=1019013 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=2 order=BC engine=B cycles=12282628 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=2 order=BC engine=C cycles=4674562 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=2 order=BC engine=A cycles=1018863 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=2 order=BC engine=B cycles=19175551 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=2 order=BC engine=C cycles=4725862 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=2 order=BC engine=A cycles=1014534 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=2 order=BC engine=B cycles=3089011 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=2 order=BC engine=C cycles=2467342 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=2 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=2 order=BC engine=B cycles=6152917 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=2 order=BC engine=C cycles=4446364 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=2 order=BC engine=A cycles=1014678 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=2 order=BC engine=B cycles=12281668 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=2 order=BC engine=C cycles=6287854 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=2 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=2 order=BC engine=B cycles=19175593 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=2 order=BC engine=C cycles=6318112 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=2 order=BC engine=A cycles=1030713 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=2 order=BC engine=B cycles=3088936 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=2 order=BC engine=C cycles=2632336 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=2 order=BC engine=A cycles=1030497 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=2 order=BC engine=B cycles=6152314 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=2 order=BC engine=C cycles=3431125 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=2 order=BC engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=2 order=BC engine=B cycles=12280927 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=2 order=BC engine=C cycles=4930186 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=2 order=BC engine=A cycles=1030566 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=2 order=BC engine=B cycles=19175804 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=2 order=BC engine=C cycles=4919692 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=2 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=2 order=BC engine=B cycles=3088099 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=2 order=BC engine=C cycles=2503048 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=2 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=2 order=BC engine=B cycles=6152872 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=2 order=BC engine=C cycles=5040580 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=2 order=BC engine=A cycles=1028055 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=2 order=BC engine=B cycles=12280543 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=2 order=BC engine=C cycles=6556270 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=2 order=BC engine=A cycles=1028925 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=2 order=BC engine=B cycles=19175770 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=2 order=BC engine=C cycles=6491653 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=3 order=CB engine=A cycles=1015578 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=3 order=CB engine=C cycles=2067250 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=3 order=CB engine=B cycles=2994320 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=3 order=CB engine=A cycles=1015560 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=3 order=CB engine=C cycles=4178857 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=3 order=CB engine=B cycles=5996567 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=3 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=3 order=CB engine=C cycles=6726928 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=3 order=CB engine=B cycles=11780138 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=3 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=3 order=CB engine=C cycles=6825082 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=3 order=CB engine=B cycles=18568979 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=3 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=3 order=CB engine=C cycles=2367616 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=3 order=CB engine=B cycles=2966783 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=3 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=3 order=CB engine=C cycles=4420573 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=3 order=CB engine=B cycles=5954591 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=3 order=CB engine=A cycles=1014507 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=3 order=CB engine=C cycles=4957792 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=3 order=CB engine=B cycles=11540342 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=3 order=CB engine=A cycles=1013724 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=3 order=CB engine=C cycles=5044594 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=3 order=CB engine=B cycles=18409277 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=3 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=3 order=CB engine=C cycles=1973257 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=3 order=CB engine=B cycles=2991842 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=3 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=3 order=CB engine=C cycles=4143470 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=3 order=CB engine=B cycles=6013955 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=3 order=CB engine=A cycles=1013823 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=3 order=CB engine=C cycles=5095838 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=3 order=CB engine=B cycles=11925053 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=3 order=CB engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=3 order=CB engine=C cycles=5173606 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=3 order=CB engine=B cycles=18868268 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=3 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=3 order=CB engine=C cycles=1719058 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=3 order=CB engine=B cycles=2866781 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=3 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=3 order=CB engine=C cycles=3792475 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=3 order=CB engine=B cycles=5848514 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=3 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=3 order=CB engine=C cycles=6082939 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=3 order=CB engine=B cycles=11632136 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=3 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=3 order=CB engine=C cycles=6145189 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=3 order=CB engine=B cycles=18448403 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=3 order=CB engine=A cycles=1018254 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=3 order=CB engine=C cycles=1990363 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=3 order=CB engine=B cycles=2894213 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=3 order=CB engine=A cycles=1017945 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=3 order=CB engine=C cycles=4112764 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=3 order=CB engine=B cycles=5763047 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=3 order=CB engine=A cycles=1017768 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=3 order=CB engine=C cycles=4601392 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=3 order=CB engine=B cycles=11560073 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=3 order=CB engine=A cycles=1018281 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=3 order=CB engine=C cycles=4627195 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=3 order=CB engine=B cycles=18471245 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=3 order=CB engine=A cycles=1020081 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=3 order=CB engine=C cycles=2558416 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=3 order=CB engine=B cycles=3030932 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=3 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=3 order=CB engine=C cycles=3842716 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=3 order=CB engine=B cycles=5969165 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=3 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=3 order=CB engine=C cycles=4403674 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=3 order=CB engine=B cycles=11926520 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=3 order=CB engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=3 order=CB engine=C cycles=4464760 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=3 order=CB engine=B cycles=18711515 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=3 order=CB engine=A cycles=1022148 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=3 order=CB engine=C cycles=1769275 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=3 order=CB engine=B cycles=2946539 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=3 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=3 order=CB engine=C cycles=2879098 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=3 order=CB engine=B cycles=5834528 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=3 order=CB engine=A cycles=1021914 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=3 order=CB engine=C cycles=3719323 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=3 order=CB engine=B cycles=11554619 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=3 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=3 order=CB engine=C cycles=3773299 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=3 order=CB engine=B cycles=18485318 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=3 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=3 order=CB engine=C cycles=1859035 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=3 order=CB engine=B cycles=2933522 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=3 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=3 order=CB engine=C cycles=3810961 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=3 order=CB engine=B cycles=5849852 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=3 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=3 order=CB engine=C cycles=5496088 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=3 order=CB engine=B cycles=11603906 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=3 order=CB engine=A cycles=1021329 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=3 order=CB engine=C cycles=5515774 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=3 order=CB engine=B cycles=18439640 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=3 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=3 order=CB engine=C cycles=2748751 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=3 order=CB engine=B cycles=3058772 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=3 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=3 order=CB engine=C cycles=4375747 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=3 order=CB engine=B cycles=6097733 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=3 order=CB engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=3 order=CB engine=C cycles=5044348 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=3 order=CB engine=B cycles=12123113 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=3 order=CB engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=3 order=CB engine=C cycles=5052733 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=3 order=CB engine=B cycles=18897683 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=3 order=CB engine=A cycles=1022304 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=3 order=CB engine=C cycles=2247532 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=3 order=CB engine=B cycles=2996297 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=3 order=CB engine=A cycles=1022454 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=3 order=CB engine=C cycles=4530715 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=3 order=CB engine=B cycles=5957684 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=3 order=CB engine=A cycles=1022925 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=3 order=CB engine=C cycles=6208762 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=3 order=CB engine=B cycles=11981015 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=3 order=CB engine=A cycles=1022304 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=3 order=CB engine=C cycles=6288958 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=3 order=CB engine=B cycles=18749108 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=3 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=3 order=CB engine=C cycles=2369377 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=3 order=CB engine=B cycles=3041825 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=3 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=3 order=CB engine=C cycles=4727393 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=3 order=CB engine=B cycles=6047093 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=3 order=CB engine=A cycles=1012920 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=3 order=CB engine=C cycles=5872549 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=3 order=CB engine=B cycles=12103676 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=3 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=3 order=CB engine=C cycles=5922604 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=3 order=CB engine=B cycles=18898928 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=3 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=3 order=CB engine=C cycles=2691640 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=3 order=CB engine=B cycles=3068645 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=3 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=3 order=CB engine=C cycles=4717990 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=3 order=CB engine=B cycles=6096398 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=3 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=3 order=CB engine=C cycles=5929087 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=3 order=CB engine=B cycles=11900252 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=3 order=CB engine=A cycles=1020471 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=3 order=CB engine=C cycles=6054916 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=3 order=CB engine=B cycles=18753566 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=3 order=CB engine=A cycles=1020171 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=3 order=CB engine=C cycles=1524193 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=3 order=CB engine=B cycles=2857295 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=3 order=CB engine=A cycles=1020969 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=3 order=CB engine=C cycles=3877675 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=3 order=CB engine=B cycles=5743415 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=3 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=3 order=CB engine=C cycles=6553000 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=3 order=CB engine=B cycles=11592557 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=3 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=3 order=CB engine=C cycles=6622240 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=3 order=CB engine=B cycles=18179738 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=3 order=CB engine=A cycles=1019370 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=3 order=CB engine=C cycles=2476147 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=3 order=CB engine=B cycles=2990072 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=3 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=3 order=CB engine=C cycles=4730266 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=3 order=CB engine=B cycles=5936432 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=3 order=CB engine=A cycles=1019661 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=3 order=CB engine=C cycles=6407827 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=3 order=CB engine=B cycles=11815460 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=3 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=3 order=CB engine=C cycles=6524569 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=3 order=CB engine=B cycles=18636653 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=3 order=CB engine=A cycles=1014633 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=3 order=CB engine=C cycles=1680904 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=3 order=CB engine=B cycles=2891564 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=3 order=CB engine=A cycles=1015230 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=3 order=CB engine=C cycles=3634411 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=3 order=CB engine=B cycles=5754221 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=3 order=CB engine=A cycles=1015134 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=3 order=CB engine=C cycles=4583965 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=3 order=CB engine=B cycles=11528255 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=3 order=CB engine=A cycles=1014639 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=3 order=CB engine=C cycles=4676704 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=3 order=CB engine=B cycles=18305884 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=3 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=3 order=CB engine=C cycles=2099965 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=3 order=CB engine=B cycles=2991800 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=3 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=3 order=CB engine=C cycles=3604285 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=3 order=CB engine=B cycles=5926463 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=3 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=3 order=CB engine=C cycles=4136485 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=3 order=CB engine=B cycles=11712530 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=3 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=3 order=CB engine=C cycles=4219687 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=3 order=CB engine=B cycles=18508988 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=3 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=3 order=CB engine=C cycles=2337688 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=3 order=CB engine=B cycles=2982647 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=3 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=3 order=CB engine=C cycles=3402028 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=3 order=CB engine=B cycles=5850476 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=3 order=CB engine=A cycles=1018956 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=3 order=CB engine=C cycles=4566355 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=3 order=CB engine=B cycles=11789060 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=3 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=3 order=CB engine=C cycles=4621936 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=3 order=CB engine=B cycles=18503891 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=3 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=3 order=CB engine=C cycles=2448466 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=3 order=CB engine=B cycles=3026045 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=3 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=3 order=CB engine=C cycles=4398679 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=3 order=CB engine=B cycles=5996840 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=3 order=CB engine=A cycles=1014381 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=3 order=CB engine=C cycles=6177313 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=3 order=CB engine=B cycles=11955779 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=3 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=3 order=CB engine=C cycles=6240736 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=3 order=CB engine=B cycles=18820532 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=3 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=3 order=CB engine=C cycles=2621170 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=3 order=CB engine=B cycles=3034805 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=3 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=3 order=CB engine=C cycles=3411262 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=3 order=CB engine=B cycles=5959811 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=3 order=CB engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=3 order=CB engine=C cycles=4895416 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=3 order=CB engine=B cycles=12042182 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=3 order=CB engine=A cycles=1030701 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=3 order=CB engine=C cycles=4894144 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=3 order=CB engine=B cycles=18706700 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=3 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=3 order=CB engine=C cycles=2465971 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=3 order=CB engine=B cycles=3003371 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=3 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=3 order=CB engine=C cycles=4936354 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=3 order=CB engine=B cycles=6000092 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=3 order=CB engine=A cycles=1028316 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=3 order=CB engine=C cycles=6434518 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=3 order=CB engine=B cycles=11843969 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=3 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=3 order=CB engine=C cycles=6429487 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=3 order=CB engine=B cycles=18769919 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=4 order=BC engine=A cycles=1015566 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=4 order=BC engine=B cycles=3088903 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=4 order=BC engine=C cycles=2092969 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=4 order=BC engine=A cycles=1015440 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=4 order=BC engine=B cycles=6152869 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=4 order=BC engine=C cycles=4269343 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=4 order=BC engine=A cycles=1015557 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=4 order=BC engine=B cycles=12281275 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=4 order=BC engine=C cycles=6895711 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=4 order=BC engine=A cycles=1015629 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=4 order=BC engine=B cycles=19175566 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=4 order=BC engine=C cycles=7002430 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=4 order=BC engine=A cycles=1014048 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=4 order=BC engine=B cycles=3089023 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=4 order=BC engine=C cycles=2397526 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=4 order=BC engine=A cycles=1014165 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=4 order=BC engine=B cycles=6152833 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=4 order=BC engine=C cycles=4529299 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=4 order=BC engine=A cycles=1014222 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=4 order=BC engine=B cycles=12282079 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=4 order=BC engine=C cycles=5089170 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=4 order=BC engine=A cycles=1014024 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=4 order=BC engine=B cycles=19176265 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=4 order=BC engine=C cycles=5171194 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=4 order=BC engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=4 order=BC engine=B cycles=3089041 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=4 order=BC engine=C cycles=1993450 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=4 order=BC engine=A cycles=1014573 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=4 order=BC engine=B cycles=6152362 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=4 order=BC engine=C cycles=4172596 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=4 order=BC engine=A cycles=1014285 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=4 order=BC engine=B cycles=12282106 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=4 order=BC engine=C cycles=5154718 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=4 order=BC engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=4 order=BC engine=B cycles=19176043 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=4 order=BC engine=C cycles=5228305 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=4 order=BC engine=A cycles=1018698 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=4 order=BC engine=B cycles=3088171 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=4 order=BC engine=C cycles=1795033 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=4 order=BC engine=A cycles=1018605 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=4 order=BC engine=B cycles=6152701 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=4 order=BC engine=C cycles=3966049 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=4 order=BC engine=A cycles=1018455 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=4 order=BC engine=B cycles=12282601 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=4 order=BC engine=C cycles=6328378 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=4 order=BC engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=4 order=BC engine=B cycles=19175953 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=4 order=BC engine=C cycles=6367987 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=4 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=4 order=BC engine=B cycles=3088894 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=4 order=BC engine=C cycles=2084521 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=4 order=BC engine=A cycles=1018128 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=4 order=BC engine=B cycles=6152845 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=4 order=BC engine=C cycles=4335808 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=4 order=BC engine=A cycles=1018662 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=4 order=BC engine=B cycles=12280729 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=4 order=BC engine=C cycles=4811863 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=4 order=BC engine=A cycles=1017990 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=4 order=BC engine=B cycles=19175017 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=4 order=BC engine=C cycles=4797844 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=4 order=BC engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=4 order=BC engine=B cycles=3088999 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=4 order=BC engine=C cycles=2584789 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=4 order=BC engine=A cycles=1020696 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=4 order=BC engine=B cycles=6152725 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=4 order=BC engine=C cycles=3893152 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=4 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=4 order=BC engine=B cycles=12282052 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=4 order=BC engine=C cycles=4470682 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=4 order=BC engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=4 order=BC engine=B cycles=19175977 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=4 order=BC engine=C cycles=4478146 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=4 order=BC engine=A cycles=1022052 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=4 order=BC engine=B cycles=3088540 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=4 order=BC engine=C cycles=1824829 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=4 order=BC engine=A cycles=1021746 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=4 order=BC engine=B cycles=6152809 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=4 order=BC engine=C cycles=2952064 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=4 order=BC engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=4 order=BC engine=B cycles=12281314 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=4 order=BC engine=C cycles=3851857 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=4 order=BC engine=A cycles=1021947 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=4 order=BC engine=B cycles=19175164 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=4 order=BC engine=C cycles=3837100 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=4 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=4 order=BC engine=B cycles=3088987 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=4 order=BC engine=C cycles=1893382 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=4 order=BC engine=A cycles=1021473 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=4 order=BC engine=B cycles=6152926 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=4 order=BC engine=C cycles=3943627 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=4 order=BC engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=4 order=BC engine=B cycles=12282439 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=4 order=BC engine=C cycles=5702725 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=4 order=BC engine=A cycles=1021194 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=4 order=BC engine=B cycles=19175656 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=4 order=BC engine=C cycles=5615464 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=4 order=BC engine=A cycles=1025166 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=4 order=BC engine=B cycles=3088060 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=4 order=BC engine=C cycles=2765047 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=4 order=BC engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=4 order=BC engine=B cycles=6152254 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=4 order=BC engine=C cycles=4411597 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=4 order=BC engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=4 order=BC engine=B cycles=12281101 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=4 order=BC engine=C cycles=5070094 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=4 order=BC engine=A cycles=1024689 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=4 order=BC engine=B cycles=19176064 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=4 order=BC engine=C cycles=5073754 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=4 order=BC engine=A cycles=1022751 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=4 order=BC engine=B cycles=3088426 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=4 order=BC engine=C cycles=2276944 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=4 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=4 order=BC engine=B cycles=6152851 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=4 order=BC engine=C cycles=4599265 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=4 order=BC engine=A cycles=1022979 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=4 order=BC engine=B cycles=12281674 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=4 order=BC engine=C cycles=6306301 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=4 order=BC engine=A cycles=1022946 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=4 order=BC engine=B cycles=19175845 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=4 order=BC engine=C cycles=6393607 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=4 order=BC engine=A cycles=1013274 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=4 order=BC engine=B cycles=3088621 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=4 order=BC engine=C cycles=2391631 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=4 order=BC engine=A cycles=1013367 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=4 order=BC engine=B cycles=6152836 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=4 order=BC engine=C cycles=4778692 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=4 order=BC engine=A cycles=1013250 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=4 order=BC engine=B cycles=12281980 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=4 order=BC engine=C cycles=5908288 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=4 order=BC engine=A cycles=1012911 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=4 order=BC engine=B cycles=19175545 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=4 order=BC engine=C cycles=5981887 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=4 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=4 order=BC engine=B cycles=3088960 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=4 order=BC engine=C cycles=2703505 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=4 order=BC engine=A cycles=1020927 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=4 order=BC engine=B cycles=6152695 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=4 order=BC engine=C cycles=4749658 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=4 order=BC engine=A cycles=1021230 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=4 order=BC engine=B cycles=12282511 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=4 order=BC engine=C cycles=5964616 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=4 order=BC engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=4 order=BC engine=B cycles=19175377 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=4 order=BC engine=C cycles=6094216 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=4 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=4 order=BC engine=B cycles=3088927 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=4 order=BC engine=C cycles=1623838 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=4 order=BC engine=A cycles=1020996 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=4 order=BC engine=B cycles=6152782 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=4 order=BC engine=C cycles=4127671 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=4 order=BC engine=A cycles=1020798 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=4 order=BC engine=B cycles=12281563 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=4 order=BC engine=C cycles=6871114 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=4 order=BC engine=A cycles=1020975 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=4 order=BC engine=B cycles=19175002 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=4 order=BC engine=C cycles=7016212 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=4 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=4 order=BC engine=B cycles=3088993 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=4 order=BC engine=C cycles=2514718 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=4 order=BC engine=A cycles=1019025 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=4 order=BC engine=B cycles=6152716 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=4 order=BC engine=C cycles=4800598 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=4 order=BC engine=A cycles=1019646 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=4 order=BC engine=B cycles=12282433 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=4 order=BC engine=C cycles=6504301 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=4 order=BC engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=4 order=BC engine=B cycles=19175233 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=4 order=BC engine=C cycles=6642352 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=4 order=BC engine=A cycles=1015263 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=4 order=BC engine=B cycles=3088111 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=4 order=BC engine=C cycles=1696246 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=4 order=BC engine=A cycles=1014957 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=4 order=BC engine=B cycles=6152809 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=4 order=BC engine=C cycles=3750976 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=4 order=BC engine=A cycles=1014777 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=4 order=BC engine=B cycles=12281914 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=4 order=BC engine=C cycles=4724740 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=4 order=BC engine=A cycles=1015233 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=4 order=BC engine=B cycles=19176265 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=4 order=BC engine=C cycles=4808143 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=4 order=BC engine=A cycles=1012527 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=4 order=BC engine=B cycles=3088927 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=4 order=BC engine=C cycles=2148874 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=4 order=BC engine=A cycles=1012902 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=4 order=BC engine=B cycles=6152872 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=4 order=BC engine=C cycles=3669247 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=4 order=BC engine=A cycles=1012815 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=4 order=BC engine=B cycles=12281539 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=4 order=BC engine=C cycles=4216615 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=4 order=BC engine=A cycles=1012770 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=4 order=BC engine=B cycles=19175827 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=4 order=BC engine=C cycles=4303282 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=4 order=BC engine=A cycles=1018953 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=4 order=BC engine=B cycles=3088600 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=4 order=BC engine=C cycles=2380342 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=4 order=BC engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=4 order=BC engine=B cycles=6152887 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=4 order=BC engine=C cycles=3471226 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=4 order=BC engine=A cycles=1019013 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=4 order=BC engine=B cycles=12282628 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=4 order=BC engine=C cycles=4674562 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=4 order=BC engine=A cycles=1018863 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=4 order=BC engine=B cycles=19175551 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=4 order=BC engine=C cycles=4725862 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=4 order=BC engine=A cycles=1014534 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=4 order=BC engine=B cycles=3089011 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=4 order=BC engine=C cycles=2467342 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=4 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=4 order=BC engine=B cycles=6152917 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=4 order=BC engine=C cycles=4446364 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=4 order=BC engine=A cycles=1014678 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=4 order=BC engine=B cycles=12281668 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=4 order=BC engine=C cycles=6287854 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=4 order=BC engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=4 order=BC engine=B cycles=19175593 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=4 order=BC engine=C cycles=6318112 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=4 order=BC engine=A cycles=1030713 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=4 order=BC engine=B cycles=3088936 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=4 order=BC engine=C cycles=2632336 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=4 order=BC engine=A cycles=1030497 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=4 order=BC engine=B cycles=6152314 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=4 order=BC engine=C cycles=3431125 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=4 order=BC engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=4 order=BC engine=B cycles=12280927 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=4 order=BC engine=C cycles=4930186 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=4 order=BC engine=A cycles=1030566 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=4 order=BC engine=B cycles=19175804 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=4 order=BC engine=C cycles=4919692 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=4 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=4 order=BC engine=B cycles=3088099 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=4 order=BC engine=C cycles=2503048 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=4 order=BC engine=A cycles=1028199 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=4 order=BC engine=B cycles=6152872 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=4 order=BC engine=C cycles=5040580 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=4 order=BC engine=A cycles=1028055 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=4 order=BC engine=B cycles=12280543 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=4 order=BC engine=C cycles=6556270 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=4 order=BC engine=A cycles=1028925 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=4 order=BC engine=B cycles=19175770 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=4 order=BC engine=C cycles=6491653 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=5 order=CB engine=A cycles=1015578 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=5 order=CB engine=C cycles=2067250 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=0 round=5 order=CB engine=B cycles=2994320 hash=1593261766 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=5 order=CB engine=A cycles=1015560 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=5 order=CB engine=C cycles=4178857 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=0 round=5 order=CB engine=B cycles=5996567 hash=1602601284 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=5 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=5 order=CB engine=C cycles=6726928 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=0 round=5 order=CB engine=B cycles=11780138 hash=2554559858 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=5 order=CB engine=A cycles=1014813 hash=2813799300 input_hash=467806570 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=5 order=CB engine=C cycles=6825082 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=0 round=5 order=CB engine=B cycles=18568979 hash=883232325 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=5 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=5 order=CB engine=C cycles=2367616 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=1 round=5 order=CB engine=B cycles=2966783 hash=4111401738 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=5 order=CB engine=A cycles=1014282 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=5 order=CB engine=C cycles=4420573 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=1 round=5 order=CB engine=B cycles=5954591 hash=2505517266 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=5 order=CB engine=A cycles=1014507 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=5 order=CB engine=C cycles=4957792 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=1 round=5 order=CB engine=B cycles=11540342 hash=2431318233 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=5 order=CB engine=A cycles=1013724 hash=1642002653 input_hash=2428466663 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=5 order=CB engine=C cycles=5044594 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=1 round=5 order=CB engine=B cycles=18409277 hash=183923533 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=5 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=5 order=CB engine=C cycles=1973257 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=2 round=5 order=CB engine=B cycles=2991842 hash=3989356787 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=5 order=CB engine=A cycles=1014324 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=5 order=CB engine=C cycles=4143470 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=2 round=5 order=CB engine=B cycles=6013955 hash=4066145633 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=5 order=CB engine=A cycles=1013823 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=5 order=CB engine=C cycles=5095838 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=2 round=5 order=CB engine=B cycles=11925053 hash=414897008 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=5 order=CB engine=A cycles=1014330 hash=629123196 input_hash=2412661925 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=5 order=CB engine=C cycles=5173606 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=2 round=5 order=CB engine=B cycles=18868268 hash=960122395 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=5 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=5 order=CB engine=C cycles=1719058 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=3 round=5 order=CB engine=B cycles=2866781 hash=1239890863 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=5 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=5 order=CB engine=C cycles=3792475 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=3 round=5 order=CB engine=B cycles=5848514 hash=4111802379 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=5 order=CB engine=A cycles=1018260 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=5 order=CB engine=C cycles=6082939 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=3 round=5 order=CB engine=B cycles=11632136 hash=3004112728 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=5 order=CB engine=A cycles=1018815 hash=33529283 input_hash=105528520 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=5 order=CB engine=C cycles=6145189 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=3 round=5 order=CB engine=B cycles=18448403 hash=2565532480 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=5 order=CB engine=A cycles=1018254 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=5 order=CB engine=C cycles=1990363 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=4 round=5 order=CB engine=B cycles=2894213 hash=2585615069 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=5 order=CB engine=A cycles=1017945 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=5 order=CB engine=C cycles=4112764 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=4 round=5 order=CB engine=B cycles=5763047 hash=4188273047 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=5 order=CB engine=A cycles=1017768 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=5 order=CB engine=C cycles=4601392 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=4 round=5 order=CB engine=B cycles=11560073 hash=1376253485 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=5 order=CB engine=A cycles=1018281 hash=3086480991 input_hash=2132421213 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=5 order=CB engine=C cycles=4627195 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=4 round=5 order=CB engine=B cycles=18471245 hash=38291943 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=5 order=CB engine=A cycles=1020081 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=5 order=CB engine=C cycles=2558416 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=5 round=5 order=CB engine=B cycles=3030932 hash=3815449216 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=5 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=5 order=CB engine=C cycles=3842716 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=5 round=5 order=CB engine=B cycles=5969165 hash=1473720100 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=5 order=CB engine=A cycles=1020579 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=5 order=CB engine=C cycles=4403674 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=5 round=5 order=CB engine=B cycles=11926520 hash=2472797254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=5 order=CB engine=A cycles=1020564 hash=3195355304 input_hash=4205696797 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=5 order=CB engine=C cycles=4464760 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=5 round=5 order=CB engine=B cycles=18711515 hash=520690867 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=5 order=CB engine=A cycles=1022148 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=5 order=CB engine=C cycles=1769275 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=6 round=5 order=CB engine=B cycles=2946539 hash=3119391100 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=5 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=5 order=CB engine=C cycles=2879098 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=6 round=5 order=CB engine=B cycles=5834528 hash=1364676847 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=5 order=CB engine=A cycles=1021914 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=5 order=CB engine=C cycles=3719323 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=6 round=5 order=CB engine=B cycles=11554619 hash=3790909960 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=5 order=CB engine=A cycles=1021911 hash=1108468746 input_hash=1779355846 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=5 order=CB engine=C cycles=3773299 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=6 round=5 order=CB engine=B cycles=18485318 hash=56756730 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=5 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=5 order=CB engine=C cycles=1859035 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=7 round=5 order=CB engine=B cycles=2933522 hash=674244747 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=5 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=5 order=CB engine=C cycles=3810961 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=7 round=5 order=CB engine=B cycles=5849852 hash=1824827360 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=5 order=CB engine=A cycles=1021866 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=5 order=CB engine=C cycles=5496088 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=7 round=5 order=CB engine=B cycles=11603906 hash=2434689001 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=5 order=CB engine=A cycles=1021329 hash=2595513367 input_hash=595739547 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=5 order=CB engine=C cycles=5515774 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=7 round=5 order=CB engine=B cycles=18439640 hash=2391929569 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=5 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=5 order=CB engine=C cycles=2748751 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=8 round=5 order=CB engine=B cycles=3058772 hash=1663095561 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=5 order=CB engine=A cycles=1025037 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=5 order=CB engine=C cycles=4375747 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=8 round=5 order=CB engine=B cycles=6097733 hash=3831995765 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=5 order=CB engine=A cycles=1025247 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=5 order=CB engine=C cycles=5044348 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=8 round=5 order=CB engine=B cycles=12123101 hash=1556606822 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=5 order=CB engine=A cycles=1025259 hash=3695713553 input_hash=2279912189 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=5 order=CB engine=C cycles=5052733 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=8 round=5 order=CB engine=B cycles=18897653 hash=1621810725 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=5 order=CB engine=A cycles=1022307 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=5 order=CB engine=C cycles=2248027 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=9 round=5 order=CB engine=B cycles=2996297 hash=2525174241 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=5 order=CB engine=A cycles=1022454 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=5 order=CB engine=C cycles=4530715 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=9 round=5 order=CB engine=B cycles=5957684 hash=1738851629 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=5 order=CB engine=A cycles=1022925 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=5 order=CB engine=C cycles=6208762 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=9 round=5 order=CB engine=B cycles=11981015 hash=1656053205 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=5 order=CB engine=A cycles=1022304 hash=1222369690 input_hash=1236795942 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=5 order=CB engine=C cycles=6288958 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=9 round=5 order=CB engine=B cycles=18749108 hash=1871440346 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=5 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=5 order=CB engine=C cycles=2369377 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=10 round=5 order=CB engine=B cycles=3041825 hash=1004998846 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=5 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=5 order=CB engine=C cycles=4727393 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=10 round=5 order=CB engine=B cycles=6047093 hash=3032592695 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=5 order=CB engine=A cycles=1012920 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=5 order=CB engine=C cycles=5872549 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=10 round=5 order=CB engine=B cycles=12103676 hash=2097365185 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=5 order=CB engine=A cycles=1013427 hash=1025205244 input_hash=1595691027 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=5 order=CB engine=C cycles=5922604 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=10 round=5 order=CB engine=B cycles=18898928 hash=3186050726 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=5 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=5 order=CB engine=C cycles=2691640 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=11 round=5 order=CB engine=B cycles=3068645 hash=4009607156 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=5 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=5 order=CB engine=C cycles=4717990 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=11 round=5 order=CB engine=B cycles=6096398 hash=2262880773 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=5 order=CB engine=A cycles=1020921 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=5 order=CB engine=C cycles=5929087 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=11 round=5 order=CB engine=B cycles=11900252 hash=546341287 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=5 order=CB engine=A cycles=1020471 hash=1120755938 input_hash=793011849 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=5 order=CB engine=C cycles=6054916 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=11 round=5 order=CB engine=B cycles=18753566 hash=3365284596 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=5 order=CB engine=A cycles=1020171 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=5 order=CB engine=C cycles=1524193 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=12 round=5 order=CB engine=B cycles=2857295 hash=1953799877 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=5 order=CB engine=A cycles=1020969 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=5 order=CB engine=C cycles=3877675 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=12 round=5 order=CB engine=B cycles=5743415 hash=1606560789 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=5 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=5 order=CB engine=C cycles=6553000 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=12 round=5 order=CB engine=B cycles=11592557 hash=2779840118 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=5 order=CB engine=A cycles=1021053 hash=1485449497 input_hash=4264135260 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=5 order=CB engine=C cycles=6622240 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=12 round=5 order=CB engine=B cycles=18179738 hash=1781791257 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=5 order=CB engine=A cycles=1019370 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=5 order=CB engine=C cycles=2476147 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=13 round=5 order=CB engine=B cycles=2990072 hash=1030619972 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=5 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=5 order=CB engine=C cycles=4730266 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=13 round=5 order=CB engine=B cycles=5936432 hash=2403292564 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=5 order=CB engine=A cycles=1019661 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=5 order=CB engine=C cycles=6407827 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=13 round=5 order=CB engine=B cycles=11815460 hash=2501534024 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=5 order=CB engine=A cycles=1019871 hash=2269032388 input_hash=1132637484 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=5 order=CB engine=C cycles=6524569 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=13 round=5 order=CB engine=B cycles=18636653 hash=2659199900 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=5 order=CB engine=A cycles=1014633 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=5 order=CB engine=C cycles=1680904 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=14 round=5 order=CB engine=B cycles=2891564 hash=597842421 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=5 order=CB engine=A cycles=1015230 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=5 order=CB engine=C cycles=3634411 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=14 round=5 order=CB engine=B cycles=5754221 hash=3863754539 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=5 order=CB engine=A cycles=1015134 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=5 order=CB engine=C cycles=4583965 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=14 round=5 order=CB engine=B cycles=11528255 hash=1438171327 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=5 order=CB engine=A cycles=1014639 hash=2468195462 input_hash=2542039628 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=5 order=CB engine=C cycles=4676704 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=14 round=5 order=CB engine=B cycles=18305884 hash=89253952 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=5 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=5 order=CB engine=C cycles=2099965 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=15 round=5 order=CB engine=B cycles=2991800 hash=2757423691 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=5 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=5 order=CB engine=C cycles=3604285 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=15 round=5 order=CB engine=B cycles=5926463 hash=2009116158 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=5 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=5 order=CB engine=C cycles=4136485 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=15 round=5 order=CB engine=B cycles=11712530 hash=887211384 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=5 order=CB engine=A cycles=1012908 hash=402964535 input_hash=2471610200 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=5 order=CB engine=C cycles=4219687 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=15 round=5 order=CB engine=B cycles=18508988 hash=2989499106 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=5 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=5 order=CB engine=C cycles=2337688 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=16 round=5 order=CB engine=B cycles=2982647 hash=1465999711 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=5 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=5 order=CB engine=C cycles=3402028 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=16 round=5 order=CB engine=B cycles=5850476 hash=359962958 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=5 order=CB engine=A cycles=1018956 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=5 order=CB engine=C cycles=4566355 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=16 round=5 order=CB engine=B cycles=11789060 hash=4013285775 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=5 order=CB engine=A cycles=1019205 hash=3165782970 input_hash=1673411054 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=5 order=CB engine=C cycles=4621936 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=16 round=5 order=CB engine=B cycles=18503891 hash=3890986719 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=5 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=5 order=CB engine=C cycles=2448466 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=17 round=5 order=CB engine=B cycles=3026045 hash=907895542 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=5 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=5 order=CB engine=C cycles=4398679 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=17 round=5 order=CB engine=B cycles=5996840 hash=2089672965 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=5 order=CB engine=A cycles=1014381 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=5 order=CB engine=C cycles=6177313 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=17 round=5 order=CB engine=B cycles=11955779 hash=856035375 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=5 order=CB engine=A cycles=1014774 hash=4018392217 input_hash=2770341350 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=5 order=CB engine=C cycles=6240736 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=17 round=5 order=CB engine=B cycles=18820532 hash=3334450722 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=5 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=5 order=CB engine=C cycles=2621170 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=18 round=5 order=CB engine=B cycles=3034805 hash=2298998567 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=5 order=CB engine=A cycles=1030830 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=5 order=CB engine=C cycles=3411262 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=18 round=5 order=CB engine=B cycles=5959811 hash=2595274366 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=5 order=CB engine=A cycles=1030527 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=5 order=CB engine=C cycles=4895416 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=18 round=5 order=CB engine=B cycles=12042182 hash=3206397584 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=5 order=CB engine=A cycles=1030701 hash=2972142620 input_hash=3317017625 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=5 order=CB engine=C cycles=4894144 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=18 round=5 order=CB engine=B cycles=18706700 hash=382422962 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=5 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=5 order=CB engine=C cycles=2465971 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=4 sample=19 round=5 order=CB engine=B cycles=3003371 hash=2665720068 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=5 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=5 order=CB engine=C cycles=4936354 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=8 sample=19 round=5 order=CB engine=B cycles=6000092 hash=4182242250 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=5 order=CB engine=A cycles=1028316 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=5 order=CB engine=C cycles=6434518 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=16 sample=19 round=5 order=CB engine=B cycles=11843969 hash=942651073 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=5 order=CB engine=A cycles=1029291 hash=580999386 input_hash=3234370254 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=5 order=CB engine=C cycles=6429487 hash=301766619 match=PASS expected=PASS
+A4_ROW dataset=shd T=25 sample=19 round=5 order=CB engine=B cycles=18769919 hash=301766619 match=PASS expected=PASS
+A4_SUMMARY dataset=shd status=PASS rows=1440

@@ -1,0 +1,53 @@
+{
+  "amendment_id": "CIE6053-A2-STATUS-AMENDMENT-2026-11-27",
+  "issued_at": "2026-11-27T12:25:09.891813+00:00",
+  "authority": "Project-owner review 2026-11-27 (delegated audit session); supervisor counter-sign pending",
+  "prior_decision": {
+    "file": "A2_SUPERVISOR_APPROVAL.json",
+    "status": "PASS",
+    "review_status": "SUPERVISOR_APPROVED",
+    "preserved_unchanged": true
+  },
+  "amended_decision": {
+    "A2": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN",
+    "output_equality": "PASS",
+    "mnist_timing": "PASS",
+    "nmnist_timing": "PASS",
+    "shd_timing": "CONDITIONAL_CACHE_CONTAMINATED",
+    "gate_effect": "A2 is not a clean timing pass until the SHD hygiene rerun is complete."
+  },
+  "evidence": {
+    "audit": "A2_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "2ba21817026f1900ca12f30b6e226aec8a36ba1950971b60c65f82294eeef5fe",
+    "key_numbers": {
+      "mnist": {
+        "hygiene_flag": "STABLE",
+        "B_after_C_minus_after_A_cycles": -1380.0,
+        "B_after_C_minus_after_A_pct": -0.003213557973144715,
+        "max_round_range_pct": 0.040632753519258796
+      },
+      "shd": {
+        "hygiene_flag": "CACHE_CROSSTALK_SUSPECTED",
+        "B_after_C_minus_after_A_cycles": -691237.5,
+        "B_after_C_minus_after_A_pct": -3.5793237537074183,
+        "max_round_range_pct": 6.658562779228127
+      },
+      "nmnist": {
+        "hygiene_flag": "STABLE",
+        "B_after_C_minus_after_A_cycles": -7158.0,
+        "B_after_C_minus_after_A_pct": -0.011292377503990649,
+        "max_round_range_pct": 0.15321251993952587
+      }
+    }
+  },
+  "constraints": [
+    "All A2 output hashes and PASS rows remain valid; only SHD timing interpretation changes.",
+    "No board access was used for this amendment.",
+    "A2_SUPERVISOR_APPROVAL.json is retained as the historical approval; it is not rewritten."
+  ],
+  "next": [
+    "Offline: publish A2 hygiene rerun protocol (warmup, cache separation, predecessor strata).",
+    "Board: rerun SHD A/B/C with hygiene only after explicit authorization.",
+    "Until then, do not present SHD A/B or A/C as formal timing conclusions."
+  ]
+}

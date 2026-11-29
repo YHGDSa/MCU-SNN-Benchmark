@@ -1,0 +1,398 @@
+{
+  "firmware_selftest": {
+    "cases": [
+      {
+        "name": "mnist-00",
+        "hash": 205335108,
+        "input_spike_rate": 0.08071428571428571,
+        "zero_bits": 18018
+      },
+      {
+        "name": "mnist-01",
+        "hash": 1539977066,
+        "input_spike_rate": 0.08948979591836735,
+        "zero_bits": 17846
+      },
+      {
+        "name": "mnist-02",
+        "hash": 385178933,
+        "input_spike_rate": 0.15658163265306121,
+        "zero_bits": 16531
+      },
+      {
+        "name": "mnist-03",
+        "hash": 3720933379,
+        "input_spike_rate": 0.1408673469387755,
+        "zero_bits": 16839
+      },
+      {
+        "name": "mnist-04",
+        "hash": 2451686119,
+        "input_spike_rate": 0.11591836734693878,
+        "zero_bits": 17328
+      },
+      {
+        "name": "mnist-05",
+        "hash": 1160503280,
+        "input_spike_rate": 0.17653061224489797,
+        "zero_bits": 16140
+      },
+      {
+        "name": "mnist-06",
+        "hash": 3303797742,
+        "input_spike_rate": 0.12214285714285714,
+        "zero_bits": 17206
+      },
+      {
+        "name": "mnist-07",
+        "hash": 2794624763,
+        "input_spike_rate": 0.18076530612244898,
+        "zero_bits": 16057
+      },
+      {
+        "name": "mnist-08",
+        "hash": 1727677797,
+        "input_spike_rate": 0.09224489795918367,
+        "zero_bits": 17792
+      },
+      {
+        "name": "mnist-09",
+        "hash": 2237728311,
+        "input_spike_rate": 0.11168367346938776,
+        "zero_bits": 17411
+      },
+      {
+        "name": "mnist-10",
+        "hash": 462558605,
+        "input_spike_rate": 0.12658163265306122,
+        "zero_bits": 17119
+      },
+      {
+        "name": "mnist-11",
+        "hash": 2612732402,
+        "input_spike_rate": 0.07933673469387754,
+        "zero_bits": 18045
+      },
+      {
+        "name": "mnist-12",
+        "hash": 383687040,
+        "input_spike_rate": 0.10357142857142858,
+        "zero_bits": 17570
+      },
+      {
+        "name": "mnist-13",
+        "hash": 2224816652,
+        "input_spike_rate": 0.07841836734693877,
+        "zero_bits": 18063
+      },
+      {
+        "name": "mnist-14",
+        "hash": 3256001921,
+        "input_spike_rate": 0.13275510204081634,
+        "zero_bits": 16998
+      },
+      {
+        "name": "mnist-15",
+        "hash": 386471951,
+        "input_spike_rate": 0.14127551020408163,
+        "zero_bits": 16831
+      },
+      {
+        "name": "bernoulli-0.1%",
+        "hash": 3695869580,
+        "input_spike_rate": 0.0009693877551020408,
+        "zero_bits": 19581
+      },
+      {
+        "name": "bernoulli-1.0%",
+        "hash": 3847138082,
+        "input_spike_rate": 0.008622448979591836,
+        "zero_bits": 19431
+      },
+      {
+        "name": "bernoulli-2.0%",
+        "hash": 1839875389,
+        "input_spike_rate": 0.018979591836734692,
+        "zero_bits": 19228
+      },
+      {
+        "name": "bernoulli-4.0%",
+        "hash": 2634155457,
+        "input_spike_rate": 0.03903061224489796,
+        "zero_bits": 18835
+      },
+      {
+        "name": "bernoulli-8.0%",
+        "hash": 3048727940,
+        "input_spike_rate": 0.08005102040816327,
+        "zero_bits": 18031
+      },
+      {
+        "name": "bernoulli-13.0%",
+        "hash": 1600245543,
+        "input_spike_rate": 0.13244897959183674,
+        "zero_bits": 17004
+      },
+      {
+        "name": "bernoulli-25.0%",
+        "hash": 3554992983,
+        "input_spike_rate": 0.2535204081632653,
+        "zero_bits": 14631
+      },
+      {
+        "name": "bernoulli-50.0%",
+        "hash": 3196794263,
+        "input_spike_rate": 0.5076530612244898,
+        "zero_bits": 9650
+      },
+      {
+        "name": "bernoulli-75.0%",
+        "hash": 1197378950,
+        "input_spike_rate": 0.7463265306122449,
+        "zero_bits": 4972
+      },
+      {
+        "name": "all-zero",
+        "hash": 1353461190,
+        "input_spike_rate": 0.0,
+        "zero_bits": 19600
+      },
+      {
+        "name": "zeros-4900-layout-1",
+        "hash": 211603284,
+        "input_spike_rate": 0.75,
+        "zero_bits": 4900
+      },
+      {
+        "name": "zeros-2940-layout-1",
+        "hash": 2280620048,
+        "input_spike_rate": 0.85,
+        "zero_bits": 2940
+      },
+      {
+        "name": "zeros-0980-layout-1",
+        "hash": 3338294026,
+        "input_spike_rate": 0.95,
+        "zero_bits": 980
+      },
+      {
+        "name": "zeros-0196-layout-1",
+        "hash": 613718150,
+        "input_spike_rate": 0.99,
+        "zero_bits": 196
+      },
+      {
+        "name": "zeros-0039-layout-1",
+        "hash": 175411387,
+        "input_spike_rate": 0.9980102040816327,
+        "zero_bits": 39
+      },
+      {
+        "name": "zeros-0032-layout-1",
+        "hash": 3918399490,
+        "input_spike_rate": 0.9983673469387755,
+        "zero_bits": 32
+      },
+      {
+        "name": "zeros-0032-layout-2",
+        "hash": 4162936822,
+        "input_spike_rate": 0.9983673469387755,
+        "zero_bits": 32
+      },
+      {
+        "name": "zeros-0032-layout-3",
+        "hash": 727206536,
+        "input_spike_rate": 0.9983673469387755,
+        "zero_bits": 32
+      },
+      {
+        "name": "zeros-0020-layout-1",
+        "hash": 2007159789,
+        "input_spike_rate": 0.9989795918367347,
+        "zero_bits": 20
+      },
+      {
+        "name": "zeros-0020-layout-2",
+        "hash": 2881947930,
+        "input_spike_rate": 0.9989795918367347,
+        "zero_bits": 20
+      },
+      {
+        "name": "zeros-0020-layout-3",
+        "hash": 1260726549,
+        "input_spike_rate": 0.9989795918367347,
+        "zero_bits": 20
+      },
+      {
+        "name": "zeros-0016-layout-1",
+        "hash": 1345293946,
+        "input_spike_rate": 0.9991836734693877,
+        "zero_bits": 16
+      },
+      {
+        "name": "zeros-0016-layout-2",
+        "hash": 2157737582,
+        "input_spike_rate": 0.9991836734693877,
+        "zero_bits": 16
+      },
+      {
+        "name": "zeros-0016-layout-3",
+        "hash": 1912852802,
+        "input_spike_rate": 0.9991836734693877,
+        "zero_bits": 16
+      },
+      {
+        "name": "zeros-0012-layout-1",
+        "hash": 3686493151,
+        "input_spike_rate": 0.9993877551020408,
+        "zero_bits": 12
+      },
+      {
+        "name": "zeros-0012-layout-2",
+        "hash": 2940064502,
+        "input_spike_rate": 0.9993877551020408,
+        "zero_bits": 12
+      },
+      {
+        "name": "zeros-0012-layout-3",
+        "hash": 1506593173,
+        "input_spike_rate": 0.9993877551020408,
+        "zero_bits": 12
+      },
+      {
+        "name": "zeros-0010-layout-1",
+        "hash": 3134884765,
+        "input_spike_rate": 0.9994897959183674,
+        "zero_bits": 10
+      },
+      {
+        "name": "zeros-0010-layout-2",
+        "hash": 302953916,
+        "input_spike_rate": 0.9994897959183674,
+        "zero_bits": 10
+      },
+      {
+        "name": "zeros-0010-layout-3",
+        "hash": 2802572581,
+        "input_spike_rate": 0.9994897959183674,
+        "zero_bits": 10
+      },
+      {
+        "name": "zeros-0009-layout-1",
+        "hash": 1579137260,
+        "input_spike_rate": 0.9995408163265306,
+        "zero_bits": 9
+      },
+      {
+        "name": "zeros-0009-layout-2",
+        "hash": 1072091714,
+        "input_spike_rate": 0.9995408163265306,
+        "zero_bits": 9
+      },
+      {
+        "name": "zeros-0009-layout-3",
+        "hash": 2270927000,
+        "input_spike_rate": 0.9995408163265306,
+        "zero_bits": 9
+      },
+      {
+        "name": "zeros-0008-layout-1",
+        "hash": 1094402227,
+        "input_spike_rate": 0.9995918367346939,
+        "zero_bits": 8
+      },
+      {
+        "name": "zeros-0008-layout-2",
+        "hash": 181544935,
+        "input_spike_rate": 0.9995918367346939,
+        "zero_bits": 8
+      },
+      {
+        "name": "zeros-0008-layout-3",
+        "hash": 2097196806,
+        "input_spike_rate": 0.9995918367346939,
+        "zero_bits": 8
+      },
+      {
+        "name": "zeros-0007-layout-1",
+        "hash": 688218665,
+        "input_spike_rate": 0.9996428571428572,
+        "zero_bits": 7
+      },
+      {
+        "name": "zeros-0007-layout-2",
+        "hash": 2970871720,
+        "input_spike_rate": 0.9996428571428572,
+        "zero_bits": 7
+      },
+      {
+        "name": "zeros-0007-layout-3",
+        "hash": 339746593,
+        "input_spike_rate": 0.9996428571428572,
+        "zero_bits": 7
+      },
+      {
+        "name": "zeros-0006-layout-1",
+        "hash": 4268627682,
+        "input_spike_rate": 0.9996938775510205,
+        "zero_bits": 6
+      },
+      {
+        "name": "zeros-0006-layout-2",
+        "hash": 3049712808,
+        "input_spike_rate": 0.9996938775510205,
+        "zero_bits": 6
+      },
+      {
+        "name": "zeros-0006-layout-3",
+        "hash": 1782845905,
+        "input_spike_rate": 0.9996938775510205,
+        "zero_bits": 6
+      },
+      {
+        "name": "zeros-0004-layout-1",
+        "hash": 2630544039,
+        "input_spike_rate": 0.9997959183673469,
+        "zero_bits": 4
+      },
+      {
+        "name": "zeros-0004-layout-2",
+        "hash": 3056313918,
+        "input_spike_rate": 0.9997959183673469,
+        "zero_bits": 4
+      },
+      {
+        "name": "zeros-0004-layout-3",
+        "hash": 625264113,
+        "input_spike_rate": 0.9997959183673469,
+        "zero_bits": 4
+      },
+      {
+        "name": "zeros-0002-layout-1",
+        "hash": 4106721304,
+        "input_spike_rate": 0.9998979591836735,
+        "zero_bits": 2
+      },
+      {
+        "name": "zeros-0002-layout-2",
+        "hash": 1511098970,
+        "input_spike_rate": 0.9998979591836735,
+        "zero_bits": 2
+      },
+      {
+        "name": "zeros-0002-layout-3",
+        "hash": 1721082778,
+        "input_spike_rate": 0.9998979591836735,
+        "zero_bits": 2
+      },
+      {
+        "name": "zeros-0000-layout-1",
+        "hash": 1267850004,
+        "input_spike_rate": 1.0,
+        "zero_bits": 0
+      }
+    ]
+  },
+  "bit_count": 19600,
+  "reference": "Every packed raster is byte-identical to a measured STM32 input"
+}

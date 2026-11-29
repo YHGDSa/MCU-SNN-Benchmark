@@ -1,0 +1,771 @@
+{
+  "captured_at": "2026-11-26T02:17:48.886099+00:00",
+  "port": "COM8",
+  "baud": 115200,
+  "manifest": "acceptance/tier2/esp32_ann/mnist/manifest.json",
+  "parsed": {
+    "clock_hz": 240000000,
+    "vectors": 106,
+    "runtime": "portable_int8_fc",
+    "rows": [
+      {
+        "name": "mnist-syn-d00-l0",
+        "status": "PASS",
+        "cycles": 2236393,
+        "hash": 3698423492
+      },
+      {
+        "name": "mnist-syn-d00-l1",
+        "status": "PASS",
+        "cycles": 2225051,
+        "hash": 3698423492
+      },
+      {
+        "name": "mnist-syn-d00-l2",
+        "status": "PASS",
+        "cycles": 2222042,
+        "hash": 3698423492
+      },
+      {
+        "name": "mnist-syn-d01-l0",
+        "status": "PASS",
+        "cycles": 2234440,
+        "hash": 1649252616
+      },
+      {
+        "name": "mnist-syn-d01-l1",
+        "status": "PASS",
+        "cycles": 2231643,
+        "hash": 2369678622
+      },
+      {
+        "name": "mnist-syn-d01-l2",
+        "status": "PASS",
+        "cycles": 2236149,
+        "hash": 2569729666
+      },
+      {
+        "name": "mnist-syn-d02-l0",
+        "status": "PASS",
+        "cycles": 2255231,
+        "hash": 2727667649
+      },
+      {
+        "name": "mnist-syn-d02-l1",
+        "status": "PASS",
+        "cycles": 2261129,
+        "hash": 3562764145
+      },
+      {
+        "name": "mnist-syn-d02-l2",
+        "status": "PASS",
+        "cycles": 2253969,
+        "hash": 3890312431
+      },
+      {
+        "name": "mnist-syn-d03-l0",
+        "status": "PASS",
+        "cycles": 2270331,
+        "hash": 382928932
+      },
+      {
+        "name": "mnist-syn-d03-l1",
+        "status": "PASS",
+        "cycles": 2265674,
+        "hash": 180160688
+      },
+      {
+        "name": "mnist-syn-d03-l2",
+        "status": "PASS",
+        "cycles": 2269924,
+        "hash": 2855852005
+      },
+      {
+        "name": "mnist-syn-d04-l0",
+        "status": "PASS",
+        "cycles": 2268713,
+        "hash": 1654552062
+      },
+      {
+        "name": "mnist-syn-d04-l1",
+        "status": "PASS",
+        "cycles": 2273731,
+        "hash": 3245332894
+      },
+      {
+        "name": "mnist-syn-d04-l2",
+        "status": "PASS",
+        "cycles": 2267024,
+        "hash": 368318248
+      },
+      {
+        "name": "mnist-syn-d05-l0",
+        "status": "PASS",
+        "cycles": 2273705,
+        "hash": 4023290334
+      },
+      {
+        "name": "mnist-syn-d05-l1",
+        "status": "PASS",
+        "cycles": 2268761,
+        "hash": 2940063047
+      },
+      {
+        "name": "mnist-syn-d05-l2",
+        "status": "PASS",
+        "cycles": 2278712,
+        "hash": 1165111472
+      },
+      {
+        "name": "mnist-syn-d06-l0",
+        "status": "PASS",
+        "cycles": 2274977,
+        "hash": 973366865
+      },
+      {
+        "name": "mnist-syn-d06-l1",
+        "status": "PASS",
+        "cycles": 2278586,
+        "hash": 4237298781
+      },
+      {
+        "name": "mnist-syn-d06-l2",
+        "status": "PASS",
+        "cycles": 2275049,
+        "hash": 289116999
+      },
+      {
+        "name": "mnist-syn-d07-l0",
+        "status": "PASS",
+        "cycles": 2277848,
+        "hash": 3236695158
+      },
+      {
+        "name": "mnist-syn-d07-l1",
+        "status": "PASS",
+        "cycles": 2275088,
+        "hash": 2448384749
+      },
+      {
+        "name": "mnist-syn-d07-l2",
+        "status": "PASS",
+        "cycles": 2279063,
+        "hash": 3260058599
+      },
+      {
+        "name": "mnist-syn-d08-l0",
+        "status": "PASS",
+        "cycles": 2274521,
+        "hash": 247192781
+      },
+      {
+        "name": "mnist-syn-d08-l1",
+        "status": "PASS",
+        "cycles": 2279858,
+        "hash": 3227665612
+      },
+      {
+        "name": "mnist-syn-d08-l2",
+        "status": "PASS",
+        "cycles": 2272649,
+        "hash": 3807576637
+      },
+      {
+        "name": "mnist-syn-d09-l0",
+        "status": "PASS",
+        "cycles": 2279642,
+        "hash": 3321238090
+      },
+      {
+        "name": "mnist-syn-d09-l1",
+        "status": "PASS",
+        "cycles": 2273792,
+        "hash": 551230186
+      },
+      {
+        "name": "mnist-syn-d09-l2",
+        "status": "PASS",
+        "cycles": 2280047,
+        "hash": 2745943010
+      },
+      {
+        "name": "mnist-syn-d10-l0",
+        "status": "PASS",
+        "cycles": 2273234,
+        "hash": 3862774202
+      },
+      {
+        "name": "mnist-syn-d10-l1",
+        "status": "PASS",
+        "cycles": 2279834,
+        "hash": 2521462550
+      },
+      {
+        "name": "mnist-syn-d10-l2",
+        "status": "PASS",
+        "cycles": 2273420,
+        "hash": 339329705
+      },
+      {
+        "name": "mnist-syn-d11-l0",
+        "status": "PASS",
+        "cycles": 2280548,
+        "hash": 2540711419
+      },
+      {
+        "name": "mnist-syn-d11-l1",
+        "status": "PASS",
+        "cycles": 2272715,
+        "hash": 3588193013
+      },
+      {
+        "name": "mnist-syn-d11-l2",
+        "status": "PASS",
+        "cycles": 2278235,
+        "hash": 4015400275
+      },
+      {
+        "name": "mnist-syn-d12-l0",
+        "status": "PASS",
+        "cycles": 2272844,
+        "hash": 977421142
+      },
+      {
+        "name": "mnist-syn-d12-l1",
+        "status": "PASS",
+        "cycles": 2277908,
+        "hash": 2244827261
+      },
+      {
+        "name": "mnist-syn-d12-l2",
+        "status": "PASS",
+        "cycles": 2269388,
+        "hash": 2830691040
+      },
+      {
+        "name": "mnist-syn-d13-l0",
+        "status": "PASS",
+        "cycles": 2271863,
+        "hash": 3180727230
+      },
+      {
+        "name": "mnist-syn-d13-l1",
+        "status": "PASS",
+        "cycles": 2269220,
+        "hash": 3180727230
+      },
+      {
+        "name": "mnist-syn-d13-l2",
+        "status": "PASS",
+        "cycles": 2271332,
+        "hash": 3180727230
+      },
+      {
+        "name": "mnist-00-T04",
+        "status": "PASS",
+        "cycles": 2229749,
+        "hash": 806109658
+      },
+      {
+        "name": "mnist-00-T08",
+        "status": "PASS",
+        "cycles": 2232827,
+        "hash": 4138079709
+      },
+      {
+        "name": "mnist-00-T16",
+        "status": "PASS",
+        "cycles": 2228264,
+        "hash": 1536039586
+      },
+      {
+        "name": "mnist-00-T25",
+        "status": "PASS",
+        "cycles": 2233859,
+        "hash": 3256787463
+      },
+      {
+        "name": "mnist-01-T04",
+        "status": "PASS",
+        "cycles": 2228716,
+        "hash": 1426001862
+      },
+      {
+        "name": "mnist-01-T08",
+        "status": "PASS",
+        "cycles": 2234209,
+        "hash": 2123720762
+      },
+      {
+        "name": "mnist-01-T16",
+        "status": "PASS",
+        "cycles": 2228716,
+        "hash": 3323875417
+      },
+      {
+        "name": "mnist-01-T25",
+        "status": "PASS",
+        "cycles": 2230501,
+        "hash": 2532902556
+      },
+      {
+        "name": "mnist-02-T04",
+        "status": "PASS",
+        "cycles": 2228511,
+        "hash": 4073680171
+      },
+      {
+        "name": "mnist-02-T08",
+        "status": "PASS",
+        "cycles": 2233089,
+        "hash": 2319024055
+      },
+      {
+        "name": "mnist-02-T16",
+        "status": "PASS",
+        "cycles": 2229585,
+        "hash": 1389377536
+      },
+      {
+        "name": "mnist-02-T25",
+        "status": "PASS",
+        "cycles": 2236017,
+        "hash": 4202218950
+      },
+      {
+        "name": "mnist-03-T04",
+        "status": "PASS",
+        "cycles": 2230167,
+        "hash": 122893805
+      },
+      {
+        "name": "mnist-03-T08",
+        "status": "PASS",
+        "cycles": 2233211,
+        "hash": 3611639417
+      },
+      {
+        "name": "mnist-03-T16",
+        "status": "PASS",
+        "cycles": 2230881,
+        "hash": 6514397
+      },
+      {
+        "name": "mnist-03-T25",
+        "status": "PASS",
+        "cycles": 2236666,
+        "hash": 405603288
+      },
+      {
+        "name": "mnist-04-T04",
+        "status": "PASS",
+        "cycles": 2226519,
+        "hash": 1662031608
+      },
+      {
+        "name": "mnist-04-T08",
+        "status": "PASS",
+        "cycles": 2237819,
+        "hash": 2876456338
+      },
+      {
+        "name": "mnist-04-T16",
+        "status": "PASS",
+        "cycles": 2231921,
+        "hash": 2384589195
+      },
+      {
+        "name": "mnist-04-T25",
+        "status": "PASS",
+        "cycles": 2238932,
+        "hash": 4212420667
+      },
+      {
+        "name": "mnist-05-T04",
+        "status": "PASS",
+        "cycles": 2234888,
+        "hash": 1797587377
+      },
+      {
+        "name": "mnist-05-T08",
+        "status": "PASS",
+        "cycles": 2240613,
+        "hash": 1140808878
+      },
+      {
+        "name": "mnist-05-T16",
+        "status": "PASS",
+        "cycles": 2237921,
+        "hash": 1476431831
+      },
+      {
+        "name": "mnist-05-T25",
+        "status": "PASS",
+        "cycles": 2240894,
+        "hash": 3364376388
+      },
+      {
+        "name": "mnist-06-T04",
+        "status": "PASS",
+        "cycles": 2231948,
+        "hash": 3170002959
+      },
+      {
+        "name": "mnist-06-T08",
+        "status": "PASS",
+        "cycles": 2236978,
+        "hash": 3124563901
+      },
+      {
+        "name": "mnist-06-T16",
+        "status": "PASS",
+        "cycles": 2233210,
+        "hash": 1692581357
+      },
+      {
+        "name": "mnist-06-T25",
+        "status": "PASS",
+        "cycles": 2241979,
+        "hash": 1558515498
+      },
+      {
+        "name": "mnist-07-T04",
+        "status": "PASS",
+        "cycles": 2238568,
+        "hash": 1170224313
+      },
+      {
+        "name": "mnist-07-T08",
+        "status": "PASS",
+        "cycles": 2244094,
+        "hash": 2062325853
+      },
+      {
+        "name": "mnist-07-T16",
+        "status": "PASS",
+        "cycles": 2239711,
+        "hash": 4075209613
+      },
+      {
+        "name": "mnist-07-T25",
+        "status": "PASS",
+        "cycles": 2245090,
+        "hash": 2469590962
+      },
+      {
+        "name": "mnist-08-T04",
+        "status": "PASS",
+        "cycles": 2235331,
+        "hash": 1998326690
+      },
+      {
+        "name": "mnist-08-T08",
+        "status": "PASS",
+        "cycles": 2238976,
+        "hash": 3689623777
+      },
+      {
+        "name": "mnist-08-T16",
+        "status": "PASS",
+        "cycles": 2234027,
+        "hash": 1519630455
+      },
+      {
+        "name": "mnist-08-T25",
+        "status": "PASS",
+        "cycles": 2239601,
+        "hash": 1837664813
+      },
+      {
+        "name": "mnist-09-T04",
+        "status": "PASS",
+        "cycles": 2232297,
+        "hash": 2511632326
+      },
+      {
+        "name": "mnist-09-T08",
+        "status": "PASS",
+        "cycles": 2241837,
+        "hash": 1745582433
+      },
+      {
+        "name": "mnist-09-T16",
+        "status": "PASS",
+        "cycles": 2233272,
+        "hash": 2875674359
+      },
+      {
+        "name": "mnist-09-T25",
+        "status": "PASS",
+        "cycles": 2237070,
+        "hash": 257898068
+      },
+      {
+        "name": "mnist-10-T04",
+        "status": "PASS",
+        "cycles": 2234757,
+        "hash": 1112224605
+      },
+      {
+        "name": "mnist-10-T08",
+        "status": "PASS",
+        "cycles": 2238019,
+        "hash": 2884300769
+      },
+      {
+        "name": "mnist-10-T16",
+        "status": "PASS",
+        "cycles": 2235364,
+        "hash": 953476249
+      },
+      {
+        "name": "mnist-10-T25",
+        "status": "PASS",
+        "cycles": 2239477,
+        "hash": 1840421556
+      },
+      {
+        "name": "mnist-11-T04",
+        "status": "PASS",
+        "cycles": 2230040,
+        "hash": 1443319380
+      },
+      {
+        "name": "mnist-11-T08",
+        "status": "PASS",
+        "cycles": 2237549,
+        "hash": 1263556542
+      },
+      {
+        "name": "mnist-11-T16",
+        "status": "PASS",
+        "cycles": 2229872,
+        "hash": 3268706647
+      },
+      {
+        "name": "mnist-11-T25",
+        "status": "PASS",
+        "cycles": 2234696,
+        "hash": 2359383714
+      },
+      {
+        "name": "mnist-12-T04",
+        "status": "PASS",
+        "cycles": 2228215,
+        "hash": 544708195
+      },
+      {
+        "name": "mnist-12-T08",
+        "status": "PASS",
+        "cycles": 2230138,
+        "hash": 1058761658
+      },
+      {
+        "name": "mnist-12-T16",
+        "status": "PASS",
+        "cycles": 2227003,
+        "hash": 2897976178
+      },
+      {
+        "name": "mnist-12-T25",
+        "status": "PASS",
+        "cycles": 2230864,
+        "hash": 4167177157
+      },
+      {
+        "name": "mnist-13-T04",
+        "status": "PASS",
+        "cycles": 2224248,
+        "hash": 1476493165
+      },
+      {
+        "name": "mnist-13-T08",
+        "status": "PASS",
+        "cycles": 2231130,
+        "hash": 3651581734
+      },
+      {
+        "name": "mnist-13-T16",
+        "status": "PASS",
+        "cycles": 2226579,
+        "hash": 162204638
+      },
+      {
+        "name": "mnist-13-T25",
+        "status": "PASS",
+        "cycles": 2229906,
+        "hash": 891351883
+      },
+      {
+        "name": "mnist-14-T04",
+        "status": "PASS",
+        "cycles": 2229938,
+        "hash": 3618337450
+      },
+      {
+        "name": "mnist-14-T08",
+        "status": "PASS",
+        "cycles": 2233915,
+        "hash": 3344412278
+      },
+      {
+        "name": "mnist-14-T16",
+        "status": "PASS",
+        "cycles": 2231641,
+        "hash": 2989425334
+      },
+      {
+        "name": "mnist-14-T25",
+        "status": "PASS",
+        "cycles": 2237223,
+        "hash": 332453317
+      },
+      {
+        "name": "mnist-15-T04",
+        "status": "PASS",
+        "cycles": 2230353,
+        "hash": 1468907714
+      },
+      {
+        "name": "mnist-15-T08",
+        "status": "PASS",
+        "cycles": 2235493,
+        "hash": 1500896419
+      },
+      {
+        "name": "mnist-15-T16",
+        "status": "PASS",
+        "cycles": 2232931,
+        "hash": 4064296049
+      },
+      {
+        "name": "mnist-15-T25",
+        "status": "PASS",
+        "cycles": 2236327,
+        "hash": 788089216
+      }
+    ],
+    "summary": {
+      "status": "PASS",
+      "passed": 106,
+      "total": 106
+    }
+  },
+  "checks": {
+    "clock_240mhz": true,
+    "vector_count_matches": true,
+    "all_rows_pass": true,
+    "all_hashes_match": true,
+    "summary_pass": true,
+    "no_duplicate_names": true
+  },
+  "status": "PASS",
+  "cycles": {
+    "mnist-syn-d00-l0": 2236393,
+    "mnist-syn-d00-l1": 2225051,
+    "mnist-syn-d00-l2": 2222042,
+    "mnist-syn-d01-l0": 2234440,
+    "mnist-syn-d01-l1": 2231643,
+    "mnist-syn-d01-l2": 2236149,
+    "mnist-syn-d02-l0": 2255231,
+    "mnist-syn-d02-l1": 2261129,
+    "mnist-syn-d02-l2": 2253969,
+    "mnist-syn-d03-l0": 2270331,
+    "mnist-syn-d03-l1": 2265674,
+    "mnist-syn-d03-l2": 2269924,
+    "mnist-syn-d04-l0": 2268713,
+    "mnist-syn-d04-l1": 2273731,
+    "mnist-syn-d04-l2": 2267024,
+    "mnist-syn-d05-l0": 2273705,
+    "mnist-syn-d05-l1": 2268761,
+    "mnist-syn-d05-l2": 2278712,
+    "mnist-syn-d06-l0": 2274977,
+    "mnist-syn-d06-l1": 2278586,
+    "mnist-syn-d06-l2": 2275049,
+    "mnist-syn-d07-l0": 2277848,
+    "mnist-syn-d07-l1": 2275088,
+    "mnist-syn-d07-l2": 2279063,
+    "mnist-syn-d08-l0": 2274521,
+    "mnist-syn-d08-l1": 2279858,
+    "mnist-syn-d08-l2": 2272649,
+    "mnist-syn-d09-l0": 2279642,
+    "mnist-syn-d09-l1": 2273792,
+    "mnist-syn-d09-l2": 2280047,
+    "mnist-syn-d10-l0": 2273234,
+    "mnist-syn-d10-l1": 2279834,
+    "mnist-syn-d10-l2": 2273420,
+    "mnist-syn-d11-l0": 2280548,
+    "mnist-syn-d11-l1": 2272715,
+    "mnist-syn-d11-l2": 2278235,
+    "mnist-syn-d12-l0": 2272844,
+    "mnist-syn-d12-l1": 2277908,
+    "mnist-syn-d12-l2": 2269388,
+    "mnist-syn-d13-l0": 2271863,
+    "mnist-syn-d13-l1": 2269220,
+    "mnist-syn-d13-l2": 2271332,
+    "mnist-00-T04": 2229749,
+    "mnist-00-T08": 2232827,
+    "mnist-00-T16": 2228264,
+    "mnist-00-T25": 2233859,
+    "mnist-01-T04": 2228716,
+    "mnist-01-T08": 2234209,
+    "mnist-01-T16": 2228716,
+    "mnist-01-T25": 2230501,
+    "mnist-02-T04": 2228511,
+    "mnist-02-T08": 2233089,
+    "mnist-02-T16": 2229585,
+    "mnist-02-T25": 2236017,
+    "mnist-03-T04": 2230167,
+    "mnist-03-T08": 2233211,
+    "mnist-03-T16": 2230881,
+    "mnist-03-T25": 2236666,
+    "mnist-04-T04": 2226519,
+    "mnist-04-T08": 2237819,
+    "mnist-04-T16": 2231921,
+    "mnist-04-T25": 2238932,
+    "mnist-05-T04": 2234888,
+    "mnist-05-T08": 2240613,
+    "mnist-05-T16": 2237921,
+    "mnist-05-T25": 2240894,
+    "mnist-06-T04": 2231948,
+    "mnist-06-T08": 2236978,
+    "mnist-06-T16": 2233210,
+    "mnist-06-T25": 2241979,
+    "mnist-07-T04": 2238568,
+    "mnist-07-T08": 2244094,
+    "mnist-07-T16": 2239711,
+    "mnist-07-T25": 2245090,
+    "mnist-08-T04": 2235331,
+    "mnist-08-T08": 2238976,
+    "mnist-08-T16": 2234027,
+    "mnist-08-T25": 2239601,
+    "mnist-09-T04": 2232297,
+    "mnist-09-T08": 2241837,
+    "mnist-09-T16": 2233272,
+    "mnist-09-T25": 2237070,
+    "mnist-10-T04": 2234757,
+    "mnist-10-T08": 2238019,
+    "mnist-10-T16": 2235364,
+    "mnist-10-T25": 2239477,
+    "mnist-11-T04": 2230040,
+    "mnist-11-T08": 2237549,
+    "mnist-11-T16": 2229872,
+    "mnist-11-T25": 2234696,
+    "mnist-12-T04": 2228215,
+    "mnist-12-T08": 2230138,
+    "mnist-12-T16": 2227003,
+    "mnist-12-T25": 2230864,
+    "mnist-13-T04": 2224248,
+    "mnist-13-T08": 2231130,
+    "mnist-13-T16": 2226579,
+    "mnist-13-T25": 2229906,
+    "mnist-14-T04": 2229938,
+    "mnist-14-T08": 2233915,
+    "mnist-14-T16": 2231641,
+    "mnist-14-T25": 2237223,
+    "mnist-15-T04": 2230353,
+    "mnist-15-T08": 2235493,
+    "mnist-15-T16": 2232931,
+    "mnist-15-T25": 2236327
+  }
+}

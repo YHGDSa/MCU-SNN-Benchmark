@@ -1,0 +1,132 @@
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce3808,len:0x41c
+load:0x403c9700,len:0x9a8
+load:0x403cc700,len:0x28ac
+entry 0x403c98b8
+A2_ABC_READY
+A2_SINGLE_START dataset=shd engine=A samples=20 rounds=6
+A2_ROW dataset=shd round=0 order=single sample=shd-00 engine=A status=PASS cycles=1015197 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=0 order=single sample=shd-01 engine=A status=PASS cycles=1014426 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=0 order=single sample=shd-02 engine=A status=PASS cycles=1016433 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=0 order=single sample=shd-03 engine=A status=PASS cycles=1018273 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=0 order=single sample=shd-04 engine=A status=PASS cycles=1019622 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=0 order=single sample=shd-05 engine=A status=PASS cycles=1020078 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=0 order=single sample=shd-06 engine=A status=PASS cycles=1023060 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=0 order=single sample=shd-07 engine=A status=PASS cycles=1021806 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=0 order=single sample=shd-08 engine=A status=PASS cycles=1024023 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=0 order=single sample=shd-09 engine=A status=PASS cycles=1022424 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=0 order=single sample=shd-10 engine=A status=PASS cycles=1015110 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=0 order=single sample=shd-11 engine=A status=PASS cycles=1020531 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=0 order=single sample=shd-12 engine=A status=PASS cycles=1020774 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=0 order=single sample=shd-13 engine=A status=PASS cycles=1019164 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=0 order=single sample=shd-14 engine=A status=PASS cycles=1013247 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=0 order=single sample=shd-15 engine=A status=PASS cycles=1012398 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=0 order=single sample=shd-16 engine=A status=PASS cycles=1019082 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=0 order=single sample=shd-17 engine=A status=PASS cycles=1025583 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=0 order=single sample=shd-18 engine=A status=PASS cycles=1028631 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=0 order=single sample=shd-19 engine=A status=PASS cycles=1027647 hash=580999386 input_hash=3234370254
+A2_ROW dataset=shd round=1 order=single sample=shd-00 engine=A status=PASS cycles=1015170 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=1 order=single sample=shd-01 engine=A status=PASS cycles=1014045 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=1 order=single sample=shd-02 engine=A status=PASS cycles=1016586 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=1 order=single sample=shd-03 engine=A status=PASS cycles=1018254 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=1 order=single sample=shd-04 engine=A status=PASS cycles=1019589 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=1 order=single sample=shd-05 engine=A status=PASS cycles=1020090 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=1 order=single sample=shd-06 engine=A status=PASS cycles=1021824 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=1 order=single sample=shd-07 engine=A status=PASS cycles=1021791 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=1 order=single sample=shd-08 engine=A status=PASS cycles=1024008 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=1 order=single sample=shd-09 engine=A status=PASS cycles=1022427 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=1 order=single sample=shd-10 engine=A status=PASS cycles=1015041 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=1 order=single sample=shd-11 engine=A status=PASS cycles=1020540 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=1 order=single sample=shd-12 engine=A status=PASS cycles=1020852 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=1 order=single sample=shd-13 engine=A status=PASS cycles=1019328 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=1 order=single sample=shd-14 engine=A status=PASS cycles=1013256 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=1 order=single sample=shd-15 engine=A status=PASS cycles=1012575 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=1 order=single sample=shd-16 engine=A status=PASS cycles=1018983 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=1 order=single sample=shd-17 engine=A status=PASS cycles=1025670 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=1 order=single sample=shd-18 engine=A status=PASS cycles=1029834 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=1 order=single sample=shd-19 engine=A status=PASS cycles=1027671 hash=580999386 input_hash=3234370254
+A2_ROW dataset=shd round=2 order=single sample=shd-00 engine=A status=PASS cycles=1014816 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=2 order=single sample=shd-01 engine=A status=PASS cycles=1014063 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=2 order=single sample=shd-02 engine=A status=PASS cycles=1016394 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=2 order=single sample=shd-03 engine=A status=PASS cycles=1019379 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=2 order=single sample=shd-04 engine=A status=PASS cycles=1020324 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=2 order=single sample=shd-05 engine=A status=PASS cycles=1020567 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=2 order=single sample=shd-06 engine=A status=PASS cycles=1021719 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=2 order=single sample=shd-07 engine=A status=PASS cycles=1021389 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=2 order=single sample=shd-08 engine=A status=PASS cycles=1024119 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=2 order=single sample=shd-09 engine=A status=PASS cycles=1022403 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=2 order=single sample=shd-10 engine=A status=PASS cycles=1015065 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=2 order=single sample=shd-11 engine=A status=PASS cycles=1020759 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=2 order=single sample=shd-12 engine=A status=PASS cycles=1020828 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=2 order=single sample=shd-13 engine=A status=PASS cycles=1019349 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=2 order=single sample=shd-14 engine=A status=PASS cycles=1013448 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=2 order=single sample=shd-15 engine=A status=PASS cycles=1012398 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=2 order=single sample=shd-16 engine=A status=PASS cycles=1019058 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=2 order=single sample=shd-17 engine=A status=PASS cycles=1025595 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=2 order=single sample=shd-18 engine=A status=PASS cycles=1029180 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=2 order=single sample=shd-19 engine=A status=PASS cycles=1027656 hash=580999386 input_hash=3234370254
+A2_ROW dataset=shd round=3 order=single sample=shd-00 engine=A status=PASS cycles=1015236 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=3 order=single sample=shd-01 engine=A status=PASS cycles=1014750 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=3 order=single sample=shd-02 engine=A status=PASS cycles=1017237 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=3 order=single sample=shd-03 engine=A status=PASS cycles=1018887 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=3 order=single sample=shd-04 engine=A status=PASS cycles=1020555 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=3 order=single sample=shd-05 engine=A status=PASS cycles=1019922 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=3 order=single sample=shd-06 engine=A status=PASS cycles=1021090 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=3 order=single sample=shd-07 engine=A status=PASS cycles=1021902 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=3 order=single sample=shd-08 engine=A status=PASS cycles=1024623 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=3 order=single sample=shd-09 engine=A status=PASS cycles=1023204 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=3 order=single sample=shd-10 engine=A status=PASS cycles=1015722 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=3 order=single sample=shd-11 engine=A status=PASS cycles=1021062 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=3 order=single sample=shd-12 engine=A status=PASS cycles=1020810 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=3 order=single sample=shd-13 engine=A status=PASS cycles=1019320 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=3 order=single sample=shd-14 engine=A status=PASS cycles=1013163 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=3 order=single sample=shd-15 engine=A status=PASS cycles=1012386 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=3 order=single sample=shd-16 engine=A status=PASS cycles=1019079 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=3 order=single sample=shd-17 engine=A status=PASS cycles=1025649 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=3 order=single sample=shd-18 engine=A status=PASS cycles=1029414 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=3 order=single sample=shd-19 engine=A status=PASS cycles=1027044 hash=580999386 input_hash=3234370254
+A2_ROW dataset=shd round=4 order=single sample=shd-00 engine=A status=PASS cycles=1014684 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=4 order=single sample=shd-01 engine=A status=PASS cycles=1014219 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=4 order=single sample=shd-02 engine=A status=PASS cycles=1016421 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=4 order=single sample=shd-03 engine=A status=PASS cycles=1018260 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=4 order=single sample=shd-04 engine=A status=PASS cycles=1019634 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=4 order=single sample=shd-05 engine=A status=PASS cycles=1020237 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=4 order=single sample=shd-06 engine=A status=PASS cycles=1022367 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=4 order=single sample=shd-07 engine=A status=PASS cycles=1021224 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=4 order=single sample=shd-08 engine=A status=PASS cycles=1024038 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=4 order=single sample=shd-09 engine=A status=PASS cycles=1022439 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=4 order=single sample=shd-10 engine=A status=PASS cycles=1015077 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=4 order=single sample=shd-11 engine=A status=PASS cycles=1020543 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=4 order=single sample=shd-12 engine=A status=PASS cycles=1020777 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=4 order=single sample=shd-13 engine=A status=PASS cycles=1019334 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=4 order=single sample=shd-14 engine=A status=PASS cycles=1013124 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=4 order=single sample=shd-15 engine=A status=PASS cycles=1012425 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=4 order=single sample=shd-16 engine=A status=PASS cycles=1019109 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=4 order=single sample=shd-17 engine=A status=PASS cycles=1025619 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=4 order=single sample=shd-18 engine=A status=PASS cycles=1029264 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=4 order=single sample=shd-19 engine=A status=PASS cycles=1027092 hash=580999386 input_hash=3234370254
+A2_ROW dataset=shd round=5 order=single sample=shd-00 engine=A status=PASS cycles=1014657 hash=2813799300 input_hash=467806570
+A2_ROW dataset=shd round=5 order=single sample=shd-01 engine=A status=PASS cycles=1014219 hash=1642002653 input_hash=2428466663
+A2_ROW dataset=shd round=5 order=single sample=shd-02 engine=A status=PASS cycles=1016436 hash=629123196 input_hash=2412661925
+A2_ROW dataset=shd round=5 order=single sample=shd-03 engine=A status=PASS cycles=1018440 hash=33529283 input_hash=105528520
+A2_ROW dataset=shd round=5 order=single sample=shd-04 engine=A status=PASS cycles=1019632 hash=3086480991 input_hash=2132421213
+A2_ROW dataset=shd round=5 order=single sample=shd-05 engine=A status=PASS cycles=1020087 hash=3195355304 input_hash=4205696797
+A2_ROW dataset=shd round=5 order=single sample=shd-06 engine=A status=PASS cycles=1022304 hash=1108468746 input_hash=1779355846
+A2_ROW dataset=shd round=5 order=single sample=shd-07 engine=A status=PASS cycles=1021308 hash=2595513367 input_hash=595739547
+A2_ROW dataset=shd round=5 order=single sample=shd-08 engine=A status=PASS cycles=1024044 hash=3695713553 input_hash=2279912189
+A2_ROW dataset=shd round=5 order=single sample=shd-09 engine=A status=PASS cycles=1022418 hash=1222369690 input_hash=1236795942
+A2_ROW dataset=shd round=5 order=single sample=shd-10 engine=A status=PASS cycles=1015212 hash=1025205244 input_hash=1595691027
+A2_ROW dataset=shd round=5 order=single sample=shd-11 engine=A status=PASS cycles=1021146 hash=1120755938 input_hash=793011849
+A2_ROW dataset=shd round=5 order=single sample=shd-12 engine=A status=PASS cycles=1021404 hash=1485449497 input_hash=4264135260
+A2_ROW dataset=shd round=5 order=single sample=shd-13 engine=A status=PASS cycles=1019307 hash=2269032388 input_hash=1132637484
+A2_ROW dataset=shd round=5 order=single sample=shd-14 engine=A status=PASS cycles=1013625 hash=2468195462 input_hash=2542039628
+A2_ROW dataset=shd round=5 order=single sample=shd-15 engine=A status=PASS cycles=1012837 hash=402964535 input_hash=2471610200
+A2_ROW dataset=shd round=5 order=single sample=shd-16 engine=A status=PASS cycles=1019478 hash=3165782970 input_hash=1673411054
+A2_ROW dataset=shd round=5 order=single sample=shd-17 engine=A status=PASS cycles=1025598 hash=4018392217 input_hash=2770341350
+A2_ROW dataset=shd round=5 order=single sample=shd-18 engine=A status=PASS cycles=1028637 hash=2972142620 input_hash=3317017625
+A2_ROW dataset=shd round=5 order=single sample=shd-19 engine=A status=PASS cycles=1027242 hash=580999386 input_hash=3234370254
+A2_SINGLE_SUMMARY dataset=shd engine=A status=PASS rows=120

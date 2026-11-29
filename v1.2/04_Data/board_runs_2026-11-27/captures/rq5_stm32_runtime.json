@@ -1,0 +1,36 @@
+{
+  "compare_id": "CIE6053-COMPARE-stm32_runtime_portable_vs_xcube-2026-11-27",
+  "generated_at": "2026-11-27T15:11:29.874542+00:00",
+  "left": "captures/stm32_rq5_portable_r1/capture.json",
+  "right": "captures/stm32_rq5_xcube_r1/capture.json",
+  "pair_key": [
+    "sample"
+  ],
+  "group_key": null,
+  "note": "same 20 SHD input vectors; model exports differ; runtime-only comparison, not numerical equivalence",
+  "n_pairs": 20,
+  "left_median_cycles": 456622.0,
+  "right_median_cycles": 139178.0,
+  "status": "PASS",
+  "median_of_paired_ratios": 3.2808489847533373,
+  "ratio_of_medians": 3.2808489847533373,
+  "bootstrap_ci95": {
+    "median_of_paired_ratios": [
+      3.280734024055526,
+      3.283263159407378
+    ],
+    "ratio_of_medians": [
+      3.280734024055526,
+      3.283263159407378
+    ]
+  },
+  "per_round_median_ratios": {
+    "0": 3.2808489847533373,
+    "1": 3.2808489847533373,
+    "2": 3.2808489847533373,
+    "3": 3.2808489847533373,
+    "4": 3.2808489847533373,
+    "5": 3.2808489847533373
+  },
+  "round_range_pct": 0.0
+}

@@ -1,0 +1,60 @@
+{
+  "dataset": "mnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a5_mnist",
+  "levels_cells": [
+    78,
+    196,
+    392,
+    588,
+    706,
+    745,
+    765,
+    768,
+    776,
+    784
+  ],
+  "level_rates": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.975,
+    0.98,
+    0.99,
+    1.0
+  ],
+  "layouts": 3,
+  "rounds": 6,
+  "real_samples": 3,
+  "ann_samples": 3,
+  "copied_sha256": {
+    "esp32\\esp32_snn\\platformio.ini": "397717060f618c2845cdfd5a7d97c93273e4f512189b40ef89cafa52be1aaef7",
+    "esp32\\esp32_snn\\src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "esp32\\esp32_snn\\include\\snn_golden.h": "bda820f6fc207d419d248ab207f4c5991ede23e090dfd6f1757455957c7c5b75",
+    "esp32\\esp32_snn\\include\\mnist_snn_int8_weights.h": "caeeb9a9552b1d0fd22c3073fc5b1bd8812784727b6d5fdb7cb09b95e8ff716c",
+    "acceptance\\tier2\\esp32_ann\\mnist\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "acceptance\\tier2\\esp32_ann\\mnist\\src\\ann_model.c": "4b6f8cece37b00f311a705940f9bbf16dfac6ec3ef6bc9991cf81af6a22135c3",
+    "acceptance\\tier2\\esp32_ann\\mnist\\include\\ann_model.h": "e635e38de4bb894a0273f623875f9feb3783e0c3834d1e5e24429730a1ea35ac",
+    "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\abc_mnist\\include\\ann_real_vectors.h": "ba939985c23bea73abce6ce18506a9a91903cafb6954bfc32d525f77311ed107"
+  },
+  "build_patches": {
+    "board_upload.flash_size": "16MB",
+    "extern_c_headers": [
+      "include/ann_model.h"
+    ]
+  },
+  "build_dir_sha256": {
+    "include\\a5_rasters.h": "be652e72affc403a06529ebfae8738c111626d701f995b94ab74a5cfd51fa5d4",
+    "include\\ann_model.h": "86225591766605e260d3f8dd09cac661fa2701b0f843768cee7fc2ab471e53b9",
+    "include\\ann_real_vectors.h": "ba939985c23bea73abce6ce18506a9a91903cafb6954bfc32d525f77311ed107",
+    "include\\mnist_snn_int8_weights.h": "caeeb9a9552b1d0fd22c3073fc5b1bd8812784727b6d5fdb7cb09b95e8ff716c",
+    "include\\snn_golden.h": "bda820f6fc207d419d248ab207f4c5991ede23e090dfd6f1757455957c7c5b75",
+    "platformio.ini": "358ea04df5ed7a1936700d8e67a3eaabbce1263481c42ae4e1fd5008a450d830",
+    "src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "src\\ann_model.c": "4b6f8cece37b00f311a705940f9bbf16dfac6ec3ef6bc9991cf81af6a22135c3",
+    "src\\main.cpp": "be444b23b2f76ac657cf814f5502b3bcd1d9b737caa8bc5517861623da26208c",
+    "src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d"
+  }
+}

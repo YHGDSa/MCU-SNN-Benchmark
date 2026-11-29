@@ -1,0 +1,44 @@
+{
+  "dataset": "nmnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a3_nmnist_control",
+  "cases": [
+    {
+      "name": "r975-layout-1",
+      "rate": 0.975,
+      "cells_per_step": 2255
+    },
+    {
+      "name": "r975-layout-2",
+      "rate": 0.975,
+      "cells_per_step": 2255
+    },
+    {
+      "name": "r975-layout-3",
+      "rate": 0.975,
+      "cells_per_step": 2255
+    },
+    {
+      "name": "r980-layout-1",
+      "rate": 0.98,
+      "cells_per_step": 2265
+    },
+    {
+      "name": "r980-layout-2",
+      "rate": 0.98,
+      "cells_per_step": 2265
+    },
+    {
+      "name": "r980-layout-3",
+      "rate": 0.98,
+      "cells_per_step": 2265
+    }
+  ],
+  "rounds": 6,
+  "build_patches": {
+    "board_upload.flash_size": "16MB"
+  },
+  "copied_sha256": {
+    "<local-path>": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "<local-path>": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6"
+  }
+}

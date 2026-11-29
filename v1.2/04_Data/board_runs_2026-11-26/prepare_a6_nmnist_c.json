@@ -1,0 +1,12 @@
+{
+  "dataset": "nmnist",
+  "engine": "C",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a6_nmnist_c",
+  "copied_sha256": {
+    "esp32_events\\projects\\nmnist\\src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "esp32_events\\projects\\nmnist\\include\\snn_golden.h": "318cebcaae37dee3bb252cf278724c9b1badfd61035c31ded794a9bbd0d1739f",
+    "esp32_events\\projects\\nmnist\\include\\mnist_snn_int8_weights.h": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6"
+  },
+  "build_flags": "-DA6_ENGINE_C",
+  "purpose": "Standalone resource image; one engine only; no board measurement."
+}

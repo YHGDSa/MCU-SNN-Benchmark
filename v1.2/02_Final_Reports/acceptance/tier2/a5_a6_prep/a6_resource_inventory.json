@@ -1,0 +1,4511 @@
+{
+  "audit_id": "CIE6053-TIER2-A6-RESOURCE-INVENTORY-2026-11-26",
+  "version": "1.1.0",
+  "supersedes": "1.0.0",
+  "generated_at": "2026-11-27T13:33:10.657958+00:00",
+  "status_display": "PASS (RESOURCE_ACCOUNTING_WITH_VECTORS_LINKED; supervisor accepted 2026-11-27)",
+  "a6_scope": "RESOURCE_ACCOUNTING_WITH_VECTORS_LINKED",
+  "scope_confirmation": "SUPERVISOR_ACCEPTED_2026-11-27",
+  "scope_decision": "A6_SCOPE_DECISION_2026-11-27.json",
+  "status": "PASS",
+  "gate_status": "PASS",
+  "review_status": "SUPERVISOR_APPROVED",
+  "supervisor_approval": {
+    "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A6_SUPERVISOR_APPROVAL.json",
+    "sha256": "121fa34c665059bd15e6b95b3d4c7e6ed3f53d87cdcbcaec4dd821031a579320"
+  },
+  "gate_progress": "18/18",
+  "stm32_status": "AVAILABLE",
+  "stm32_a_images_status": "COMPLETE",
+  "board_access": "NONE_FOR_THIS_INVENTORY",
+  "project_board_access": "AUTHORIZED_FLASH_AND_SERIAL_IN_2026-11-26_BOARD_RUN",
+  "board_access_note": "The board run exists separately under board_runs_2026-11-26; this inventory only reads its artifacts.",
+  "policy": "Read-only artifact inspection; no build, flash, serial, reset, or new measurement in this inventory.",
+  "requirement": {
+    "source": "CIE6053_修正版项目书_V2.docx section 6.3 A6",
+    "text": "A/B/C each have independent-image Flash/RAM; weights, runtime, and test-vector occupancy recorded; merged images report totals only."
+  },
+  "environment": {
+    "toolchain": {
+      "arm-none-eabi-gcc": null,
+      "arm-none-eabi-size": null,
+      "arm-none-eabi-objdump": null,
+      "pio": null,
+      "platformio": null,
+      "esptool.py": null,
+      "esptool": null,
+      "arm-none-eabi-gcc@STM32CubeIDE": "14.3.1 (STM32CubeIDE 2.2.0)",
+      "python:platformio": "platformio (installed)",
+      "python:esptool": "esptool (installed)",
+      "python:serial": "serial (installed)"
+    },
+    "toolchain_available": {
+      "arm-none-eabi-gcc": false,
+      "arm-none-eabi-size": false,
+      "arm-none-eabi-objdump": false,
+      "pio": false,
+      "platformio": false,
+      "esptool.py": false,
+      "esptool": false,
+      "arm-none-eabi-gcc@STM32CubeIDE": true,
+      "python:platformio": true,
+      "python:esptool": true,
+      "python:serial": true
+    },
+    "python": "3.10.0"
+  },
+  "totals": {
+    "merged_images_analyzed": 10,
+    "stm32_merged_images": 6,
+    "esp32_merged_images": 4,
+    "independent_engine_images": 18,
+    "independent_required_total": 18,
+    "independent_progress": "18/18",
+    "esp32_independent_images": 9,
+    "stm32_independent_images": 9,
+    "stm32_missing_independent_images": 0,
+    "esp32_ann_source_packages": 3
+  },
+  "images": [
+    {
+      "image_id": "stm32_mnist_three_engine",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "A+B+C",
+      "notes": "Merged A/B/C selftest image with golden raster vectors; not an independent A/B/C image.",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_three_engine/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 313336,
+        "sha256": "60f26b4d42972948fd8fae033c4094ee9377ca1f7006220ddbc271afb4e8e5b2"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_three_engine/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 288688,
+        "sha256": "fea8ba1660c05953c226f6d1d6036c4eec10070502ddab22c2c12a65b19c44dc"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_three_engine/report.json",
+        "exists": true,
+        "bytes": 16293,
+        "sha256": "52ee8312b95d857221ff57281261f11c1b3132fb61ce81106b487280c8095734"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 288652,
+        "elf_resident_ram_bytes": 12200,
+        "ram_by_region": {
+          "stm32_sram": 12200
+        },
+        "code_total_bytes": 12732,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 8194,
+        "framework_other_code_symbol_bytes": 7646,
+        "component_symbol_bytes": {
+          "weights": 204592,
+          "test_vectors": 69078,
+          "state_buffers": 6632,
+          "other_data": 991
+        },
+        "data_section_bytes": 286544,
+        "classified_data_bytes": 281293,
+        "data_coverage_ratio": 0.981674716622927,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 102184,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 56350,
+            "category": "test_vectors",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 12544,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 582
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 12732,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x8003360",
+          "bytes": 274344,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 6408,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20001da8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 288688,
+        "bin_minus_elf_alloc_flash": 36
+      }
+    },
+    {
+      "image_id": "stm32_mnist_bc_selftest",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "B+C",
+      "notes": "Merged B/C selftest image; 16 MNIST rasters (39,200 bytes of golden_rasters).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_snn_selftest/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 155884,
+        "sha256": "6d5e011099cabe36ef2699197024f643966e08988dc008d61cb62888d9fc5965"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_snn_selftest/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 144408,
+        "sha256": "db1618147a36d471871a8b442e562a54dd603a192a40ef3e2745406a72a0ec57"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_snn_selftest/report.json",
+        "exists": true,
+        "bytes": 9375,
+        "sha256": "7cc73f299dad8f17b9982742ab4a3327c11186e619d77624a523f78c59f86b7a"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 144400,
+        "elf_resident_ram_bytes": 8392,
+        "ram_by_region": {
+          "stm32_sram": 8392
+        },
+        "code_total_bytes": 2120,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 1436,
+        "framework_other_code_symbol_bytes": 750,
+        "component_symbol_bytes": {
+          "weights": 102184,
+          "test_vectors": 39328,
+          "state_buffers": 3712,
+          "other_data": 65
+        },
+        "data_section_bytes": 150280,
+        "classified_data_bytes": 145289,
+        "data_coverage_ratio": 0.9667886611658238,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 39200,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 221
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 2120,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80009d0",
+          "bytes": 141888,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 3780,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000ec4",
+          "bytes": 4612,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 144408,
+        "bin_minus_elf_alloc_flash": 8
+      }
+    },
+    {
+      "image_id": "stm32_mnist_bc_crossover",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "B+C",
+      "notes": "Merged B/C crossover image; 39 synthetic density rasters (95,550 bytes).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_snn_crossover/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 213168,
+        "sha256": "627f20a9c0a695f98d9d8ac2ae932198c9860241bd22d4d6a5a4db6f48d9a2dd"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_snn_crossover/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 201648,
+        "sha256": "a3bf93d7191127afb9633bb3aef7993ead35aca250975fcd29392e216887ed6f"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_snn_crossover/report.json",
+        "exists": true,
+        "bytes": 13682,
+        "sha256": "55b2a3e70b6fc1896056e3d7a502064df8ea3b6c8c19ecd6fd30b0e20b9884cf"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 201640,
+        "elf_resident_ram_bytes": 8392,
+        "ram_by_region": {
+          "stm32_sram": 8392
+        },
+        "code_total_bytes": 2216,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 1532,
+        "framework_other_code_symbol_bytes": 750,
+        "component_symbol_bytes": {
+          "weights": 102184,
+          "test_vectors": 95862,
+          "state_buffers": 3712,
+          "other_data": 66
+        },
+        "data_section_bytes": 207424,
+        "classified_data_bytes": 201824,
+        "data_coverage_ratio": 0.9730021598272138,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 95550,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 223
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 2216,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x8000a30",
+          "bytes": 199032,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 3784,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000ec8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 201648,
+        "bin_minus_elf_alloc_flash": 8
+      }
+    },
+    {
+      "image_id": "stm32_mnist_ann_density_sweep",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "A+B+C",
+      "notes": "Merged A/B/C sweep image; 3 real + 39 synthetic rasters (102,900 bytes).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_ann_density_sweep/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 350200,
+        "sha256": "dd7497b632c1166025a5dd3d647eac49a8224f5d73914fe487acc2fa617c4efd"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_ann_density_sweep/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 325584,
+        "sha256": "d91d140acfb1f6fdc5a54c066a3ea9fbce26c104563d9ba87bb4763b60fa92ba"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_ann_density_sweep/report.json",
+        "exists": true,
+        "bytes": 17709,
+        "sha256": "0cf9eb6dbd485325f96cfcf374a5a6072c97454c54ec291afa36a57ea9f1027e"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 325560,
+        "elf_resident_ram_bytes": 12200,
+        "ram_by_region": {
+          "stm32_sram": 12200
+        },
+        "code_total_bytes": 12744,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 8206,
+        "framework_other_code_symbol_bytes": 7646,
+        "component_symbol_bytes": {
+          "weights": 204592,
+          "test_vectors": 105588,
+          "state_buffers": 6502,
+          "other_data": 991
+        },
+        "data_section_bytes": 323440,
+        "classified_data_bytes": 317673,
+        "data_coverage_ratio": 0.9821697996537225,
+        "large_data_symbols": [
+          {
+            "name": "golden_rasters",
+            "bytes": 102900,
+            "category": "test_vectors",
+            "section": ".rodata"
+          },
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 102184,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 582
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 12744,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x8003360",
+          "bytes": 311240,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 6408,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20001da8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 325584,
+        "bin_minus_elf_alloc_flash": 24
+      }
+    },
+    {
+      "image_id": "stm32_shd_benchmark",
+      "platform": "STM32F407VGT6",
+      "dataset": "shd",
+      "engines_present": "A+B+C",
+      "notes": "Merged A/B/C benchmark image with 20 SHD rasters (44,000 bytes).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_shd_benchmark/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 190460,
+        "sha256": "50d72852b8d06e038bb6f32dfb16ddf414cd4d9042d62da36e062234added8c6"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_shd_benchmark/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 166328,
+        "sha256": "2c00328d63196447ab9071d00a1ac90633d8c23802d87370bb956e597172fc86"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_shd_benchmark/report.json",
+        "exists": true,
+        "bytes": 16242,
+        "sha256": "fe83bfaa0f65c6fa45bac7b753a96ddd48f6e680334e8f1475d62e837ab514d4"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 166300,
+        "elf_resident_ram_bytes": 14168,
+        "ram_by_region": {
+          "stm32_sram": 14168
+        },
+        "code_total_bytes": 12740,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 8206,
+        "framework_other_code_symbol_bytes": 7642,
+        "component_symbol_bytes": {
+          "weights": 93056,
+          "test_vectors": 58160,
+          "state_buffers": 4700,
+          "other_data": 1031
+        },
+        "data_section_bytes": 166152,
+        "classified_data_bytes": 156947,
+        "data_coverage_ratio": 0.9445989214694978,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 46416,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 14000,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 582
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 12740,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x8003360",
+          "bytes": 151984,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 4276,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20001554",
+          "bytes": 8708,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 166328,
+        "bin_minus_elf_alloc_flash": 28
+      }
+    },
+    {
+      "image_id": "stm32_nmnist_benchmark",
+      "platform": "STM32F407VGT6",
+      "dataset": "nmnist",
+      "engines_present": "A+B+C",
+      "notes": "Merged A/B/C benchmark image with 20 N-MNIST rasters (144,500 bytes).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "handoff/artifacts/stm32_nmnist_benchmark/stm32_snn_selftest.elf",
+        "exists": true,
+        "bytes": 526332,
+        "sha256": "e16e84b459c7214d7ec496a44413f38157f8cd038e287c0ee7fc52cbd0bbd49c"
+      },
+      "bin": {
+        "path": "handoff/artifacts/stm32_nmnist_benchmark/stm32_snn_selftest.bin",
+        "exists": true,
+        "bytes": 503888,
+        "sha256": "4da34cbe112753e7f0cd5b6d68b92573f30b4ead9e3d3289f21d20a8767b9e36"
+      },
+      "report": {
+        "path": "handoff/artifacts/stm32_nmnist_benchmark/report.json",
+        "exists": true,
+        "bytes": 16389,
+        "sha256": "750fe4ef2b4ebe9d6ea753ea6971c89c2be241e6ba6a3d9cca45e56e95d14de4"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 503872,
+        "elf_resident_ram_bytes": 18960,
+        "ram_by_region": {
+          "stm32_sram": 18960
+        },
+        "code_total_bytes": 12720,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 8186,
+        "framework_other_code_symbol_bytes": 7642,
+        "component_symbol_bytes": {
+          "weights": 298032,
+          "test_vectors": 190900,
+          "state_buffers": 9336,
+          "other_data": 991
+        },
+        "data_section_bytes": 508536,
+        "classified_data_bytes": 499259,
+        "data_coverage_ratio": 0.9817574370349396,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 148904,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 46240,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 582
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 12720,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x8003340",
+          "bytes": 489576,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 9072,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20002810",
+          "bytes": 8704,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 503888,
+        "bin_minus_elf_alloc_flash": 16
+      }
+    },
+    {
+      "image_id": "esp32_mnist_bc_main",
+      "platform": "ESP32-S3",
+      "dataset": "mnist",
+      "engines_present": "B+C",
+      "notes": "Merged B/C Arduino-ESP32 image; 65 cases (16 real + synthetic density cases).",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "esp32/esp32_snn/firmware/firmware.elf",
+        "exists": true,
+        "bytes": 6864996,
+        "sha256": "32b7a3da2edc590f06f084e8a3a7514a65e877d9efd90927c3478d12141ba495"
+      },
+      "bin": {
+        "path": "esp32/esp32_snn/firmware/firmware.bin",
+        "exists": true,
+        "bytes": 529776,
+        "sha256": "27792a52e161bfe3dbfc8dc8e04b3a3e8b3fc42ae3724a2df4fad1bcf3df255a"
+      },
+      "report": {
+        "path": "esp32/esp32_snn/results/summary.json",
+        "exists": true,
+        "bytes": 395,
+        "sha256": "5119cc4325d5fc1e80a25423e0d9938f592e0245c99482342e965666a33e7e59"
+      },
+      "build_size_report": {
+        "path": "esp32/esp32_snn/build.log",
+        "sha256": "98f1aac83a4df3ff3ab685a340b6a6a68e04191e51d50470753be855ad529d79",
+        "bytes": 6449,
+        "ram_percent": 6.8,
+        "ram_used_bytes": 22184,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 15.8,
+        "flash_used_bytes": 529417,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "esp32/esp32_snn/firmware/flash.log",
+        "sha256": "a629f3db80d8271d4165e3fdacda9ec0aee91f6ce9a65e4f4407bf4b756c9e6c",
+        "bytes": 1840,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 529776,
+            "compressed_bytes": 261174,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 529673,
+        "elf_resident_ram_bytes": 76803,
+        "ram_by_region": {
+          "esp32_dram": 22184,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199990,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 965,
+        "framework_other_code_symbol_bytes": 187350,
+        "component_symbol_bytes": {
+          "weights": 102236,
+          "test_vectors": 159794,
+          "state_buffers": 3873,
+          "other_data": 25250
+        },
+        "data_section_bytes": 337593,
+        "classified_data_bytes": 291153,
+        "data_coverage_ratio": 0.8624379059992358,
+        "large_data_symbols": [
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 159250,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5422
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 8920,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 146415,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 315136,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 529776,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_mnist_bc_refinement",
+      "platform": "ESP32-S3",
+      "dataset": "mnist",
+      "engines_present": "B+C",
+      "notes": "Merged B/C high-density refinement image; 33 synthetic layouts.",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "esp32/esp32_snn/refinement/firmware/firmware.elf",
+        "exists": true,
+        "bytes": 6783076,
+        "sha256": "c05af0aeaca2b841e58d4e22c1ac4dfccca3f43dbe81d6a18ce39593f51c9cd4"
+      },
+      "bin": {
+        "path": "esp32/esp32_snn/refinement/firmware/firmware.bin",
+        "exists": true,
+        "bytes": 450640,
+        "sha256": "cb4d68a1a6fdc245553fb9c37814e18d9622470d24113d9d877b46326bee5951"
+      },
+      "report": {
+        "path": "esp32/esp32_snn/refinement/results/summary.json",
+        "exists": true,
+        "bytes": 582,
+        "sha256": "519ba875a8b55d1d74649e736d1bf565fb47e8ab8b31b5b75a9eb4fcfe3f73db"
+      },
+      "build_size_report": {
+        "path": "esp32/esp32_snn/refinement/build.log",
+        "sha256": "316671b00d9b5d5a9b758a96f6f355af534ac38f4b20a7a8d431b7ec62c9ca1b",
+        "bytes": 6505,
+        "ram_percent": 6.8,
+        "ram_used_bytes": 22184,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 13.5,
+        "flash_used_bytes": 450281,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "esp32/esp32_snn/refinement/firmware/flash.log",
+        "sha256": "665cca5dcfbec927bd3984597e2d2fbc8740edd53837718e97cbd79f54e1e392",
+        "bytes": 1840,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 450640,
+            "compressed_bytes": 253133,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 450537,
+        "elf_resident_ram_bytes": 76803,
+        "ram_by_region": {
+          "esp32_dram": 22184,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199990,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 965,
+        "framework_other_code_symbol_bytes": 187350,
+        "component_symbol_bytes": {
+          "weights": 102236,
+          "test_vectors": 81138,
+          "state_buffers": 3873,
+          "other_data": 25250
+        },
+        "data_section_bytes": 258457,
+        "classified_data_bytes": 212497,
+        "data_coverage_ratio": 0.8221754489141327,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 80850,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5422
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 8920,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 146415,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 236000,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 450640,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_shd_bc",
+      "platform": "ESP32-S3",
+      "dataset": "shd",
+      "engines_present": "B+C",
+      "notes": "Merged B/C image with 20 SHD rasters.",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "esp32_events/projects/shd/firmware/firmware.elf",
+        "exists": true,
+        "bytes": 6683636,
+        "sha256": "e98f612ae2d1ae06f8fcc7a244c4ab8520c9b212e2f02b5540c8bef5c87232f7"
+      },
+      "bin": {
+        "path": "esp32_events/projects/shd/firmware/firmware.bin",
+        "exists": true,
+        "bytes": 357360,
+        "sha256": "caf342bfa8d60fe6c28ba857d583108edd0ef301a0d7a90ac7e4a5bffd181ae8"
+      },
+      "report": {
+        "path": "esp32_events/projects/shd/results/summary.json",
+        "exists": true,
+        "bytes": 1786,
+        "sha256": "9d94b72dcbce78acb33d9e1e538b12ca4f32c7771bbf514354971fb81a043294"
+      },
+      "build_size_report": {
+        "path": "esp32_events/projects/shd/build.log",
+        "sha256": "0ca63d44ff344bc7c63ed090c88120bb2b62a2b76217fc2be072ba93cfb94e55",
+        "bytes": 5699,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20368,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 10.7,
+        "flash_used_bytes": 356989,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "esp32_events/projects/shd/firmware/flash.log",
+        "sha256": "d28e6ab63e38fd2a0c587b094d46a4fa52be6ebf0ccd5cbddeb1595e5db67e68",
+        "bytes": 1741,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 357360,
+            "compressed_bytes": 197296,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 357245,
+        "elf_resident_ram_bytes": 74987,
+        "ram_by_region": {
+          "esp32_dram": 20368,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199994,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 980,
+        "framework_other_code_symbol_bytes": 187350,
+        "component_symbol_bytes": {
+          "weights": 46468,
+          "test_vectors": 44184,
+          "state_buffers": 2017,
+          "other_data": 25290
+        },
+        "data_section_bytes": 163345,
+        "classified_data_bytes": 117959,
+        "data_coverage_ratio": 0.7221463772995806,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5422
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7104,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 146419,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 142704,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 357360,
+        "bin_minus_elf_alloc_flash": 115,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_nmnist_bc",
+      "platform": "ESP32-S3",
+      "dataset": "nmnist",
+      "engines_present": "B+C",
+      "notes": "Merged B/C image with 20 N-MNIST rasters.",
+      "evidence_status": "MERGED_BUILD_AND_MEASURED",
+      "elf": {
+        "path": "esp32_events/projects/nmnist/firmware/firmware.elf",
+        "exists": true,
+        "bytes": 6888268,
+        "sha256": "9e7d9757ca413920a532a92cfdc15f9afeb1e9633d141766b96e9c8226766df3"
+      },
+      "bin": {
+        "path": "esp32_events/projects/nmnist/firmware/firmware.bin",
+        "exists": true,
+        "bytes": 560448,
+        "sha256": "d4dabb89cde1a55256c494ce6c1539e4b92eff12569f9175d42cb2738d06b6f8"
+      },
+      "report": {
+        "path": "esp32_events/projects/nmnist/results/summary.json",
+        "exists": true,
+        "bytes": 1797,
+        "sha256": "e2c01ab15ba5da91580814eaaca71bab59f31f06993bb1bb5298910552a7049e"
+      },
+      "build_size_report": {
+        "path": "esp32_events/projects/nmnist/build.log",
+        "sha256": "abb8364e49d31c6c2f5a9f5cb457904e6b5a760499480871e692c4f3e5181c2c",
+        "bytes": 5699,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20328,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 16.8,
+        "flash_used_bytes": 560081,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "esp32_events/projects/nmnist/firmware/flash.log",
+        "sha256": "f00563428a50aa836f4de00b7c66ac5e6d587a401df8474f0181eb7a580cae68",
+        "bytes": 1938,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 560448,
+            "compressed_bytes": 297734,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 560337,
+        "elf_resident_ram_bytes": 74947,
+        "ram_by_region": {
+          "esp32_dram": 20328,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 200014,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 966,
+        "framework_other_code_symbol_bytes": 187354,
+        "component_symbol_bytes": {
+          "weights": 148956,
+          "test_vectors": 144684,
+          "state_buffers": 2017,
+          "other_data": 25250
+        },
+        "data_section_bytes": 366377,
+        "classified_data_bytes": 320907,
+        "data_coverage_ratio": 0.8758928644538276,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5422
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7064,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 146439,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 345776,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 560448,
+        "bin_minus_elf_alloc_flash": 111,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_ann_mnist_independent_a",
+      "platform": "ESP32-S3",
+      "dataset": "mnist",
+      "engines_present": "A",
+      "notes": "Standalone ESP32 ANN (A) image, 2026-11-26: 16/20/20 T=25 real samples, six board rounds, all output hashes matched. A2 canonical vectors are linked into the image, so test-vector bytes are part of the total and are reported below.",
+      "evidence_status": "INDEPENDENT_BUILD_BOARD_VERIFIED",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/mnist/firmware.elf",
+        "exists": true,
+        "bytes": 6781320,
+        "sha256": "d84b6d0a22b03a1ba45e9c22adc5fc36caafd0e13651a1d64037896b77b490ce"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/mnist/firmware.bin",
+        "exists": true,
+        "bytes": 455264,
+        "sha256": "e63c78ae4ef085db51f333198dd3bf6d10e38f96f4778583b8d330383f55c282"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/mnist_selftest_6rounds.json",
+        "exists": true,
+        "bytes": 36428,
+        "sha256": "426583733bae9c9ccbe123f296c4ad52f5477355c2da2b8828cc4f60ee218c21"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/mnist_ann_rebuild.log",
+        "sha256": "119a3d10370396de349c8430ec10b618c31667eab6f66d751a5f084fea00cb5c",
+        "bytes": 2285,
+        "ram_percent": 5.6,
+        "ram_used_bytes": 18432,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 13.6,
+        "flash_used_bytes": 454897,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/mnist_flash_write.log",
+        "sha256": "3bd71f924f794fd4b7892c6553e4c274963012ddcf702de56356059aae15479c",
+        "bytes": 1872,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 455264,
+            "compressed_bytes": 250025,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 455153,
+        "elf_resident_ram_bytes": 73051,
+        "ram_by_region": {
+          "esp32_dram": 18432,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199494,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 794,
+        "framework_other_code_symbol_bytes": 187109,
+        "component_symbol_bytes": {
+          "weights": 102236,
+          "test_vectors": 85036,
+          "state_buffers": 161,
+          "other_data": 25262
+        },
+        "data_section_bytes": 259817,
+        "classified_data_bytes": 212695,
+        "data_coverage_ratio": 0.8186338846187894,
+        "large_data_symbols": [
+          {
+            "name": "layer_0_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "ann_vector_inputs",
+            "bytes": 83104,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5417
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 5168,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145919,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 241112,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 455264,
+        "bin_minus_elf_alloc_flash": 111,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_ann_shd_independent_a",
+      "platform": "ESP32-S3",
+      "dataset": "shd",
+      "engines_present": "A",
+      "notes": "Standalone ESP32 ANN (A) image, 2026-11-26: 16/20/20 T=25 real samples, six board rounds, all output hashes matched. A2 canonical vectors are linked into the image, so test-vector bytes are part of the total and are reported below.",
+      "evidence_status": "INDEPENDENT_BUILD_BOARD_VERIFIED",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/shd/firmware.elf",
+        "exists": true,
+        "bytes": 6732092,
+        "sha256": "8c8f3314c2585cefe60849616307935ff033e502d002f86f9f60fc40230a168e"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/shd/firmware.bin",
+        "exists": true,
+        "bytes": 403056,
+        "sha256": "115350a9a50f22139d7fc9482fd597f82412f267fc72f5a9aa7f16a743fcadb0"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/shd_selftest_6rounds.json",
+        "exists": true,
+        "bytes": 41218,
+        "sha256": "c030adbee86b808425fd3f6832c1485bd0bdbbf4f29af44ccfe7408c4f586be2"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/shd_ann_build.log",
+        "sha256": "71f0f90d0026667edbdfccadcf2db069513b1bcbd0de032a2744d7eb6883d8fa",
+        "bytes": 6102,
+        "ram_percent": 5.6,
+        "ram_used_bytes": 18432,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 12.0,
+        "flash_used_bytes": 402697,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/shd_flash_write.log",
+        "sha256": "6e53f3b203b632db0b2c56f839f571d9140e06801bf3384a1ef422133b4c5ad1",
+        "bytes": 1775,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 403056,
+            "compressed_bytes": 207583,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 402953,
+        "elf_resident_ram_bytes": 73051,
+        "ram_by_region": {
+          "esp32_dram": 18432,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199486,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 790,
+        "framework_other_code_symbol_bytes": 187105,
+        "component_symbol_bytes": {
+          "weights": 46468,
+          "test_vectors": 88840,
+          "state_buffers": 161,
+          "other_data": 25262
+        },
+        "data_section_bytes": 207625,
+        "classified_data_bytes": 160731,
+        "data_coverage_ratio": 0.7741408789885611,
+        "large_data_symbols": [
+          {
+            "name": "ann_vector_inputs",
+            "bytes": 85400,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "layer_0_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5417
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 5168,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145911,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 188920,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 403056,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_ann_nmnist_independent_a",
+      "platform": "ESP32-S3",
+      "dataset": "nmnist",
+      "engines_present": "A",
+      "notes": "Standalone ESP32 ANN (A) image, 2026-11-26: 16/20/20 T=25 real samples, six board rounds, all output hashes matched. A2 canonical vectors are linked into the image, so test-vector bytes are part of the total and are reported below.",
+      "evidence_status": "INDEPENDENT_BUILD_BOARD_VERIFIED",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/nmnist/firmware.elf",
+        "exists": true,
+        "bytes": 7031192,
+        "sha256": "c13d3ae379162f6a6820595153e4a151dcf45e75c61897fdb6038ae6ec31513b"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/nmnist/firmware.bin",
+        "exists": true,
+        "bytes": 701488,
+        "sha256": "a82ed248cb9ca81e81c3d569c38a177277b1f2571e16edc842f32f68d94a461f"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/nmnist_selftest_6rounds.json",
+        "exists": true,
+        "bytes": 41423,
+        "sha256": "e0f289c9102962426ba4f2250f87cdc010a8f9789314cca8e98646b5d0e16c22"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/nmnist_ann_build.log",
+        "sha256": "b4f873c3fc786cefea4b0a671f8599be988ec96ed4448ff817993241e7ea7ff3",
+        "bytes": 6102,
+        "ram_percent": 5.6,
+        "ram_used_bytes": 18432,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 21.0,
+        "flash_used_bytes": 701121,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/nmnist_flash_write.log",
+        "sha256": "8291b6c25138fcf0bd864c239bf9acdcfbb0c9420f7b39dbf5e4f0d8b787f491",
+        "bytes": 1973,
+        "writes": [
+          {
+            "bytes": 14032,
+            "compressed_bytes": 9808,
+            "offset": 0
+          },
+          {
+            "bytes": 3072,
+            "compressed_bytes": 146,
+            "offset": 32768
+          },
+          {
+            "bytes": 8192,
+            "compressed_bytes": 47,
+            "offset": 57344
+          },
+          {
+            "bytes": 701488,
+            "compressed_bytes": 303134,
+            "offset": 65536
+          }
+        ]
+      },
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 701377,
+        "elf_resident_ram_bytes": 73051,
+        "ram_by_region": {
+          "esp32_dram": 18432,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199494,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 790,
+        "framework_other_code_symbol_bytes": 187109,
+        "component_symbol_bytes": {
+          "weights": 148956,
+          "test_vectors": 284284,
+          "state_buffers": 161,
+          "other_data": 25262
+        },
+        "data_section_bytes": 506041,
+        "classified_data_bytes": 458663,
+        "data_coverage_ratio": 0.9063751751340307,
+        "large_data_symbols": [
+          {
+            "name": "ann_vector_inputs",
+            "bytes": 282064,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "layer_0_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5417
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 5168,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145919,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 487336,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 701488,
+        "bin_minus_elf_alloc_flash": 111,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_mnist_b_independent",
+      "platform": "ESP32-S3",
+      "dataset": "mnist",
+      "engines_present": "B",
+      "notes": "Standalone B-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_mnist_b/firmware.elf",
+        "exists": true,
+        "bytes": 6855888,
+        "sha256": "309d9653d625183128e6240350313d07a31bdb67a2f691a580d2f383f1ca0682"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_mnist_b/firmware.bin",
+        "exists": true,
+        "bytes": 527136,
+        "sha256": "6c3130d338f3147126ff854594c1122d8b06861cf80f0075329b154d3409bf16"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_mnist_b.json",
+        "exists": true,
+        "bytes": 642,
+        "sha256": "2938437f28681ca0cc864800b14ee5a58a09b92352fb1934e40fa2e6ae3d4585"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_mnist_b_build.log",
+        "sha256": "713d0248d27ad84b0933ff3fdb5db11dbabc19d8cca55d4f801e73e61df5efc7",
+        "bytes": 5987,
+        "ram_percent": 6.8,
+        "ram_used_bytes": 22184,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 15.8,
+        "flash_used_bytes": 526777,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 527033,
+        "elf_resident_ram_bytes": 76803,
+        "ram_by_region": {
+          "esp32_dram": 22184,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199102,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 502,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 102236,
+          "test_vectors": 159274,
+          "state_buffers": 3873,
+          "other_data": 25246
+        },
+        "data_section_bytes": 335841,
+        "classified_data_bytes": 290629,
+        "data_coverage_ratio": 0.8653767705551139,
+        "large_data_symbols": [
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 159250,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 8920,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145527,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 313384,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 527136,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_mnist_c_independent",
+      "platform": "ESP32-S3",
+      "dataset": "mnist",
+      "engines_present": "C",
+      "notes": "Standalone C-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_mnist_c/firmware.elf",
+        "exists": true,
+        "bytes": 6855840,
+        "sha256": "9c0a25439d67aaf97c43d7aeadf686a1bb695fa48954ba030775855f9ae4a233"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_mnist_c/firmware.bin",
+        "exists": true,
+        "bytes": 527104,
+        "sha256": "4fe989d27f6a70f2fab2472d34d757ee33b98f2e06b19a21a769176e85410190"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_mnist_c.json",
+        "exists": true,
+        "bytes": 642,
+        "sha256": "0bba460d6b0038423ccfff49ebbe08c7b6a7b17ad31d5cbe9819a7c1a21fa041"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_mnist_c_build.log",
+        "sha256": "28a66bb493506229c8d0a3b2fb33459bb0a5d59ff1b711dfb96f0b775be067ad",
+        "bytes": 5987,
+        "ram_percent": 6.8,
+        "ram_used_bytes": 22184,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 15.8,
+        "flash_used_bytes": 526745,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 527001,
+        "elf_resident_ram_bytes": 76803,
+        "ram_by_region": {
+          "esp32_dram": 22184,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199070,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 463,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 102236,
+          "test_vectors": 159274,
+          "state_buffers": 3873,
+          "other_data": 25246
+        },
+        "data_section_bytes": 335841,
+        "classified_data_bytes": 290629,
+        "data_coverage_ratio": 0.8653767705551139,
+        "large_data_symbols": [
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 159250,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 8920,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145495,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 313384,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 527104,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_shd_b_independent",
+      "platform": "ESP32-S3",
+      "dataset": "shd",
+      "engines_present": "B",
+      "notes": "Standalone B-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_shd_b/firmware.elf",
+        "exists": true,
+        "bytes": 6683732,
+        "sha256": "4d6e3e717daaeede17ddf6dee85befea2bc9087dbf93ca9c10d6dbff946cb13d"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_shd_b/firmware.bin",
+        "exists": true,
+        "bytes": 356112,
+        "sha256": "e35312a417792362e5cc9a29a5a16a5c541248b37cc5a038cc3683e1238ec21e"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_shd_b.json",
+        "exists": true,
+        "bytes": 671,
+        "sha256": "cf19f33121f17f41e675c8c954b3acf61d805467ffde336eef5b1efa35f2208c"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_shd_b_build.log",
+        "sha256": "4033ebb8d80cc1f4a0085c0ecd8223b695e0b5b9611e5a52efc6037a69908995",
+        "bytes": 5987,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20368,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 10.6,
+        "flash_used_bytes": 355753,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 356009,
+        "elf_resident_ram_bytes": 74987,
+        "ram_by_region": {
+          "esp32_dram": 20368,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199102,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 502,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 46468,
+          "test_vectors": 44024,
+          "state_buffers": 2017,
+          "other_data": 25286
+        },
+        "data_section_bytes": 163001,
+        "classified_data_bytes": 117795,
+        "data_coverage_ratio": 0.722664278133263,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7104,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145527,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 142360,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 356112,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_shd_c_independent",
+      "platform": "ESP32-S3",
+      "dataset": "shd",
+      "engines_present": "C",
+      "notes": "Standalone C-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_shd_c/firmware.elf",
+        "exists": true,
+        "bytes": 6683708,
+        "sha256": "57d083b45e130e9ebc31d5ff63513c9b19a0589794efdc020aab54bef85c21d6"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_shd_c/firmware.bin",
+        "exists": true,
+        "bytes": 356096,
+        "sha256": "da2517c5c29f3c20d3a3365571b2a91a6d9b565e656d9d901730e2a09ad5b775"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_shd_c.json",
+        "exists": true,
+        "bytes": 671,
+        "sha256": "7c8a375c8fa4ea719680c5a63b6befa12dc5f9b6805dc6cb6d4c4d2d1921ee92"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_shd_c_build.log",
+        "sha256": "ebcf84235fbc85b67f39643b7ee1851f8f37603c878ad5bcf294763da9180e57",
+        "bytes": 5987,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20368,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 10.6,
+        "flash_used_bytes": 355729,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 355985,
+        "elf_resident_ram_bytes": 74987,
+        "ram_by_region": {
+          "esp32_dram": 20368,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199078,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 478,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 46468,
+          "test_vectors": 44024,
+          "state_buffers": 2017,
+          "other_data": 25286
+        },
+        "data_section_bytes": 163001,
+        "classified_data_bytes": 117795,
+        "data_coverage_ratio": 0.722664278133263,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7104,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145503,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 142360,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 356096,
+        "bin_minus_elf_alloc_flash": 111,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_nmnist_b_independent",
+      "platform": "ESP32-S3",
+      "dataset": "nmnist",
+      "engines_present": "B",
+      "notes": "Standalone B-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_nmnist_b/firmware.elf",
+        "exists": true,
+        "bytes": 6888424,
+        "sha256": "2a5cf591a598a818d13efbeab13742c5480301e1bb08acfb40909386d29e8a6e"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_nmnist_b/firmware.bin",
+        "exists": true,
+        "bytes": 559120,
+        "sha256": "77c6a896ba498d4d0dda9f7a0638a520ecb130e7c30f8b2b328ddfab78f1874e"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_nmnist_b.json",
+        "exists": true,
+        "bytes": 686,
+        "sha256": "48278a149d184677e7d59d6d7918d221de268ca5e652deffbe800c1de7e08076"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_nmnist_b_build.log",
+        "sha256": "7dcef8c723fb5a632a1e2f9ccf7def5dcd12c21f502fade0ce5ff0b84bc14422",
+        "bytes": 5987,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20328,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 16.7,
+        "flash_used_bytes": 558761,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 559017,
+        "elf_resident_ram_bytes": 74947,
+        "ram_by_region": {
+          "esp32_dram": 20328,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199118,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 498,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 148956,
+          "test_vectors": 144524,
+          "state_buffers": 2017,
+          "other_data": 25246
+        },
+        "data_section_bytes": 365953,
+        "classified_data_bytes": 320743,
+        "data_coverage_ratio": 0.8764595453514522,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7064,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145543,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 345352,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 559120,
+        "bin_minus_elf_alloc_flash": 103,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "esp32_nmnist_c_independent",
+      "platform": "ESP32-S3",
+      "dataset": "nmnist",
+      "engines_present": "C",
+      "notes": "Standalone C-only resource image; unused engine symbol is removed by --gc-sections. Built on 2026-11-26, not board-measured; resource accounting only.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_nmnist_c/firmware.elf",
+        "exists": true,
+        "bytes": 6888352,
+        "sha256": "56ef9208bd0a40993fd47b68a00ab0e608b1b34489c89429791f241e3b1d9b51"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/a6_nmnist_c/firmware.bin",
+        "exists": true,
+        "bytes": 559088,
+        "sha256": "75eff240851232ef2bd5739526543d664cdcb3f4a15d8d5050fc8221d156db3d"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/prepare_a6_nmnist_c.json",
+        "exists": true,
+        "bytes": 686,
+        "sha256": "b53f35d32cc662f882825d900fa9e9b948799f63387c5cb1838cda38ad639ce3"
+      },
+      "build_size_report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/build/a6_nmnist_c_build.log",
+        "sha256": "d48f6f95ed92c620bdb2083dbf22299c80c469e80e4c0045452a8b74f9509db1",
+        "bytes": 5987,
+        "ram_percent": 6.2,
+        "ram_used_bytes": 20328,
+        "ram_capacity_bytes": 327680,
+        "flash_percent": 16.7,
+        "flash_used_bytes": 558717,
+        "flash_capacity_bytes": 3342336
+      },
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 558973,
+        "elf_resident_ram_bytes": 74947,
+        "ram_by_region": {
+          "esp32_dram": 20328,
+          "esp32_iram": 54603,
+          "esp32_rtc_slow": 16
+        },
+        "code_total_bytes": 199074,
+        "runtime_table_bytes": 1027,
+        "kernel_code_symbol_bytes": 468,
+        "framework_other_code_symbol_bytes": 186989,
+        "component_symbol_bytes": {
+          "weights": 148956,
+          "test_vectors": 144524,
+          "state_buffers": 2017,
+          "other_data": 25246
+        },
+        "data_section_bytes": 365953,
+        "classified_data_bytes": 320743,
+        "data_coverage_ratio": 0.8764595453514522,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".flash.rodata"
+          },
+          {
+            "name": "_ZL14golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".flash.rodata"
+          }
+        ],
+        "symbol_count": 5412
+      },
+      "sections": [
+        {
+          "name": ".rtc_noinit",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x50000000",
+          "bytes": 16,
+          "type": 8
+        },
+        {
+          "name": ".iram0.vectors",
+          "kind": "runtime_table",
+          "flags": "0x6",
+          "addr": "0x40374000",
+          "bytes": 1027,
+          "type": 1
+        },
+        {
+          "name": ".iram0.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x40374404",
+          "bytes": 53575,
+          "type": 1
+        },
+        {
+          "name": ".dram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc91550",
+          "bytes": 13264,
+          "type": 1
+        },
+        {
+          "name": ".dram0.bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3fc94920",
+          "bytes": 7064,
+          "type": 8
+        },
+        {
+          "name": ".flash.text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x42000020",
+          "bytes": 145499,
+          "type": 1
+        },
+        {
+          "name": ".flash.appdesc",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x3c030020",
+          "bytes": 256,
+          "type": 1
+        },
+        {
+          "name": ".flash.rodata",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x3c030120",
+          "bytes": 345352,
+          "type": 1
+        },
+        {
+          "name": ".iram0.data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x4038154b",
+          "bytes": 1,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 559088,
+        "bin_minus_elf_alloc_flash": 115,
+        "buildlog_flash_minus_elf_alloc_flash": -256
+      }
+    },
+    {
+      "image_id": "stm32_mnist_b_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "B",
+      "notes": "Standalone STM32 B-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_b/stm32_a6.elf",
+        "exists": true,
+        "bytes": 171068,
+        "sha256": "b1359503dcd6c7143bed95b4b17535904a11d25096f208adb67077d4759b88cb"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_b/stm32_a6.bin",
+        "exists": true,
+        "bytes": 159848,
+        "sha256": "ee4d8c46ebd5b9522bc380f8b88075d8da631900ac3b0ec92469898c44352a53"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_mnist_b.json",
+        "exists": true,
+        "bytes": 504,
+        "sha256": "86eb62f7f569b4bcaa23524d41e2bac6a795ec4a690c27d597a70fc616763f3d"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 159836,
+        "elf_resident_ram_bytes": 8392,
+        "ram_by_region": {
+          "stm32_sram": 8392
+        },
+        "code_total_bytes": 812,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 336,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 102184,
+          "test_vectors": 56442,
+          "state_buffers": 3712,
+          "other_data": 69
+        },
+        "data_section_bytes": 167024,
+        "classified_data_bytes": 162407,
+        "data_coverage_ratio": 0.9723572660216496,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 56350,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 812,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004b8",
+          "bytes": 158632,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 3784,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000ec8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 159848,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    },
+    {
+      "image_id": "stm32_mnist_c_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "C",
+      "notes": "Standalone STM32 C-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_c/stm32_a6.elf",
+        "exists": true,
+        "bytes": 171092,
+        "sha256": "2b73dbed3b046209d51a7ac1285814a3c10e7146e8f4ab36514f7ffb4b41f697"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_c/stm32_a6.bin",
+        "exists": true,
+        "bytes": 159872,
+        "sha256": "a92bc7f15ca4723ea8819601c3d439fcdf175ccdf45b65b93da6004c6263780c"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_mnist_c.json",
+        "exists": true,
+        "bytes": 504,
+        "sha256": "60c0442f5497883a8baf0a520bde1b2f4b07384421389415e28197c41056b64a"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 159860,
+        "elf_resident_ram_bytes": 8392,
+        "ram_by_region": {
+          "stm32_sram": 8392
+        },
+        "code_total_bytes": 836,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 360,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 102184,
+          "test_vectors": 56442,
+          "state_buffers": 3712,
+          "other_data": 69
+        },
+        "data_section_bytes": 167024,
+        "classified_data_bytes": 162407,
+        "data_coverage_ratio": 0.9723572660216496,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 100352,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 56350,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 836,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004d0",
+          "bytes": 158632,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 3784,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000ec8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 159872,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    },
+    {
+      "image_id": "stm32_shd_b_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "shd",
+      "engines_present": "B",
+      "notes": "Standalone STM32 B-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_b/stm32_a6.elf",
+        "exists": true,
+        "bytes": 102916,
+        "sha256": "1b234fd996f2122b4d799313e9084f08ac85233d635bb2950ff6dc9d0704e280"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_b/stm32_a6.bin",
+        "exists": true,
+        "bytes": 91696,
+        "sha256": "ff9641c67a91cac37c7679b8861d411167c58e6fcbb8bc1860ca286e66474356"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_shd_b.json",
+        "exists": true,
+        "bytes": 497,
+        "sha256": "e6da2e3ceebd6ca826787c4da85c59ce44fe3d87205e2c585dee6e107f633dce"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 91688,
+        "elf_resident_ram_bytes": 6576,
+        "ram_by_region": {
+          "stm32_sram": 6576
+        },
+        "code_total_bytes": 800,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 324,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 46416,
+          "test_vectors": 44080,
+          "state_buffers": 1856,
+          "other_data": 109
+        },
+        "data_section_bytes": 97072,
+        "classified_data_bytes": 92461,
+        "data_coverage_ratio": 0.9524991758694578,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 800,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004a8",
+          "bytes": 90496,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1968,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200007b0",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 91696,
+        "bin_minus_elf_alloc_flash": 8
+      }
+    },
+    {
+      "image_id": "stm32_shd_c_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "shd",
+      "engines_present": "C",
+      "notes": "Standalone STM32 C-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_c/stm32_a6.elf",
+        "exists": true,
+        "bytes": 102980,
+        "sha256": "29d715f938e785127950a31c78f0a7965f50c342d063087e40588dcb930a4c02"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_c/stm32_a6.bin",
+        "exists": true,
+        "bytes": 91760,
+        "sha256": "6df56340858df93fe2a6f409fb8c5aa759107ed83886e4512fdaa61564466277"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_shd_c.json",
+        "exists": true,
+        "bytes": 497,
+        "sha256": "6e7150d1620a47c8107fb92abf50f31a9b7354aa138cad8204902ae682ae523d"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 91748,
+        "elf_resident_ram_bytes": 6576,
+        "ram_by_region": {
+          "stm32_sram": 6576
+        },
+        "code_total_bytes": 860,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 384,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 46416,
+          "test_vectors": 44080,
+          "state_buffers": 1856,
+          "other_data": 109
+        },
+        "data_section_bytes": 97072,
+        "classified_data_bytes": 92461,
+        "data_coverage_ratio": 0.9524991758694578,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 44800,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 44000,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 860,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004e8",
+          "bytes": 90496,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1968,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200007b0",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 91760,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    },
+    {
+      "image_id": "stm32_nmnist_b_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "nmnist",
+      "engines_present": "B",
+      "notes": "Standalone STM32 B-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_b/stm32_a6.elf",
+        "exists": true,
+        "bytes": 305924,
+        "sha256": "a3ab01926a51d24db65bf38397b67541e092d0fccc3ed7a362716c268ff1d6a8"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_b/stm32_a6.bin",
+        "exists": true,
+        "bytes": 294704,
+        "sha256": "1b0bd6d2d1a4b53e39bed7465406f8f995fa288486c7cc2a2f95dff2cc222c8e"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_nmnist_b.json",
+        "exists": true,
+        "bytes": 507,
+        "sha256": "5857e903d534de38a24136c59bdb56af9b97da71e68d17a487e14f919e8f0cea"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 294696,
+        "elf_resident_ram_bytes": 6536,
+        "ram_by_region": {
+          "stm32_sram": 6536
+        },
+        "code_total_bytes": 816,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 340,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 148904,
+          "test_vectors": 144580,
+          "state_buffers": 1856,
+          "other_data": 69
+        },
+        "data_section_bytes": 300024,
+        "classified_data_bytes": 295409,
+        "data_coverage_ratio": 0.9846178972348879,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 816,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004b8",
+          "bytes": 293488,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1928,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000788",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 294704,
+        "bin_minus_elf_alloc_flash": 8
+      }
+    },
+    {
+      "image_id": "stm32_nmnist_c_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "nmnist",
+      "engines_present": "C",
+      "notes": "Standalone STM32 C-only resource image; unused engine symbol removed by --gc-sections. Built with ARM GCC 14.3, not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_c/stm32_a6.elf",
+        "exists": true,
+        "bytes": 305940,
+        "sha256": "5ba358e4bf3b168e582d9e7f6c68e019b3ce6b157ca1615652fd2f935fd390be"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_c/stm32_a6.bin",
+        "exists": true,
+        "bytes": 294720,
+        "sha256": "b5affdcf20c48f6d5f5d4c7cf6976cdbb6dab502e3e4d26616e937e20cd6ac45"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_nmnist_c.json",
+        "exists": true,
+        "bytes": 507,
+        "sha256": "208551b6a3499d8df55ed652a4429fbd3e8b3a00e22cebf3fd1a1da8863b4189"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 294708,
+        "elf_resident_ram_bytes": 6536,
+        "ram_by_region": {
+          "stm32_sram": 6536
+        },
+        "code_total_bytes": 828,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 352,
+        "framework_other_code_symbol_bytes": 542,
+        "component_symbol_bytes": {
+          "weights": 148904,
+          "test_vectors": 144580,
+          "state_buffers": 1856,
+          "other_data": 69
+        },
+        "data_section_bytes": 300024,
+        "classified_data_bytes": 295409,
+        "data_coverage_ratio": 0.9846178972348879,
+        "large_data_symbols": [
+          {
+            "name": "snn_hidden_weight",
+            "bytes": 147968,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "golden_rasters",
+            "bytes": 144500,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 209
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 828,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80004c8",
+          "bytes": 293488,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1928,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000788",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 294720,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    },
+    {
+      "image_id": "stm32_mnist_a_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "mnist",
+      "engines_present": "A",
+      "notes": "Standalone STM32 A-only image with X-CUBE-AI 8.1.0 runtime; not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_a/stm32_a6.elf",
+        "exists": true,
+        "bytes": 148176,
+        "sha256": "3574da03458c50489b79160e2949f8e8bcdb43e27c03b5015247164eba29f556"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_mnist_a/stm32_a6.bin",
+        "exists": true,
+        "bytes": 126928,
+        "sha256": "15365ed4bacd03c808b6626154749eb98cd8fba15eee6479e49dc529e2024ea5"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_mnist_a.json",
+        "exists": true,
+        "bytes": 846,
+        "sha256": "9c7d6c7692f00881fdcc7cb3a61478bc666f1263722feb5b5896ff6ddc815d8f"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 126920,
+        "elf_resident_ram_bytes": 8448,
+        "ram_by_region": {
+          "stm32_sram": 8448
+        },
+        "code_total_bytes": 10296,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 6226,
+        "framework_other_code_symbol_bytes": 7178,
+        "component_symbol_bytes": {
+          "weights": 102408,
+          "test_vectors": 12544,
+          "state_buffers": 2920,
+          "other_data": 954
+        },
+        "data_section_bytes": 123496,
+        "classified_data_bytes": 118826,
+        "data_coverage_ratio": 0.962185010040811,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 102184,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 12544,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 526
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 10296,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80029c0",
+          "bytes": 115048,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 2656,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000f00",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 126928,
+        "bin_minus_elf_alloc_flash": 8
+      }
+    },
+    {
+      "image_id": "stm32_shd_a_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "shd",
+      "engines_present": "A",
+      "notes": "Standalone STM32 A-only image with X-CUBE-AI 8.1.0 runtime; not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_a/stm32_a6.elf",
+        "exists": true,
+        "bytes": 94932,
+        "sha256": "5f6e606c7ae9c45d2390c50fc424ed314fa7c41aff2aa8e24016fce63d97477a"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_shd_a/stm32_a6.bin",
+        "exists": true,
+        "bytes": 72856,
+        "sha256": "4140ded074981c5f8a1e4062e5e64f24e9d37c65a485a0e0658ed8f2cec378ee"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_shd_a.json",
+        "exists": true,
+        "bytes": 839,
+        "sha256": "13cf7a0d9eb307ad9a99137f6345733ebe505db56ca1a9820d5833b8bbde7b59"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 72844,
+        "elf_resident_ram_bytes": 8136,
+        "ram_by_region": {
+          "stm32_sram": 8136
+        },
+        "code_total_bytes": 10292,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 6226,
+        "framework_other_code_symbol_bytes": 7174,
+        "component_symbol_bytes": {
+          "weights": 46640,
+          "test_vectors": 14000,
+          "state_buffers": 2844,
+          "other_data": 954
+        },
+        "data_section_bytes": 69112,
+        "classified_data_bytes": 64438,
+        "data_coverage_ratio": 0.9323706447505499,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 46416,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 14000,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 526
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 10292,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80029c0",
+          "bytes": 60976,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 2340,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000dc4",
+          "bytes": 4612,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 72856,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    },
+    {
+      "image_id": "stm32_nmnist_a_independent",
+      "platform": "STM32F407VGT6",
+      "dataset": "nmnist",
+      "engines_present": "A",
+      "notes": "Standalone STM32 A-only image with X-CUBE-AI 8.1.0 runtime; not board-measured.",
+      "evidence_status": "INDEPENDENT_BUILD_RESOURCE_ONLY",
+      "elf": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_a/stm32_a6.elf",
+        "exists": true,
+        "bytes": 230100,
+        "sha256": "4e42bd30a7a06c9c68188b11b51cae6e3823de741161d104eb994185251afebd"
+      },
+      "bin": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a6_nmnist_a/stm32_a6.bin",
+        "exists": true,
+        "bytes": 207376,
+        "sha256": "b3d1b8f84641e09b262c3a9c8237df06fbcfd8a44f1fa7af3b395431febea65f"
+      },
+      "report": {
+        "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/build_a6_nmnist_a.json",
+        "exists": true,
+        "bytes": 849,
+        "sha256": "a80c1c8e081b09a57fa4c0915085dd13cbe04bc4157e473772ecdebe20f46d37"
+      },
+      "build_size_report": null,
+      "flash_log": null,
+      "elf_analysis": {
+        "elf_alloc_flash_bytes": 207364,
+        "elf_resident_ram_bytes": 12968,
+        "ram_by_region": {
+          "stm32_sram": 12968
+        },
+        "code_total_bytes": 10292,
+        "runtime_table_bytes": 392,
+        "kernel_code_symbol_bytes": 6226,
+        "framework_other_code_symbol_bytes": 7174,
+        "component_symbol_bytes": {
+          "weights": 149128,
+          "test_vectors": 46240,
+          "state_buffers": 7480,
+          "other_data": 954
+        },
+        "data_section_bytes": 208464,
+        "classified_data_bytes": 203802,
+        "data_coverage_ratio": 0.977636426433341,
+        "large_data_symbols": [
+          {
+            "name": "s_ann_mnist_weights_array_u64",
+            "bytes": 148904,
+            "category": "weights",
+            "section": ".rodata"
+          },
+          {
+            "name": "ann_inputs",
+            "bytes": 46240,
+            "category": "test_vectors",
+            "section": ".rodata"
+          }
+        ],
+        "symbol_count": 526
+      },
+      "sections": [
+        {
+          "name": ".isr_vector",
+          "kind": "runtime_table",
+          "flags": "0x2",
+          "addr": "0x8000000",
+          "bytes": 392,
+          "type": 1
+        },
+        {
+          "name": ".text",
+          "kind": "code",
+          "flags": "0x6",
+          "addr": "0x8000188",
+          "bytes": 10292,
+          "type": 1
+        },
+        {
+          "name": ".rodata",
+          "kind": "data",
+          "flags": "0x2",
+          "addr": "0x80029c0",
+          "bytes": 195496,
+          "type": 1
+        },
+        {
+          "name": ".data",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x20000000",
+          "bytes": 1184,
+          "type": 1
+        },
+        {
+          "name": ".bss",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200004a0",
+          "bytes": 7176,
+          "type": 8
+        },
+        {
+          "name": "._user_heap_stack",
+          "kind": "data",
+          "flags": "0x3",
+          "addr": "0x200020a8",
+          "bytes": 4608,
+          "type": 8
+        }
+      ],
+      "consistency": {
+        "bin_bytes": 207376,
+        "bin_minus_elf_alloc_flash": 12
+      }
+    }
+  ],
+  "esp32_ann_sources": [
+    {
+      "dataset": "mnist",
+      "directory": "acceptance/tier2/esp32_ann/mnist",
+      "manifest": {
+        "path": "acceptance/tier2/esp32_ann/mnist/manifest.json",
+        "exists": true,
+        "bytes": 30893,
+        "sha256": "48896fe0659b7cfaa4c9df51e8a4b85cf0aa79cff7c977846612a0749a02b2c8"
+      },
+      "model_tflite": {
+        "path": "acceptance/tier2/esp32_ann/mnist/model.tflite",
+        "exists": true,
+        "bytes": 103928,
+        "sha256": "6dd04e1cebe53ad9011a9a66680ad02ec015275f0ed5d9480893a50c5520d9b1"
+      },
+      "generated_c": {
+        "ann_model.c": {
+          "path": "acceptance/tier2/esp32_ann/mnist/src/ann_model.c",
+          "exists": true,
+          "bytes": 436133,
+          "sha256": "4b6f8cece37b00f311a705940f9bbf16dfac6ec3ef6bc9991cf81af6a22135c3"
+        },
+        "ann_vectors.c": {
+          "path": "acceptance/tier2/esp32_ann/mnist/src/ann_vectors.c",
+          "exists": true,
+          "bytes": 493289,
+          "sha256": "ff191d8a757d177cf6b36d06297aa9568194b3ffed3b563cad1e4760c0a286ee"
+        },
+        "ann_infer.c": {
+          "path": "acceptance/tier2/esp32_ann/mnist/src/ann_infer.c",
+          "exists": true,
+          "bytes": 2450,
+          "sha256": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3"
+        }
+      },
+      "esp32_build_status": "NOT_BUILT: PlatformIO/ESP-IDF/Xtensa toolchain unavailable on PATH",
+      "board_measurement_status": "NOT_MEASURED",
+      "a2_board_gate": "DESKTOP_EXPORT_VALIDATED_BOARD_PENDING",
+      "independent_image": {
+        "image_id": "esp32_ann_mnist_independent_a",
+        "elf": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/mnist/firmware.elf",
+          "exists": true,
+          "bytes": 6781320,
+          "sha256": "d84b6d0a22b03a1ba45e9c22adc5fc36caafd0e13651a1d64037896b77b490ce"
+        },
+        "bin": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/mnist/firmware.bin",
+          "exists": true,
+          "bytes": 455264,
+          "sha256": "e63c78ae4ef085db51f333198dd3bf6d10e38f96f4778583b8d330383f55c282"
+        }
+      },
+      "evidence_status": "BUILT_INDEPENDENT_IMAGE_BOARD_VERIFIED",
+      "notes": "Standalone A image built and board-verified on 2026-11-26; A2 canonical vectors are linked in."
+    },
+    {
+      "dataset": "shd",
+      "directory": "acceptance/tier2/esp32_ann/shd",
+      "manifest": {
+        "path": "acceptance/tier2/esp32_ann/shd/manifest.json",
+        "exists": true,
+        "bytes": 33887,
+        "sha256": "533fd387dd59a54dc3636b11e6f7dbc9e9c4e9a5cf96cb269d050308e6e90530"
+      },
+      "model_tflite": {
+        "path": "acceptance/tier2/esp32_ann/shd/model.tflite",
+        "exists": true,
+        "bytes": 48152,
+        "sha256": "57b00bb2b3e526ddb794f97be130d6514a018c5d5b8162fb91e3a324ec6ed3ec"
+      },
+      "generated_c": {
+        "ann_model.c": {
+          "path": "acceptance/tier2/esp32_ann/shd/src/ann_model.c",
+          "exists": true,
+          "bytes": 189643,
+          "sha256": "f08e78e89080a47f6a851c4333658abd450da785d1c3c0a907c59f674ee42f1d"
+        },
+        "ann_vectors.c": {
+          "path": "acceptance/tier2/esp32_ann/shd/src/ann_vectors.c",
+          "exists": true,
+          "bytes": 479605,
+          "sha256": "26a74742afe61ed23352022fe33a374939625d4d245704e9b975c0aa478ea715"
+        },
+        "ann_infer.c": {
+          "path": "acceptance/tier2/esp32_ann/shd/src/ann_infer.c",
+          "exists": true,
+          "bytes": 2450,
+          "sha256": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3"
+        }
+      },
+      "esp32_build_status": "NOT_BUILT: PlatformIO/ESP-IDF/Xtensa toolchain unavailable on PATH",
+      "board_measurement_status": "NOT_MEASURED",
+      "a2_board_gate": "DESKTOP_EXPORT_VALIDATED_BOARD_PENDING",
+      "independent_image": {
+        "image_id": "esp32_ann_shd_independent_a",
+        "elf": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/shd/firmware.elf",
+          "exists": true,
+          "bytes": 6732092,
+          "sha256": "8c8f3314c2585cefe60849616307935ff033e502d002f86f9f60fc40230a168e"
+        },
+        "bin": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/shd/firmware.bin",
+          "exists": true,
+          "bytes": 403056,
+          "sha256": "115350a9a50f22139d7fc9482fd597f82412f267fc72f5a9aa7f16a743fcadb0"
+        }
+      },
+      "evidence_status": "BUILT_INDEPENDENT_IMAGE_BOARD_VERIFIED",
+      "notes": "Standalone A image built and board-verified on 2026-11-26; A2 canonical vectors are linked in."
+    },
+    {
+      "dataset": "nmnist",
+      "directory": "acceptance/tier2/esp32_ann/nmnist",
+      "manifest": {
+        "path": "acceptance/tier2/esp32_ann/nmnist/manifest.json",
+        "exists": true,
+        "bytes": 34296,
+        "sha256": "ef1c3760cdefffae49fc992c9a30973db1673519c509ab78bd486b83f84b9698"
+      },
+      "model_tflite": {
+        "path": "acceptance/tier2/esp32_ann/nmnist/model.tflite",
+        "exists": true,
+        "bytes": 150640,
+        "sha256": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88"
+      },
+      "generated_c": {
+        "ann_model.c": {
+          "path": "acceptance/tier2/esp32_ann/nmnist/src/ann_model.c",
+          "exists": true,
+          "bytes": 630421,
+          "sha256": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77"
+        },
+        "ann_vectors.c": {
+          "path": "acceptance/tier2/esp32_ann/nmnist/src/ann_vectors.c",
+          "exists": true,
+          "bytes": 1653490,
+          "sha256": "f6206e4b650c6ed1eaed3f9ad227de83526a74005a10a32696704d800dedde6f"
+        },
+        "ann_infer.c": {
+          "path": "acceptance/tier2/esp32_ann/nmnist/src/ann_infer.c",
+          "exists": true,
+          "bytes": 2450,
+          "sha256": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3"
+        }
+      },
+      "esp32_build_status": "NOT_BUILT: PlatformIO/ESP-IDF/Xtensa toolchain unavailable on PATH",
+      "board_measurement_status": "NOT_MEASURED",
+      "a2_board_gate": "DESKTOP_EXPORT_VALIDATED_BOARD_PENDING",
+      "independent_image": {
+        "image_id": "esp32_ann_nmnist_independent_a",
+        "elf": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/nmnist/firmware.elf",
+          "exists": true,
+          "bytes": 7031192,
+          "sha256": "c13d3ae379162f6a6820595153e4a151dcf45e75c61897fdb6038ae6ec31513b"
+        },
+        "bin": {
+          "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/firmware/nmnist/firmware.bin",
+          "exists": true,
+          "bytes": 701488,
+          "sha256": "a82ed248cb9ca81e81c3d569c38a177277b1f2571e16edc842f32f68d94a461f"
+        }
+      },
+      "evidence_status": "BUILT_INDEPENDENT_IMAGE_BOARD_VERIFIED",
+      "notes": "Standalone A image built and board-verified on 2026-11-26; A2 canonical vectors are linked in."
+    }
+  ],
+  "independent_image_matrix": {
+    "STM32F407VGT6": {
+      "mnist": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_mnist_three_engine",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_ann_density_sweep",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_a_independent",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_mnist_three_engine",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_bc_selftest",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "stm32_mnist_bc_crossover",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "stm32_mnist_ann_density_sweep",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_mnist_three_engine",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_bc_selftest",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "stm32_mnist_bc_crossover",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "stm32_mnist_ann_density_sweep",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_mnist_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      },
+      "shd": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_shd_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_shd_a_independent",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_shd_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_shd_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_shd_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_shd_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      },
+      "nmnist": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_nmnist_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_nmnist_a_independent",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_nmnist_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_nmnist_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "stm32_nmnist_benchmark",
+              "kind": "MERGED",
+              "engines": "A+B+C"
+            },
+            {
+              "image_id": "stm32_nmnist_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      }
+    },
+    "ESP32-S3": {
+      "mnist": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_ann_mnist_independent_a",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            },
+            {
+              "image_id": "esp32_ann_mnist_source",
+              "kind": "SOURCE_ONLY",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_mnist_bc_main",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_mnist_bc_refinement",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_mnist_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_mnist_bc_main",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_mnist_bc_refinement",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_mnist_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      },
+      "shd": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_ann_shd_independent_a",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            },
+            {
+              "image_id": "esp32_ann_shd_source",
+              "kind": "SOURCE_ONLY",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_shd_bc",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_shd_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_shd_bc",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_shd_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      },
+      "nmnist": {
+        "A": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_ann_nmnist_independent_a",
+              "kind": "INDEPENDENT",
+              "engines": "A"
+            },
+            {
+              "image_id": "esp32_ann_nmnist_source",
+              "kind": "SOURCE_ONLY",
+              "engines": "A"
+            }
+          ]
+        },
+        "B": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_nmnist_bc",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_nmnist_b_independent",
+              "kind": "INDEPENDENT",
+              "engines": "B"
+            }
+          ]
+        },
+        "C": {
+          "independent_image": "INDEPENDENT_IMAGE_PRESENT",
+          "present_evidence": [
+            {
+              "image_id": "esp32_nmnist_bc",
+              "kind": "MERGED",
+              "engines": "B+C"
+            },
+            {
+              "image_id": "esp32_nmnist_c_independent",
+              "kind": "INDEPENDENT",
+              "engines": "C"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "findings": [
+    "Merged images remain multi-engine or include golden vectors; merged totals are authoritative under V2 section 6.1 and symbol sums are diagnostic upper bounds.",
+    "18 standalone images now exist: 9 ESP32 (A board-verified + B/C resource) and 9 STM32 (A with X-CUBE-AI + B/C resource).",
+    "Each engine-only image keeps only the selected engine symbol; B/C images drop the unused kernel via --gc-sections.",
+    "All 9 STM32 A/B/C images are built; A images link the verified X-CUBE-AI 8.1.0 runtime.",
+    "The ESP32 ANN A images are independent in the engine sense but link the A2 canonical test vectors into the image; test-vector bytes are reported in the component breakdown.",
+    "Both platforms have all 9 independent images (3 datasets x A/B/C).",
+    "PlatformIO/Xtensa GCC, esptool, ARM GCC 14.3 and the X-CUBE-AI 8.1.0 runtime are available; all 18 images are built.",
+    "ELF data-symbol coverage spans 0.722-0.985; the residual is unclassified Arduino/framework baseline, so per-engine byte shares are diagnostic, not exclusive attribution.",
+    "This inventory performs no build, flash, serial, reset, or measurement; board_access is scoped to this inventory operation only."
+  ],
+  "missing_for_gate": [
+    "All 18 independent images are now built; no missing-engine image remains.",
+    "B/C resource images are built but not board-measured; A6 resource accounting only.",
+    "Per-image weight / runtime / test-vector byte accounting is complete for all 18 images.",
+    "B/C and STM32 A images are resource-only; board measurement is not part of A6.",
+    "For the three ESP32 A images, a vector-free build variant if the gate requires vectors outside the image.",
+    "Independent verification of build/configuration fingerprints is complete for the 18 images."
+  ],
+  "reproduction": "python -u acceptance/tier2/a5_a6_prep/a6_resource_inventory.py"
+}

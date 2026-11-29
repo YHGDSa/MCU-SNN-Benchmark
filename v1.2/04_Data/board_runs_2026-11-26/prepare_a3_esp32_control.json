@@ -1,0 +1,15 @@
+{
+  "dataset": "mnist",
+  "purpose": "A3 0.975/0.980 control points, ESP32 B/C 33-case refinement grid",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a3_esp32_control",
+  "copied_sha256": {
+    "esp32\\esp32_snn\\src\\main.cpp": "2a565f41943abd3f671208492fc60e65570001af4416bf272939819930838d07",
+    "esp32\\esp32_snn\\src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "esp32\\esp32_snn\\include\\mnist_snn_int8_weights.h": "caeeb9a9552b1d0fd22c3073fc5b1bd8812784727b6d5fdb7cb09b95e8ff716c",
+    "esp32\\esp32_snn\\refinement\\snn_golden.h": "b754e9656fd89ff6ffd78d6b753c324bb82da866b5e014eff26984cc1ef4d9b5",
+    "esp32\\esp32_snn\\refinement\\vectors.json": "54d6e4e55113bc366481b5b123c18c3799d779a7d1ac9626cf2d9d51224a33c2"
+  },
+  "build_patches": {
+    "board_upload.flash_size": "16MB"
+  }
+}

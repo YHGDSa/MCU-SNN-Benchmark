@@ -1,0 +1,265 @@
+{
+  "run_id": "CIE6053-A3-CONTROL-2026-11-26",
+  "generated_at": "2026-11-26T04:10:12.723125+00:00",
+  "esp32_datasets": {
+    "mnist": {
+      "status": "PASS",
+      "mac": "<board-mac>",
+      "rounds": 6,
+      "control_points": {
+        "0.975": {
+          "layouts": [
+            "zeros-0490-layout-1",
+            "zeros-0490-layout-2",
+            "zeros-0490-layout-3"
+          ],
+          "B_medians": [
+            42998044.0,
+            42997178.5,
+            42997918.0
+          ],
+          "C_medians": [
+            42994743.5,
+            42994036.5,
+            42993381.5
+          ],
+          "C_over_B_per_layout": [
+            0.9999232406943906,
+            0.9999269254376772,
+            0.9998944948915899
+          ],
+          "B_median_all": 42997918.0,
+          "C_median_all": 42994036.5,
+          "C_over_B_median_all": 0.9999097281873043,
+          "delta_cycles_median_all": -3881.5,
+          "C_faster_layouts": 3
+        },
+        "0.98": {
+          "layouts": [
+            "zeros-0392-layout-1",
+            "zeros-0392-layout-2",
+            "zeros-0392-layout-3"
+          ],
+          "B_medians": [
+            42997255.0,
+            42997796.5,
+            42996868.0
+          ],
+          "C_medians": [
+            43016707.5,
+            43006032.0,
+            43017741.5
+          ],
+          "C_over_B_per_layout": [
+            1.0004524126016883,
+            1.0001915330707702,
+            1.000485465592517
+          ],
+          "B_median_all": 42997255.0,
+          "C_median_all": 43016707.5,
+          "C_over_B_median_all": 1.0004524126016883,
+          "delta_cycles_median_all": 19452.5,
+          "C_faster_layouts": 0
+        }
+      },
+      "crossing_bracket": {
+        "lower_r": 0.975,
+        "lower_C_over_B": 0.9999097281873043,
+        "upper_r": 0.98,
+        "upper_C_over_B": 1.0004524126016883,
+        "crosses_one": true
+      },
+      "checks": {
+        "six_rounds": true,
+        "clock_240mhz": true,
+        "order_alternates": true,
+        "all_rounds_final_pass": true,
+        "row_count_each_round": true,
+        "all_rows_pass": true,
+        "all_hashes_match": true
+      },
+      "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a3_esp32_control_serial.log"
+    },
+    "shd": {
+      "status": "PASS",
+      "mac": "<board-mac>",
+      "rounds": 6,
+      "control_points": {
+        "0.975": {
+          "layouts": [
+            "r975-layout-1",
+            "r975-layout-2",
+            "r975-layout-3"
+          ],
+          "B_median_all": 19318273.5,
+          "C_median_all": 19357841.5,
+          "C_over_B_median_all": 1.00204821616176,
+          "delta_cycles_median_all": 39568.0,
+          "C_faster_layouts": 0,
+          "C_over_B_per_layout": [
+            1.00204821616176,
+            1.0020059336585512,
+            1.0020948487246673
+          ]
+        },
+        "0.98": {
+          "layouts": [
+            "r980-layout-1",
+            "r980-layout-2",
+            "r980-layout-3"
+          ],
+          "B_median_all": 19317574.5,
+          "C_median_all": 19363779.5,
+          "C_over_B_median_all": 1.0023918634298525,
+          "delta_cycles_median_all": 46205.0,
+          "C_faster_layouts": 0,
+          "C_over_B_per_layout": [
+            1.0024008358133731,
+            1.0023918634298525,
+            1.0024764336973573
+          ]
+        }
+      },
+      "crossing_bracket": {
+        "lower_r": 0.975,
+        "lower_C_over_B": 1.00204821616176,
+        "upper_r": 0.98,
+        "upper_C_over_B": 1.0023918634298525,
+        "crosses_one": false
+      },
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_72": true,
+        "six_cases": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a3_shd_control_serial.log"
+    },
+    "nmnist": {
+      "status": "PASS",
+      "mac": "<board-mac>",
+      "rounds": 6,
+      "control_points": {
+        "0.975": {
+          "layouts": [
+            "r975-layout-1",
+            "r975-layout-2",
+            "r975-layout-3"
+          ],
+          "B_median_all": 63362305.0,
+          "C_median_all": 63519543.0,
+          "C_over_B_median_all": 1.0024815700754572,
+          "delta_cycles_median_all": 157238.0,
+          "C_faster_layouts": 0,
+          "C_over_B_per_layout": [
+            1.0024679981281175,
+            1.0024862337315539,
+            1.0024744742193061
+          ]
+        },
+        "0.98": {
+          "layouts": [
+            "r980-layout-1",
+            "r980-layout-2",
+            "r980-layout-3"
+          ],
+          "B_median_all": 63362555.5,
+          "C_median_all": 63537754.5,
+          "C_over_B_median_all": 1.0027650242105528,
+          "delta_cycles_median_all": 175199.0,
+          "C_faster_layouts": 0,
+          "C_over_B_per_layout": [
+            1.0027317463066379,
+            1.0028158029940564,
+            1.0027650242105528
+          ]
+        }
+      },
+      "crossing_bracket": {
+        "lower_r": 0.975,
+        "lower_C_over_B": 1.0024815700754572,
+        "upper_r": 0.98,
+        "upper_C_over_B": 1.0027650242105528,
+        "crosses_one": false
+      },
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_72": true,
+        "six_cases": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a3_nmnist_control_serial.log"
+    }
+  },
+  "stm32": {
+    "status": "BLOCKED_HARDWARE_REMOVED_BY_USER",
+    "device_present": false,
+    "policy": "User removed the STM32 board; no enumeration, flashing, reset, or measurement until explicitly reconnected.",
+    "existing_grid": {
+      "layouts_per_rate": {
+        "0.75": 1,
+        "0.85": 1,
+        "0.95": 1,
+        "0.99": 1,
+        "0.99801": 1,
+        "0.998367": 3,
+        "0.99898": 3,
+        "0.999184": 3,
+        "0.999388": 3,
+        "0.99949": 3,
+        "0.999541": 3,
+        "0.999592": 3,
+        "0.999643": 3,
+        "0.999694": 3,
+        "0.999796": 3,
+        "0.999898": 3,
+        "1.0": 1
+      },
+      "control_points_0.975_0.98": 0,
+      "three_layout_rates": [
+        "0.998367",
+        "0.99898",
+        "0.999184",
+        "0.999388",
+        "0.99949",
+        "0.999541",
+        "0.999592",
+        "0.999643",
+        "0.999694",
+        "0.999796",
+        "0.999898"
+      ],
+      "note": "STM32 0.975/0.980 are absent; the board was removed by the user."
+    },
+    "required": "0.975/0.980 x 3 layouts x 6 rounds with output checks; blocked until reconnection."
+  },
+  "checks": {
+    "esp32_three_datasets": true,
+    "esp32_six_rounds_three_layouts": true,
+    "esp32_all_outputs_match": true,
+    "esp32_order_alternates": true,
+    "mnist_crossing_bracketed": true,
+    "shd_nmnist_no_crossing_in_window": true,
+    "stm32_control_measured": false
+  },
+  "A3_status": "PARTIAL_ESP32_CONTROL_ALL_THREE_MEASURED_STM32_BLOCKED",
+  "gate_status": "PENDING_A3_BOTH_PLATFORMS",
+  "limitations": [
+    "ESP32 MNIST crosses C/B=1 inside [0.975,0.980]; SHD and N-MNIST do not (C is slower at both points), so their brackets are reported unresolved rather than fabricated.",
+    "All ESP32 control points use 3 layouts x 6 rounds and B/C same-raster output equality.",
+    "STM32 is blocked by user hardware removal; no STM32 enumeration, measurement, flash, or reset was performed.",
+    "The full 14-point, three-layout, six-round grid remains incomplete on STM32."
+  ]
+}

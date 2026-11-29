@@ -1,0 +1,161 @@
+{
+  "run_id": "CIE6053-A4-ESP32-SHD-2026-11-26",
+  "dataset": "shd",
+  "platform": "ESP32-S3",
+  "mac": "<board-mac>",
+  "cases": 80,
+  "rounds": 6,
+  "status": "PASS",
+  "checks": {
+    "start_present": true,
+    "summary_pass": true,
+    "row_count_expected": true,
+    "four_T_values": true,
+    "six_rounds": true,
+    "order_alternates": true,
+    "all_match_pass": true,
+    "all_expected_pass": true,
+    "cycles_positive": true,
+    "bc_hashes_equal": true,
+    "hash_stable": true
+  },
+  "per_T": {
+    "4": {
+      "samples": 20,
+      "A_median_cycles": 1026963.5,
+      "B_median_cycles": 2981759.25,
+      "C_median_cycles": 2305931.5,
+      "median_of_A_over_B": 0.34456143468554634,
+      "median_of_A_over_C": 0.44698647239247635,
+      "median_of_C_over_B": 0.7703427395041333,
+      "s_range": [
+        0.5328571428571428,
+        2.5428571428571427
+      ],
+      "r_range": [
+        0.1332142857142857,
+        0.6357142857142857
+      ],
+      "desktop_snn_accuracy": 0.2411660777385159,
+      "desktop_ann_accuracy": 0.19920494699646643,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120,
+      "C_over_B_ci95": [
+        0.6848012568563242,
+        0.8104892493925057
+      ],
+      "C_over_B_ci95_n": 20
+    },
+    "8": {
+      "samples": 20,
+      "A_median_cycles": 1030469.0,
+      "B_median_cycles": 5994922.5,
+      "C_median_cycles": 4229993.5,
+      "median_of_A_over_B": 0.17149700291783498,
+      "median_of_A_over_C": 0.24381170531841173,
+      "median_of_C_over_B": 0.7046317839636256,
+      "s_range": [
+        1.5171428571428571,
+        4.19
+      ],
+      "r_range": [
+        0.18964285714285714,
+        0.52375
+      ],
+      "desktop_snn_accuracy": 0.3878091872791519,
+      "desktop_ann_accuracy": 0.2570671378091873,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120,
+      "C_over_B_ci95": [
+        0.667863176876889,
+        0.7514986341230833
+      ],
+      "C_over_B_ci95_n": 20
+    },
+    "16": {
+      "samples": 20,
+      "A_median_cycles": 1032802.0,
+      "B_median_cycles": 11945061.75,
+      "C_median_cycles": 5626871.5,
+      "median_of_A_over_B": 0.08637846257296009,
+      "median_of_A_over_C": 0.1833258239986239,
+      "median_of_C_over_B": 0.471183318436861,
+      "s_range": [
+        1.6357142857142857,
+        5.081428571428572
+      ],
+      "r_range": [
+        0.10223214285714285,
+        0.31758928571428574
+      ],
+      "desktop_snn_accuracy": 0.5379858657243817,
+      "desktop_ann_accuracy": 0.5176678445229682,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120,
+      "C_over_B_ci95": [
+        0.41814849808566423,
+        0.5333911627966488
+      ],
+      "C_over_B_ci95_n": 20
+    },
+    "25": {
+      "samples": 20,
+      "A_median_cycles": 1031477.0,
+      "B_median_cycles": 18664031.25,
+      "C_median_cycles": 5614678.75,
+      "median_of_A_over_B": 0.05524219586525719,
+      "median_of_A_over_C": 0.18401750845238574,
+      "median_of_C_over_B": 0.3019769284702136,
+      "s_range": [
+        1.6357142857142857,
+        5.081428571428572
+      ],
+      "r_range": [
+        0.06542857142857143,
+        0.20325714285714286
+      ],
+      "desktop_snn_accuracy": 0.6060070671378092,
+      "desktop_ann_accuracy": 0.5609540636042403,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120,
+      "C_over_B_ci95": [
+        0.2701861022155284,
+        0.34397114542556073
+      ],
+      "C_over_B_ci95_n": 20
+    }
+  },
+  "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A4_ESP32_shd.csv",
+  "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a4_shd_serial.log",
+  "input_sha256": "7319e158090047416dcd1eddb2b3b9e7320eeefc408a4bfc36b6eb890bdb7eb9",
+  "a_source": {
+    "file": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/shd_selftest_6rounds.json",
+    "file_sha256": "c030adbee86b808425fd3f6832c1485bd0bdbbf4f29af44ccfe7408c4f586be2",
+    "firmware": "A-only ANN self-test firmware (separate from the A4 B/C runtime-steps firmware)",
+    "same_firmware_as_bc": false,
+    "cycles_scope": "per-prefix-vector six-round medians",
+    "source_rounds": 6,
+    "source_vectors": 122,
+    "status": "PROVISIONAL_CROSS_FIRMWARE",
+    "note": "A cycles are merged from the A-only self-test, not measured in the A4 B/C firmware. A/B and A/C are cross-firmware provisional; B/C is same-firmware and valid."
+  },
+  "timing_hygiene": {
+    "status": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+    "dataset_flag": "CONDITIONAL",
+    "per_T": {
+      "4": "CONDITIONAL",
+      "8": "CONDITIONAL",
+      "16": "CONDITIONAL",
+      "25": "CONDITIONAL"
+    },
+    "B_max_range_pct": 5.575835149279613,
+    "C_max_range_pct": 8.96486167881684,
+    "audit": "A4_A3_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485",
+    "threshold_pct": 1.0
+  }
+}

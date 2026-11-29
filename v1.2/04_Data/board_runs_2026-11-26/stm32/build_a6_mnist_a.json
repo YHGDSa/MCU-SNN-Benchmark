@@ -1,0 +1,16 @@
+{
+  "dataset": "mnist",
+  "engine": "A",
+  "purpose": "standalone A-only resource image",
+  "elf": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_mnist_a\\stm32_a6.elf",
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_mnist_a\\stm32_a6.bin",
+  "binary_bytes": 126928,
+  "binary_sha256": "15365ed4bacd03c808b6626154749eb98cd8fba15eee6479e49dc529e2024ea5",
+  "elf_sha256": "3574da03458c50489b79160e2949f8e8bcdb43e27c03b5015247164eba29f556",
+  "ai_runtime": {
+    "path": "<local-path>",
+    "bytes": 965364,
+    "sha256": "05dea37b43a1fcac1dc481f204b71a185916d692774016015bd73af5c1eb3596"
+  },
+  "vectors": "ANN_GOLDEN_COUNT from dataset golden header"
+}

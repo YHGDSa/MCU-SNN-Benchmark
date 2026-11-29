@@ -1,0 +1,150 @@
+{
+  "run_id": "CIE6053-A3-NMNIST-CONTROL-2026-11-26",
+  "dataset": "nmnist",
+  "platform": "ESP32-S3",
+  "mac": "<board-mac>",
+  "rounds": 6,
+  "status": "PASS",
+  "checks": {
+    "start_present": true,
+    "summary_pass": true,
+    "row_count_72": true,
+    "six_cases": true,
+    "six_rounds": true,
+    "order_alternates": true,
+    "all_match_pass": true,
+    "cycles_positive": true,
+    "bc_hashes_equal": true,
+    "hash_stable": true
+  },
+  "control_points": {
+    "0.975": {
+      "layouts": [
+        "r975-layout-1",
+        "r975-layout-2",
+        "r975-layout-3"
+      ],
+      "B_median_all": 63362305.0,
+      "C_median_all": 63519543.0,
+      "C_over_B_median_all": 1.0024815700754572,
+      "delta_cycles_median_all": 157238.0,
+      "C_faster_layouts": 0,
+      "C_over_B_per_layout": [
+        1.0024679981281175,
+        1.0024862337315539,
+        1.0024744742193061
+      ]
+    },
+    "0.98": {
+      "layouts": [
+        "r980-layout-1",
+        "r980-layout-2",
+        "r980-layout-3"
+      ],
+      "B_median_all": 63362555.5,
+      "C_median_all": 63537754.5,
+      "C_over_B_median_all": 1.0027650242105528,
+      "delta_cycles_median_all": 175199.0,
+      "C_faster_layouts": 0,
+      "C_over_B_per_layout": [
+        1.0027317463066379,
+        1.0028158029940564,
+        1.0027650242105528
+      ]
+    }
+  },
+  "crossing_bracket": {
+    "lower_r": 0.975,
+    "lower_C_over_B": 1.0024815700754572,
+    "upper_r": 0.98,
+    "upper_C_over_B": 1.0027650242105528,
+    "crosses_one": false
+  },
+  "per_case": {
+    "r975-layout-1": {
+      "B": {
+        "median": 63361879.5,
+        "min": 63360884,
+        "max": 63373676
+      },
+      "C": {
+        "median": 63518256.5,
+        "min": 63517470,
+        "max": 63527514
+      },
+      "C_over_B": 1.0024679981281175,
+      "delta_cycles": 156377.0
+    },
+    "r975-layout-2": {
+      "B": {
+        "median": 63362305.0,
+        "min": 63361721,
+        "max": 63362889
+      },
+      "C": {
+        "median": 63519838.5,
+        "min": 63519178,
+        "max": 63520499
+      },
+      "C_over_B": 1.0024862337315539,
+      "delta_cycles": 157533.5
+    },
+    "r975-layout-3": {
+      "B": {
+        "median": 63362753.5,
+        "min": 63362298,
+        "max": 63363209
+      },
+      "C": {
+        "median": 63519543.0,
+        "min": 63518654,
+        "max": 63520432
+      },
+      "C_over_B": 1.0024744742193061,
+      "delta_cycles": 156789.5
+    },
+    "r980-layout-1": {
+      "B": {
+        "median": 63364046.5,
+        "min": 63363806,
+        "max": 63364287
+      },
+      "C": {
+        "median": 63537141.0,
+        "min": 63536875,
+        "max": 63537407
+      },
+      "C_over_B": 1.0027317463066379,
+      "delta_cycles": 173094.5
+    },
+    "r980-layout-2": {
+      "B": {
+        "median": 63361499.5,
+        "min": 63361175,
+        "max": 63361824
+      },
+      "C": {
+        "median": 63539913.0,
+        "min": 63539812,
+        "max": 63540014
+      },
+      "C_over_B": 1.0028158029940564,
+      "delta_cycles": 178413.5
+    },
+    "r980-layout-3": {
+      "B": {
+        "median": 63362555.5,
+        "min": 63362301,
+        "max": 63362810
+      },
+      "C": {
+        "median": 63537754.5,
+        "min": 63537329,
+        "max": 63538180
+      },
+      "C_over_B": 1.0027650242105528,
+      "delta_cycles": 175199.0
+    }
+  },
+  "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\a3_nmnist_control_serial.log"
+}

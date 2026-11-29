@@ -1,0 +1,537 @@
+{
+  "run_id": "CIE6053-A5-MICROKERNEL-ESP32-2026-11-26",
+  "generated_at": "2026-11-26T14:53:20.997983+00:00",
+  "platform": "ESP32-S3",
+  "mac": "<board-mac>",
+  "stm32_status": "BLOCKED_HARDWARE_REMOVED_BY_USER",
+  "datasets": {
+    "mnist": {
+      "N": 784,
+      "H": 128,
+      "O": 10,
+      "M": 101632,
+      "conditions": 34,
+      "control_cells_measured": [
+        765.0,
+        765.0,
+        765.0,
+        768.0,
+        768.0,
+        768.0
+      ],
+      "control_window": [
+        764.4,
+        768.3199999999999
+      ],
+      "K0_median_cycles": 16.0,
+      "K1_C_zero_median_cycles": 221014.0,
+      "K4_B_median_cycles": 42955281.0,
+      "K5_A_median_cycles": 2236595.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            15630613.20369736,
+            35884.30809531925
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.6105538879247481,
+          "max_abs_rel_error": 69.72227643360765,
+          "median_abs_rel_error": 0.02870767885022723,
+          "loo_max_abs_rel_error": 79.6480877232308,
+          "residual_std": 8523015.821060974,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            12750992.235839935,
+            6136.478819569089,
+            23147.655300615625
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.6199521851536143,
+          "max_abs_rel_error": 56.6931426780201,
+          "median_abs_rel_error": 0.024006641797082375,
+          "loo_max_abs_rel_error": 77.92234809718346,
+          "residual_std": 8554268.358103778,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            5676777.74913959,
+            -15449.86939145029,
+            20029.088601808464
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.885926034131797,
+          "max_abs_rel_error": 24.685150031851332,
+          "median_abs_rel_error": 0.027480222946732462,
+          "loo_max_abs_rel_error": 30.28483487636307,
+          "residual_std": 4686590.63953178,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            582042.5315500954,
+            -66269.29568413024,
+            20733.720898423486,
+            38138.81099983518
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9110986819981923,
+          "max_abs_rel_error": 1.6335097846747058,
+          "median_abs_rel_error": 0.03445504811207827,
+          "loo_max_abs_rel_error": 2.5430350052618222,
+          "residual_std": 4205697.864615021,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero+hidden",
+      "chosen_terms": [
+        "cells",
+        "nonzero",
+        "hidden"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 3576970.5,
+          "max": 39013220.5,
+          "ratio": 10.906777257458511
+        },
+        "1": {
+          "min": 8109168.0,
+          "max": 40432264.0,
+          "ratio": 4.9859941241814205
+        },
+        "2": {
+          "min": 23236947.0,
+          "max": 41327963.5,
+          "ratio": 1.7785453269743223
+        },
+        "3": {
+          "min": 33903829.0,
+          "max": 42211552.5,
+          "ratio": 1.2450379129743723
+        },
+        "4": {
+          "min": 40327470.5,
+          "max": 42707659.0,
+          "ratio": 1.0590215173550248
+        },
+        "5": {
+          "min": 42483350.0,
+          "max": 42877174.0,
+          "ratio": 1.0092700787484978
+        },
+        "6": {
+          "min": 42957692.5,
+          "max": 42961553.5,
+          "ratio": 1.0000898791293318
+        },
+        "7": {
+          "min": 42970234.0,
+          "max": 42974071.0,
+          "ratio": 1.0000892943706101
+        },
+        "8": {
+          "min": 43001296.0,
+          "max": 43003400.5,
+          "ratio": 1.0000489403854247
+        },
+        "9": {
+          "min": 43034236.0,
+          "max": 43037881.0,
+          "ratio": 1.0000847000048985
+        }
+      }
+    },
+    "shd": {
+      "N": 700,
+      "H": 64,
+      "O": 20,
+      "M": 46080,
+      "conditions": 34,
+      "control_cells_measured": [
+        683.0,
+        683.0,
+        683.0,
+        686.0,
+        686.0,
+        686.0
+      ],
+      "control_window": [
+        682.5,
+        686.0
+      ],
+      "K0_median_cycles": 16.0,
+      "K1_C_zero_median_cycles": 134198.0,
+      "K4_B_median_cycles": 19277904.5,
+      "K5_A_median_cycles": 1038570.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            2834600.0553856697,
+            23629.37139986658
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.8120446345590261,
+          "max_abs_rel_error": 20.122520867566354,
+          "median_abs_rel_error": 0.03486960157395534,
+          "loo_max_abs_rel_error": 23.080619330391368,
+          "residual_std": 2978385.100397766,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            2151469.514272864,
+            22507.81480366874,
+            1811.6286730298837
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.8126618250164998,
+          "max_abs_rel_error": 15.450543250546136,
+          "median_abs_rel_error": 0.03749170339769724,
+          "loo_max_abs_rel_error": 34.325171748579734,
+          "residual_std": 3021069.883717485,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            -480118.8031073911,
+            2431.798867463165,
+            8049.189491398527
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9524102310342096,
+          "max_abs_rel_error": 4.577689705564845,
+          "median_abs_rel_error": 0.05202903207995716,
+          "loo_max_abs_rel_error": 5.582501376187653,
+          "residual_std": 1522665.217570581,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            2559430.1460614363,
+            5546.378581511809,
+            9007.459583839547,
+            -9107.255702039538
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9660183168807247,
+          "max_abs_rel_error": 15.968250043206385,
+          "median_abs_rel_error": 0.04291065836297381,
+          "loo_max_abs_rel_error": 35.476959904262216,
+          "residual_std": 1307947.4377535474,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero",
+      "chosen_terms": [
+        "cells",
+        "nonzero"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 1539727.5,
+          "max": 14722920.5,
+          "ratio": 9.562029969588774
+        },
+        "1": {
+          "min": 3332553.5,
+          "max": 14118921.5,
+          "ratio": 4.236667618389323
+        },
+        "2": {
+          "min": 6681489.5,
+          "max": 15391499.0,
+          "ratio": 2.3036029615851374
+        },
+        "3": {
+          "min": 11580558.5,
+          "max": 16621086.5,
+          "ratio": 1.4352577641225162
+        },
+        "4": {
+          "min": 17105996.0,
+          "max": 18519752.0,
+          "ratio": 1.0826468099255957
+        },
+        "5": {
+          "min": 19016537.0,
+          "max": 19196604.5,
+          "ratio": 1.009468995327593
+        },
+        "6": {
+          "min": 19290810.5,
+          "max": 19294598.0,
+          "ratio": 1.0001963370071982
+        },
+        "7": {
+          "min": 19318026.5,
+          "max": 19343475.5,
+          "ratio": 1.0013173705916596
+        },
+        "8": {
+          "min": 19363284.5,
+          "max": 19373819.0,
+          "ratio": 1.0005440450973078
+        },
+        "9": {
+          "min": 19391988.5,
+          "max": 19392971.0,
+          "ratio": 1.0000506652528183
+        }
+      }
+    },
+    "nmnist": {
+      "N": 2312,
+      "H": 64,
+      "O": 10,
+      "M": 148608,
+      "conditions": 34,
+      "control_cells_measured": [
+        2255.0,
+        2255.0,
+        2255.0,
+        2265.0,
+        2265.0,
+        2265.0
+      ],
+      "control_window": [
+        2254.2,
+        2265.7599999999998
+      ],
+      "K0_median_cycles": 16.0,
+      "K1_C_zero_median_cycles": 199957.5,
+      "K4_B_median_cycles": 63386600.0,
+      "K5_A_median_cycles": 3342798.0,
+      "C_models": {
+        "cells": {
+          "coef": [
+            17961438.38155721,
+            20135.263812411395
+          ],
+          "rank": 2,
+          "columns": 2,
+          "r2": 0.7122233309756769,
+          "max_abs_rel_error": 88.82627999228441,
+          "median_abs_rel_error": 0.04106718607980951,
+          "loo_max_abs_rel_error": 100.77676590948927,
+          "residual_std": 11495841.522326324,
+          "terms": [
+            "cells"
+          ]
+        },
+        "cells+hidden": {
+          "coef": [
+            16550632.064463189,
+            19844.501471645228,
+            2971.247682708567
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.7124266894010838,
+          "max_abs_rel_error": 82.12737461134589,
+          "median_abs_rel_error": 0.0424223390363488,
+          "loo_max_abs_rel_error": 292.25750458251287,
+          "residual_std": 11675659.155392746,
+          "terms": [
+            "cells",
+            "hidden"
+          ]
+        },
+        "cells+nonzero": {
+          "coef": [
+            5505147.973595064,
+            -5669.960283698066,
+            9776.64330697528
+          ],
+          "rank": 3,
+          "columns": 3,
+          "r2": 0.9521915572708323,
+          "max_abs_rel_error": 26.53159033092064,
+          "median_abs_rel_error": 0.01988870639010287,
+          "loo_max_abs_rel_error": 31.682659986654823,
+          "residual_std": 4760575.075489989,
+          "terms": [
+            "cells",
+            "nonzero"
+          ]
+        },
+        "cells+nonzero+hidden": {
+          "coef": [
+            8148441.934658422,
+            -5234.618260433592,
+            9822.683173765945,
+            -5690.484028878664
+          ],
+          "rank": 4,
+          "columns": 4,
+          "r2": 0.9529321395664792,
+          "max_abs_rel_error": 39.067866011354084,
+          "median_abs_rel_error": 0.018770438472778102,
+          "loo_max_abs_rel_error": 150.24091291137756,
+          "residual_std": 4801639.687831356,
+          "terms": [
+            "cells",
+            "nonzero",
+            "hidden"
+          ]
+        }
+      },
+      "chosen_model": "cells+nonzero",
+      "chosen_terms": [
+        "cells",
+        "nonzero"
+      ],
+      "model_adequate": false,
+      "layout_spread_K2": {
+        "0": {
+          "min": 4540352.5,
+          "max": 56614159.0,
+          "ratio": 12.469110933567382
+        },
+        "1": {
+          "min": 14170185.0,
+          "max": 59631600.0,
+          "ratio": 4.208244281920102
+        },
+        "2": {
+          "min": 32745289.5,
+          "max": 61004016.5,
+          "ratio": 1.8629860181874405
+        },
+        "3": {
+          "min": 48593541.0,
+          "max": 62403328.5,
+          "ratio": 1.2841897753448344
+        },
+        "4": {
+          "min": 58109630.5,
+          "max": 63144027.0,
+          "ratio": 1.0866361815878351
+        },
+        "5": {
+          "min": 61264858.5,
+          "max": 63412816.5,
+          "ratio": 1.035060196866365
+        },
+        "6": {
+          "min": 62884442.0,
+          "max": 63532120.5,
+          "ratio": 1.010299503015388
+        },
+        "7": {
+          "min": 63153801.0,
+          "max": 63558067.5,
+          "ratio": 1.0064013011663384
+        },
+        "8": {
+          "min": 63608068.5,
+          "max": 63613296.5,
+          "ratio": 1.0000821908308692
+        },
+        "9": {
+          "min": 63663081.0,
+          "max": 63664694.0,
+          "ratio": 1.00002533650547
+        }
+      }
+    }
+  },
+  "dense_fit": {
+    "a_cycles_per_synapse_step": 17.158999683366783,
+    "b_cycles_per_hidden_step": -222.54057811244314,
+    "R_fixed": 0,
+    "rank": 2,
+    "records": [
+      {
+        "dataset": "mnist",
+        "measured": 42955281.0,
+        "predicted": 42885456.54553851,
+        "rel_error": 0.001625515020178604
+      },
+      {
+        "dataset": "shd",
+        "measured": 19277904.5,
+        "predicted": 19411102.710258625,
+        "rel_error": 0.006909371828179014
+      },
+      {
+        "dataset": "nmnist",
+        "measured": 63386600.0,
+        "predicted": 63393050.69866437,
+        "rel_error": 0.00010176754494431313
+      }
+    ]
+  },
+  "ann_fit": {
+    "aA_cycles_per_synapse": 22.44675426108385,
+    "cA_cycles": -11153.074214789516,
+    "cA_status": "UNIDENTIFIABLE_NEGATIVE_WITHIN_RESIDUAL",
+    "rank": 2,
+    "records": [
+      {
+        "dataset": "mnist",
+        "measured": 2236595.0,
+        "predicted": 2270155.454847684,
+        "rel_error": 0.015005155089626925
+      },
+      {
+        "dataset": "shd",
+        "measured": 1038570.0,
+        "predicted": 1023193.3621359543,
+        "rel_error": 0.014805586396724036
+      },
+      {
+        "dataset": "nmnist",
+        "measured": 3342798.0,
+        "predicted": 3324614.1830163593,
+        "rel_error": 0.005439699612013846
+      }
+    ]
+  },
+  "model_adequate_all_datasets": false,
+  "A5_status": "PARTIAL_ESP32_MICROKERNEL_MEASURED_MODEL_INADEQUATE_STM32_BLOCKED",
+  "gate_status": "PENDING_CALIBRATION",
+  "limitations": [
+    "ESP32 C cost is strongly layout-dependent: at the same cell count, random-spread and contiguous layouts differ by 9.6-12.5x.",
+    "The V2 linear C(s) model alone is inadequate when layouts are deliberately varied; c1 is only meaningful conditional on a fixed layout/byte distribution.",
+    "The chosen richer model may still have >20% max/LOO error; constants are reported with model inadequacy, not as closed calibration.",
+    "STM32 is AVAILABLE; its microkernel comparison is reported separately. No closed c1 calibration or A5 pass is claimed.",
+    "ESP32 timing does not disable interrupts and uses rsr.ccount."
+  ]
+}

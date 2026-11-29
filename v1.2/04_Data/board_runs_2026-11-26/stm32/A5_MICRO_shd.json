@@ -1,0 +1,28 @@
+{
+  "run_id": "CIE6053-A5-STM32-SHD-2026-11-26",
+  "dataset": "shd",
+  "platform": "STM32F407VGT6",
+  "status": "PASS",
+  "checks": {
+    "start_present": true,
+    "summary_pass": true,
+    "row_count_390": true,
+    "kernel_counts": true,
+    "six_rounds": true,
+    "order_alternates": true,
+    "cycles_positive": true,
+    "hash_stable": true,
+    "k3_expected_pass": true
+  },
+  "kernel_counts": {
+    "K0_empty": 6,
+    "K1_C_zero": 6,
+    "K2_C_cells": 180,
+    "K3_C_real": 18,
+    "K4_B_dense": 180
+  },
+  "A_source": "frozen A2 ANN median (handoff/artifacts/stm32_shd_results/summary.csv)",
+  "A_cycles": 139152.0,
+  "csv": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a5_shd.csv",
+  "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a5_shd_serial.log"
+}

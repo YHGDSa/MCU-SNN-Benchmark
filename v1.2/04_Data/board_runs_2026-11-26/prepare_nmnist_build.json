@@ -1,0 +1,38 @@
+{
+  "dataset": "nmnist",
+  "source": "acceptance\\tier2\\esp32_ann\\nmnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\nmnist_ann",
+  "frozen_sha256": {
+    "acceptance\\tier2\\esp32_ann\\nmnist\\ann_vectors.npz": "d6b785cd9781d4012e3f454236a1ffe72641d5a7f0602b6669095ec2591ac8c9",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\host_selftest.c": "f660b604eec8ae2b6c069a44cb6f130db4d68024d08e352c9df282e732140572",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\include\\ann_model.h": "7326d92ee32eb606127d9d017e0ad4748d101b93b7b0f3130e574be25928cb99",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\include\\ann_vectors.h": "6ad8b3f47babe19cda4e9b89dcebc76b97889c0c2997b63a263a451eb90596b9",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\manifest.json": "ef1c3760cdefffae49fc992c9a30973db1673519c509ab78bd486b83f84b9698",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\model.tflite": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\platformio.ini": "c7a8e8be466e2781cd057598dd1d6f69138870ae6dbe5a53b782b079a55b6807",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_model.c": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_vectors.c": "f6206e4b650c6ed1eaed3f9ad227de83526a74005a10a32696704d800dedde6f",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\main.cpp": "39e90c5f710d6d11e69bfe33cf19ca430f7d52f1adf779e7182c9887f87b219b"
+  },
+  "build_patches": {
+    "board_upload.flash_size": "16MB",
+    "extern_c_headers": [
+      "include/ann_model.h",
+      "include/ann_vectors.h"
+    ]
+  },
+  "build_dir_sha256": {
+    "ann_vectors.npz": "d6b785cd9781d4012e3f454236a1ffe72641d5a7f0602b6669095ec2591ac8c9",
+    "host_selftest.c": "f660b604eec8ae2b6c069a44cb6f130db4d68024d08e352c9df282e732140572",
+    "include\\ann_model.h": "860c99587fe8ce3721f135df3324e0ef7c6efaae6dc41784c31e9981867c85a2",
+    "include\\ann_vectors.h": "c31e12dddfb77cfd22afbf650df9af5491d7518d86dbc20052da766df7a4f9e6",
+    "manifest.json": "ef1c3760cdefffae49fc992c9a30973db1673519c509ab78bd486b83f84b9698",
+    "model.tflite": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88",
+    "platformio.ini": "f89dd829f605ee871a1d366c65f5514288fa15f105b98ec8eb76493fe4bc99aa",
+    "src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "src\\ann_model.c": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77",
+    "src\\ann_vectors.c": "f6206e4b650c6ed1eaed3f9ad227de83526a74005a10a32696704d800dedde6f",
+    "src\\main.cpp": "39e90c5f710d6d11e69bfe33cf19ca430f7d52f1adf779e7182c9887f87b219b"
+  }
+}

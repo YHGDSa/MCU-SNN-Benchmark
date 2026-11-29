@@ -1,0 +1,274 @@
+{
+  "run_id": "CIE6053-A3-FULL-GRID-ESP32-2026-11-26",
+  "generated_at": "2026-11-26T05:29:06.334213+00:00",
+  "datasets": {
+    "mnist": {
+      "status": "PASS",
+      "cases": 42,
+      "densities": 14,
+      "rounds": 6,
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_504": true,
+        "cases_42": true,
+        "densities_14": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "crossing_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9750,
+          "lower_C_over_B": 0.9987127429794567,
+          "upper_C_over_B": 1.000712239226905,
+          "width_percentage_points": 2.5,
+          "within_1pp": false
+        }
+      ],
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_mnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_mnist_serial.log"
+    },
+    "shd": {
+      "status": "PASS",
+      "cases": 42,
+      "densities": 14,
+      "rounds": 6,
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_504": true,
+        "cases_42": true,
+        "densities_14": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "crossing_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9750,
+          "lower_C_over_B": 0.999441201763751,
+          "upper_C_over_B": 1.0017695817885353,
+          "width_percentage_points": 2.5,
+          "within_1pp": false
+        }
+      ],
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_shd.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_shd_serial.log"
+    },
+    "nmnist": {
+      "status": "PASS",
+      "cases": 42,
+      "densities": 14,
+      "rounds": 6,
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_504": true,
+        "cases_42": true,
+        "densities_14": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "crossing_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9750,
+          "lower_C_over_B": 0.9787399775891358,
+          "upper_C_over_B": 1.002355358560793,
+          "width_percentage_points": 2.5,
+          "within_1pp": false
+        }
+      ],
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_nmnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_nmnist_serial.log"
+    }
+  },
+  "checks": {
+    "esp32_three_datasets": true,
+    "fourteen_densities_each": true,
+    "three_layouts_six_rounds": true,
+    "output_hashes_equal": true,
+    "all_504_rows_pass": true,
+    "stm32_control_measured": false,
+    "fine_scan_report_present": true
+  },
+  "ESP32_14_POINT_GRID": "COMPLETE",
+  "ESP32_A3_FINE_SCAN": "COMPLETE_WITH_NMNIST_UNRESOLVED_LAYOUT_DEPENDENT",
+  "ESP32_A3_FULL": "COMPLETE_WITH_NMNIST_UNRESOLVED_LAYOUT_DEPENDENT",
+  "A3_dual_platform": "PENDING_A3_BOTH_PLATFORMS",
+  "stm32_status": "BLOCKED_HARDWARE_REMOVED_BY_USER",
+  "limitations": [
+    "All three ESP32 datasets cross C/B=1 between 95% and 97.5%, a 2.5-percentage-point bracket.",
+    "STM32 remains blocked by user hardware removal; no dual-platform or A5 claim is made.",
+    "The 14-point grid closes only the ESP32 grid coverage, not the full A3 gate.",
+    "The full-grid layouts are the fixed 3-mode set (random spread, contiguous, two-block); the earlier control-point firmware used a different random-spread layout set, so brackets are layout-set specific and not interchangeable.",
+    "Fine scan is in A3_FINE_SCAN_REPORT.json: MNIST/SHD close with common <=1pp layout windows; N-MNIST is layout-dependent and remains unresolved."
+  ],
+  "fine_scan_report": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A3_FINE_SCAN_REPORT.json",
+  "fine_scan_summary": {
+    "mnist": {
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9994935571642839,
+          "upper_C_over_B": 1.000712239226905
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9995604827586769,
+            "upper_C_over_B": 1.0005186268647763
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9994935571642839,
+            "upper_C_over_B": 1.0007600923276516
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9993999143133949,
+            "upper_C_over_B": 1.0008396171971612
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9700,
+        9750
+      ],
+      "stable": true
+    },
+    "shd": {
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9550,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.999441201763751,
+          "upper_C_over_B": 1.0000257716393666
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9999297298693022,
+            "upper_C_over_B": 1.000565420066924
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9979224731915872,
+            "upper_C_over_B": 1.0006069625717886
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9500,
+            "upper_rate_bp": 9550,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9996050951653934,
+            "upper_C_over_B": 1.0000687502467842
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9500,
+        9600
+      ],
+      "stable": true
+    },
+    "nmnist": {
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9991765175397482,
+          "upper_C_over_B": 1.002355358560793
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9000,
+            "upper_rate_bp": 9500,
+            "width_percentage_points": 5.0,
+            "lower_C_over_B": 0.996159699620555,
+            "upper_C_over_B": 1.000407122550867
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9800,
+            "upper_rate_bp": 9900,
+            "width_percentage_points": 1.0,
+            "lower_C_over_B": 0.9963778428033523,
+            "upper_C_over_B": 1.0035985350972116
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9991295016860838,
+            "upper_C_over_B": 1.002344402685456
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9000,
+        9900
+      ],
+      "stable": false
+    }
+  },
+  "timing_hygiene": {
+    "A3_full_grid": {
+      "mnist": "CONDITIONAL_TIMING",
+      "shd": "CONDITIONAL_TIMING",
+      "nmnist": "CONDITIONAL_TIMING"
+    },
+    "A3_fine_scan": {
+      "mnist": "STABLE",
+      "shd": "STABLE",
+      "nmnist": "STABLE"
+    },
+    "bracket_note": "Fine-scan brackets retained; full-grid density curves are conditional where flagged.",
+    "audit": "A4_A3_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485",
+    "threshold_pct": 1.0
+  }
+}

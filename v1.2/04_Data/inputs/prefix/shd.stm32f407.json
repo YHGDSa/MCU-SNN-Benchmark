@@ -1,0 +1,16 @@
+{
+  "dataset": "shd",
+  "platform": "stm32f407",
+  "input_set_sha256": "7319e158090047416dcd1eddb2b3b9e7320eeefc408a4bfc36b6eb890bdb7eb9",
+  "packed_binary_sha256": "42bcfe7f2e06f3ea0f728bc6fc05c5dcc814b935dcd1a4e17189154e90802b5f",
+  "case_count": 80,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "offsets": "packed_offsets in NPZ",
+  "gate_scope": "t_prefix",
+  "measurement_status": "NOT_MEASURED"
+}

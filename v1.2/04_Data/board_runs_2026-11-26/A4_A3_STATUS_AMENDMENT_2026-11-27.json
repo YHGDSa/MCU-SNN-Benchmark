@@ -1,0 +1,22 @@
+{
+  "amendment_id": "CIE6053-A4-A3-CACHE-HYGIENE-AMENDMENT-2026-11-27",
+  "issued_at": "2026-11-27T13:15:53.877495+00:00",
+  "authority": "Project-owner review 2026-11-27 (delegated audit session); supervisor counter-sign pending",
+  "effect": {
+    "A4_BC_variable_T": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+    "A4_SHD": "B/C timing contaminated; MNIST/N-MNIST stable",
+    "A3_full_grid": "All three full-grid density curves conditional on timing; fine-scan brackets stable",
+    "A3_bracket": "Retained as layout-set sensitivity; not all-random protocol reproduction"
+  },
+  "audit": {
+    "audit": "A4_A3_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485",
+    "threshold_pct": 1.0
+  },
+  "preserved": [
+    "A4 row-level PASS, B/C hash equality, and same-firmware B/C pairing are unchanged.",
+    "A3 fine-scan output equality and 0.5/1.0 pp bracket widths are unchanged.",
+    "Historical supervisor approvals are preserved as historical fields."
+  ],
+  "next": "Board hygiene rerun for SHD A2/A4 and low/mid-density A3 only after explicit authorization."
+}

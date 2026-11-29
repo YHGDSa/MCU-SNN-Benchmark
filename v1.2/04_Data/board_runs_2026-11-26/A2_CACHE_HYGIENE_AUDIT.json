@@ -1,0 +1,381 @@
+{
+  "audit_id": "CIE6053-A2-CACHE-HYGIENE-AUDIT-2026-11-27",
+  "generated_at": "2026-11-27T12:23:06.924815+00:00",
+  "board_access": "NONE_FOR_THIS_AUDIT",
+  "scope": "Re-analysis of frozen A2 ESP32 interleaved A/B/C serial logs; no new measurement.",
+  "method": {
+    "predecessor_strata": "Compare B/C cycles by the engine immediately before them inside the same sample/order block.",
+    "round_range": "(max-min)/sample-median over six rounds, per sample; report the maximum across samples.",
+    "bootstrap": "Percentile bootstrap of the median of per-sample paired ratios, 10000 resamples, seed 42."
+  },
+  "datasets": {
+    "mnist": {
+      "log": "abc_mnist_serial.log",
+      "log_sha256": "99e015ca8c84af80a145d7f57e86f9dc9d8e00ea1c378a6c034b4f787b9af11b",
+      "rows": 288,
+      "samples": 16,
+      "rounds": 6,
+      "orders": [
+        "ABC",
+        "ACB",
+        "BAC",
+        "BCA",
+        "CAB",
+        "CBA"
+      ],
+      "engine_medians": {
+        "A": 2224965.5,
+        "B": 42941794.25,
+        "C": 28798075.5
+      },
+      "engine_medians_pooled": {
+        "A": 2225035.5,
+        "B": 42941864.0,
+        "C": 28796981.5
+      },
+      "engine_medians_note": "engine_medians is median of per-sample medians (Phase 1); pooled is median of all rows.",
+      "round_range_pct": {
+        "B": {
+          "max_range_pct": 0.012188634559364269,
+          "median_range_pct": 0.007605531446598979,
+          "max_sample": "mnist-15"
+        },
+        "C": {
+          "max_range_pct": 0.040632753519258796,
+          "median_range_pct": 0.01969691032383379,
+          "max_sample": "mnist-14"
+        }
+      },
+      "predecessor_strata": {
+        "definition": "engine immediately before target within the same sample/order block; first position excluded",
+        "B_after_A": {
+          "n": 32,
+          "median_cycles": 42943056.0
+        },
+        "B_after_C": {
+          "n": 32,
+          "median_cycles": 42941676.0
+        },
+        "C_after_A": {
+          "n": 32,
+          "median_cycles": 28795454.5
+        },
+        "C_after_B": {
+          "n": 32,
+          "median_cycles": 28800178.0
+        },
+        "B_FIRST": {
+          "n": 32,
+          "median_cycles": 42941162.5
+        },
+        "C_FIRST": {
+          "n": 32,
+          "median_cycles": 28796021.0
+        }
+      },
+      "B_after_C_minus_after_A": {
+        "cycles": -1380.0,
+        "pct_of_after_A": -0.003213557973144715
+      },
+      "C_after_B_minus_after_A": {
+        "cycles": 4723.5,
+        "pct_of_after_A": 0.016403630649413782
+      },
+      "round0_cold_start": {
+        "B": {
+          "round0_median": 42943215.0,
+          "rounds1_5_median": 42941649.5,
+          "delta_pct": 0.0036456447719829675
+        },
+        "C": {
+          "round0_median": 28799285.5,
+          "rounds1_5_median": 28796981.5,
+          "delta_pct": 0.008000838560110891
+        }
+      },
+      "ratios": {
+        "C_over_B": {
+          "median_of_paired_ratios": 0.6706088371443208,
+          "ci95_bootstrap": [
+            0.666861273659103,
+            0.6864368712630684
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_B": {
+          "median_of_paired_ratios": 0.05181214183333005,
+          "ci95_bootstrap": [
+            0.05177903054774903,
+            0.05185765654265189
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_C": {
+          "median_of_paired_ratios": 0.07730795308412165,
+          "ci95_bootstrap": [
+            0.07548523741464475,
+            0.07772098372329277
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        }
+      },
+      "hygiene_flag": "STABLE",
+      "hygiene_reasons": []
+    },
+    "shd": {
+      "log": "abc_shd_serial.log",
+      "log_sha256": "2124063c36973e12f81314640d80fce109496811ad19086666c2bd0784c81491",
+      "rows": 360,
+      "samples": 20,
+      "rounds": 6,
+      "orders": [
+        "ABC",
+        "ACB",
+        "BAC",
+        "BCA",
+        "CAB",
+        "CBA"
+      ],
+      "engine_medians": {
+        "A": 1024792.5,
+        "B": 18997583.0,
+        "C": 5724906.25
+      },
+      "engine_medians_pooled": {
+        "A": 1024885.5,
+        "B": 19190109.5,
+        "C": 5718396.5
+      },
+      "engine_medians_note": "engine_medians is median of per-sample medians (Phase 1); pooled is median of all rows.",
+      "round_range_pct": {
+        "B": {
+          "max_range_pct": 6.029013047774363,
+          "median_range_pct": 4.905181531666658,
+          "max_sample": "shd-14"
+        },
+        "C": {
+          "max_range_pct": 6.658562779228127,
+          "median_range_pct": 0.9198752508234664,
+          "max_sample": "shd-00"
+        }
+      },
+      "predecessor_strata": {
+        "definition": "engine immediately before target within the same sample/order block; first position excluded",
+        "B_after_A": {
+          "n": 40,
+          "median_cycles": 19311958.0
+        },
+        "B_after_C": {
+          "n": 40,
+          "median_cycles": 18620720.5
+        },
+        "C_after_A": {
+          "n": 40,
+          "median_cycles": 5683225.5
+        },
+        "C_after_B": {
+          "n": 40,
+          "median_cycles": 5767329.0
+        },
+        "B_FIRST": {
+          "n": 40,
+          "median_cycles": 19190109.5
+        },
+        "C_FIRST": {
+          "n": 40,
+          "median_cycles": 5717128.0
+        }
+      },
+      "B_after_C_minus_after_A": {
+        "cycles": -691237.5,
+        "pct_of_after_A": -3.5793237537074183
+      },
+      "C_after_B_minus_after_A": {
+        "cycles": 84103.5,
+        "pct_of_after_A": 1.479855057660478
+      },
+      "round0_cold_start": {
+        "B": {
+          "round0_median": 19311992.5,
+          "rounds1_5_median": 18840977.5,
+          "delta_pct": 2.4999499097114257
+        },
+        "C": {
+          "round0_median": 5768449.5,
+          "rounds1_5_median": 5718396.5,
+          "delta_pct": 0.8752978216883003
+        }
+      },
+      "ratios": {
+        "C_over_B": {
+          "median_of_paired_ratios": 0.3026422314396586,
+          "ci95_bootstrap": [
+            0.26749543339562404,
+            0.34103161795502673
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_B": {
+          "median_of_paired_ratios": 0.05389063891579529,
+          "ci95_bootstrap": [
+            0.05369848345499259,
+            0.05403565021771539
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_C": {
+          "median_of_paired_ratios": 0.1792362856780866,
+          "ci95_bootstrap": [
+            0.15725710260261888,
+            0.20225107340599074
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        }
+      },
+      "hygiene_flag": "CACHE_CROSSTALK_SUSPECTED",
+      "hygiene_reasons": [
+        "per-sample round range reaches 6.659% (>1%)",
+        "B median differs by -3.579% when preceded by C vs A (>1%)",
+        "C median differs by 1.480% when preceded by B vs A (>1%)",
+        "B round 0 differs by 2.500% from rounds 1-5 (>1%)"
+      ]
+    },
+    "nmnist": {
+      "log": "abc_nmnist_serial.log",
+      "log_sha256": "c1062764c857b57cc9910dc4b70347411bb822d4d07e5d54ab2f059e193d640a",
+      "rows": 360,
+      "samples": 20,
+      "rounds": 6,
+      "orders": [
+        "ABC",
+        "ACB",
+        "BAC",
+        "BCA",
+        "CAB",
+        "CBA"
+      ],
+      "engine_medians": {
+        "A": 3313849.25,
+        "B": 63385639.25,
+        "C": 25654444.75
+      },
+      "engine_medians_pooled": {
+        "A": 3313610.5,
+        "B": 63386232.5,
+        "C": 25650529.5
+      },
+      "engine_medians_note": "engine_medians is median of per-sample medians (Phase 1); pooled is median of all rows.",
+      "round_range_pct": {
+        "B": {
+          "max_range_pct": 0.029756065502187918,
+          "median_range_pct": 0.01711296483142341,
+          "max_sample": "nmnist-14"
+        },
+        "C": {
+          "max_range_pct": 0.15321251993952587,
+          "median_range_pct": 0.096692832655245,
+          "max_sample": "nmnist-12"
+        }
+      },
+      "predecessor_strata": {
+        "definition": "engine immediately before target within the same sample/order block; first position excluded",
+        "B_after_A": {
+          "n": 40,
+          "median_cycles": 63387891.5
+        },
+        "B_after_C": {
+          "n": 40,
+          "median_cycles": 63380733.5
+        },
+        "C_after_A": {
+          "n": 40,
+          "median_cycles": 25661369.5
+        },
+        "C_after_B": {
+          "n": 40,
+          "median_cycles": 25645181.5
+        },
+        "B_FIRST": {
+          "n": 40,
+          "median_cycles": 63386488.0
+        },
+        "C_FIRST": {
+          "n": 40,
+          "median_cycles": 25651935.5
+        }
+      },
+      "B_after_C_minus_after_A": {
+        "cycles": -7158.0,
+        "pct_of_after_A": -0.011292377503990649
+      },
+      "C_after_B_minus_after_A": {
+        "cycles": -16188.0,
+        "pct_of_after_A": -0.06308314916707777
+      },
+      "round0_cold_start": {
+        "B": {
+          "round0_median": 63388002.5,
+          "rounds1_5_median": 63385782.0,
+          "delta_pct": 0.0035031515427229403
+        },
+        "C": {
+          "round0_median": 25644907.0,
+          "rounds1_5_median": 25651935.5,
+          "delta_pct": -0.027399491940871285
+        }
+      },
+      "ratios": {
+        "C_over_B": {
+          "median_of_paired_ratios": 0.4047464389001465,
+          "ci95_bootstrap": [
+            0.3974381018478056,
+            0.422957183389708
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_B": {
+          "median_of_paired_ratios": 0.052283238273617486,
+          "ci95_bootstrap": [
+            0.052223407446072345,
+            0.05232992663486652
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        },
+        "A_over_C": {
+          "median_of_paired_ratios": 0.12913502958234369,
+          "ci95_bootstrap": [
+            0.1237599347923353,
+            0.13137331640982675
+          ],
+          "bootstrap_n": 10000,
+          "bootstrap_seed": 42
+        }
+      },
+      "hygiene_flag": "STABLE",
+      "hygiene_reasons": []
+    }
+  },
+  "conclusion": {
+    "output_equality": "UNAFFECTED: B/C hashes and all PASS rows are independent of timing order.",
+    "timing_status": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN",
+    "suspect_datasets": [
+      "shd"
+    ],
+    "cache_attribution": "The SHD split is consistent with shared-weight/instruction-cache carry-over from C into B, but causality is not proven without a warmup/flush ablation.",
+    "rerun_requirements": [
+      "Add one untimed warmup pass per engine before each timed block.",
+      "Either flush/invalidate the relevant cache between engines or time each engine in a separate boot/firmware block.",
+      "Keep six rounds and balanced order, and report the predecessor stratum and round range for every dataset.",
+      "Treat A2 SHD A/B and A/C ratios as conditional until the hygiene rerun is complete."
+    ]
+  },
+  "a2_full_status_after_audit": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN"
+}

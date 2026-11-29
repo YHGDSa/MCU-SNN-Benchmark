@@ -1,0 +1,13 @@
+{
+  "dataset": "mnist",
+  "cases": 64,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a4_mnist\\stm32_a4.bin",
+  "binary_bytes": 263184,
+  "binary_sha256": "cb5a06b15b0e1d72812d89fb414d92d1e5a9024cf95c439292ac0d5f8935a437"
+}

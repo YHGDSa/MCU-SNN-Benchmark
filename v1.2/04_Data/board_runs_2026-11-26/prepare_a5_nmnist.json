@@ -1,0 +1,60 @@
+{
+  "dataset": "nmnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a5_nmnist",
+  "levels_cells": [
+    231,
+    578,
+    1156,
+    1734,
+    2081,
+    2196,
+    2255,
+    2265,
+    2289,
+    2312
+  ],
+  "level_rates": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.975,
+    0.98,
+    0.99,
+    1.0
+  ],
+  "layouts": 3,
+  "rounds": 6,
+  "real_samples": 3,
+  "ann_samples": 3,
+  "copied_sha256": {
+    "esp32_events\\projects\\nmnist\\platformio.ini": "397717060f618c2845cdfd5a7d97c93273e4f512189b40ef89cafa52be1aaef7",
+    "esp32_events\\projects\\nmnist\\src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "esp32_events\\projects\\nmnist\\include\\snn_golden.h": "318cebcaae37dee3bb252cf278724c9b1badfd61035c31ded794a9bbd0d1739f",
+    "esp32_events\\projects\\nmnist\\include\\mnist_snn_int8_weights.h": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_model.c": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77",
+    "acceptance\\tier2\\esp32_ann\\nmnist\\include\\ann_model.h": "7326d92ee32eb606127d9d017e0ad4748d101b93b7b0f3130e574be25928cb99",
+    "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\abc_nmnist\\include\\ann_real_vectors.h": "3bdbcb4a0d72f0047ad658d1df11aa982176c3ee8382fca30643f01ed2db18ea"
+  },
+  "build_patches": {
+    "board_upload.flash_size": "16MB",
+    "extern_c_headers": [
+      "include/ann_model.h"
+    ]
+  },
+  "build_dir_sha256": {
+    "include\\a5_rasters.h": "31ef80f48f3d8bd443cf6eae9a491c5e28457393ce7544a75fcd0dd83ba2cf7d",
+    "include\\ann_model.h": "860c99587fe8ce3721f135df3324e0ef7c6efaae6dc41784c31e9981867c85a2",
+    "include\\ann_real_vectors.h": "3bdbcb4a0d72f0047ad658d1df11aa982176c3ee8382fca30643f01ed2db18ea",
+    "include\\mnist_snn_int8_weights.h": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+    "include\\snn_golden.h": "318cebcaae37dee3bb252cf278724c9b1badfd61035c31ded794a9bbd0d1739f",
+    "platformio.ini": "358ea04df5ed7a1936700d8e67a3eaabbce1263481c42ae4e1fd5008a450d830",
+    "src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+    "src\\ann_model.c": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77",
+    "src\\main.cpp": "d13d1f0034ce0040023f2c1935d65dbb3f2844e1874ede09b0bf972a2147769a",
+    "src\\mnist_snn_int8.c": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d"
+  }
+}

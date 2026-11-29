@@ -1,0 +1,28 @@
+{
+  "report_id": "CIE6053-MNIST-FULL-ACCURACY-2026-11-27",
+  "generated_at": "2026-11-27T13:20:06.567471+00:00",
+  "scope": "Full official MNIST test split (10,000) on desktop TFLite INT8",
+  "model": {
+    "path": "handoff/artifacts/mnist_ann_int8/mnist_ann_int8.tflite",
+    "sha256": "6dd04e1cebe53ad9011a9a66680ad02ec015275f0ed5d9480893a50c5520d9b1"
+  },
+  "input_quantization": {
+    "scale": 0.003921568859368563,
+    "zero_point": -128
+  },
+  "measured": {
+    "correct": 9766,
+    "total": 10000,
+    "accuracy": 0.9766,
+    "input_mapping": "int16(x)-128 cast int8 (exact 1/255 affine; avoids float scale rounding)"
+  },
+  "stored_metrics": {
+    "path": "handoff/artifacts/mnist_ann_int8/metrics.json",
+    "correct": 9766,
+    "total": 10000,
+    "accuracy": 0.9766,
+    "float_accuracy": 0.9773
+  },
+  "reproduced_stored_int8": true,
+  "note": "Exact integer affine (x-128) reproduces 97.66%; the earlier 95.85% came from round(x/float_scale)-128 off-by-one quantization."
+}

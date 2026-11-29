@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "CIE6053-TIER2-2026-11-27",
+  "protocol_version": "1.2.0",
+  "generated_at": "2026-11-27T12:22:22.164713+00:00",
+  "status": "ACTIVE_FOR_TIER2_ANALYSIS",
+  "supervisor_counter_sign": "SIGNED_FOR_TIER2_ANALYSIS_ONLY",
+  "baseline": {
+    "document": "CIE6053_修正版项目书_V2.docx",
+    "document_sha256": "0bc262c398e240f18f7457df0d18a5f11e5fb56ee07ef0fa90821fae5e8aa983"
+  },
+  "phase1_protocol_unchanged": {
+    "file": "acceptance/phase1/protocol_v1.1.json",
+    "sha256": "05b4d2ae01d426c3e2f45ace301cb840a2a8f107264f870e798ff22fe2a2e498"
+  },
+  "changes": {
+    "R1_A3_layout_scope": "Full-random frozen protocol vs implemented three-mode sensitivity; brackets are layout-set sensitivity, not protocol reproduction.",
+    "R2_A2_timing_hygiene": "Warmup, cache separation, round-range and predecessor strata, sample-paired bootstrap CI; SHD conditional until rerun.",
+    "R3_A4_A_source": "A cycles must be same-firmware or explicitly PROVISIONAL_CROSS_FIRMWARE; B/C same-firmware remains valid.",
+    "R4_A5_c1": "Model inadequacy only; physical c1 not refuted; normalized/scale-aware model required; A5 remains pending.",
+    "R5_RQ5": "Cache/memory placement/vectorization attribution is UNANSWERED.",
+    "R6_portability": "Relative paths or external:// aliases; frozen manifests unchanged; recompute_all.py required.",
+    "R7_statistics": "Bootstrap 95% CI, LOO/holdout, sample-scope labels required.",
+    "R8_NMNIST_sample_erratum": "N-MNIST is 20 samples, 10 classes x 2 per protocol_v1.1.json; protocol_freeze.md wording is an erratum, frozen file unchanged.",
+    "R9_A4_A3_timing_scope": "A4 SHD B/C conditional; A3 full-grid curves conditional; fine-scan brackets stable.",
+    "R10_A6_scope": "A6 PASS is resource-accounting with vectors linked; vector-free is a separate stricter interpretation requiring reopen."
+  },
+  "gates": {
+    "A2_output_equality": "PASS",
+    "A2_SHD_timing": "CONDITIONAL_PASS_PENDING_SHD_CACHE_HYGIENE_RERUN",
+    "A3_dual_platform": "PASS_WITH_REPORTED_UNRESOLVED_LAYOUT_SENSITIVITY_ONLY",
+    "A4_BC_variable_T": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+    "A4_ratios_with_A": "PROVISIONAL_CROSS_FIRMWARE",
+    "A5": "PENDING_CALIBRATION",
+    "A6": "PASS_SUPERVISOR_APPROVED_RESOURCE_ACCOUNTING_WITH_VECTORS",
+    "RQ5": "UNANSWERED",
+    "A3_gate_scope": "LAYOUT_SET_SENSITIVITY_ONLY",
+    "A3_full_grid_timing": "CONDITIONAL_TIMING",
+    "A3_fine_scan_timing": "STABLE",
+    "A4_BC_by_dataset": {
+      "mnist": "PASS",
+      "shd": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+      "nmnist": "PASS"
+    },
+    "A6_scope": "RESOURCE_ACCOUNTING_WITH_VECTORS_LINKED",
+    "A6_scope_confirmation": "SUPERVISOR_ACCEPTED_2026-11-27"
+  },
+  "rq5": {
+    "status": "UNANSWERED",
+    "missing_ablations": [
+      "weights DRAM_ATTR vs Flash",
+      "aligned runtime/compiler comparison",
+      "cache-miss vs branch-cost decomposition"
+    ]
+  },
+  "document": {
+    "file": "acceptance/tier2/tier2_protocol_v1.2.md",
+    "sha256": "852e10d859ac7d1a54dcd4f84d8fb7bf12f81253ad82ec52456a482cb8d14b6d"
+  },
+  "supervisor_signoff": {
+    "status": "SIGNED_FOR_TIER2_ANALYSIS_ONLY",
+    "signed_at": "2026-11-27",
+    "scope": [
+      "Tier 2 protocol v1.2 as analysis baseline",
+      "A6 RESOURCE_ACCOUNTING_WITH_VECTORS_LINKED remains PASS",
+      "Current gates follow CURRENT_STATUS.json"
+    ],
+    "not_final_acceptance": true,
+    "remaining": [
+      "all generator overwrite locks",
+      "same-firmware A/B/C and DRAM_ATTR/portable C ANN firmware",
+      "one authorized board campaign",
+      "one-round acceptance on new board data"
+    ]
+  }
+}

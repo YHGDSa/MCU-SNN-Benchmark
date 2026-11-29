@@ -1,0 +1,460 @@
+{
+  "run_id": "CIE6053-A3-DUAL-PLATFORM-2026-11-26",
+  "generated_at": "2026-11-26T14:05:01.966894+00:00",
+  "esp32": {
+    "mnist": {
+      "density_C_over_B": {
+        "0": 0.0052794591230772665,
+        "100": 0.08408522526107391,
+        "500": 0.09355035712447912,
+        "1000": 0.1027458677916421,
+        "2500": 0.25903375533482803,
+        "5000": 0.5767139336211125,
+        "7500": 0.8266053357998324,
+        "9000": 0.976082171540222,
+        "9500": 0.9987127429794567,
+        "9550": 0.9984183299118561,
+        "9600": 0.9987821030736577,
+        "9650": 0.9991873233906572,
+        "9700": 0.9994935571642839,
+        "9750": 1.000712239226905,
+        "9800": 1.000981270545908,
+        "9900": 1.0019321188484411,
+        "9990": 1.0025803982120924,
+        "10000": 1.0026476494873513
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9994935571642839,
+          "upper_C_over_B": 1.000712239226905
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9995604827586769,
+            "upper_C_over_B": 1.0005186268647763
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9994935571642839,
+            "upper_C_over_B": 1.0007600923276516
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9993999143133949,
+            "upper_C_over_B": 1.0008396171971612
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9700,
+        9750
+      ],
+      "layout_bracket_envelope_width_pp": 0.5,
+      "density_bracket_within_1pp": true,
+      "stable": true,
+      "fine_scan_status": "STABLE",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_mnist.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_mnist.csv"
+      }
+    },
+    "shd": {
+      "density_C_over_B": {
+        "0": 0.007078756071745583,
+        "100": 0.06246444770974056,
+        "500": 0.082449872803309,
+        "1000": 0.10332995044563771,
+        "2500": 0.20538514920967793,
+        "5000": 0.3834738112649741,
+        "7500": 0.7072370702771732,
+        "9000": 0.981360467144198,
+        "9500": 0.999441201763751,
+        "9550": 1.0000257716393666,
+        "9600": 1.0006069625717886,
+        "9650": 1.00106203712149,
+        "9700": 1.0013557251285803,
+        "9750": 1.0017695817885353,
+        "9800": 1.002127921072344,
+        "9900": 1.0030353032600698,
+        "9990": 1.0038703622832466,
+        "10000": 1.0039514504884366
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9550,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.999441201763751,
+          "upper_C_over_B": 1.0000257716393666
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9999297298693022,
+            "upper_C_over_B": 1.000565420066924
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9979224731915872,
+            "upper_C_over_B": 1.0006069625717886
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9500,
+            "upper_rate_bp": 9550,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9996050951653934,
+            "upper_C_over_B": 1.0000687502467842
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9500,
+        9600
+      ],
+      "layout_bracket_envelope_width_pp": 1.0,
+      "density_bracket_within_1pp": true,
+      "stable": true,
+      "fine_scan_status": "STABLE",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_shd.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_shd.csv"
+      }
+    },
+    "nmnist": {
+      "density_C_over_B": {
+        "0": 0.0036524921032632883,
+        "100": 0.03206421833119416,
+        "500": 0.046654153927172516,
+        "1000": 0.07726984001233055,
+        "2500": 0.24268975030652704,
+        "5000": 0.5289022220079944,
+        "7500": 0.7789505714780632,
+        "9000": 0.929019016378446,
+        "9500": 0.9787399775891358,
+        "9550": 0.984028396296412,
+        "9600": 0.9891485133229583,
+        "9650": 0.9940271666596453,
+        "9700": 0.9991765175397482,
+        "9750": 1.002355358560793,
+        "9800": 1.0027471672334396,
+        "9900": 1.003593406365483,
+        "9990": 1.0043505284695862,
+        "10000": 1.004449536945084
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9991765175397482,
+          "upper_C_over_B": 1.002355358560793
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9000,
+            "upper_rate_bp": 9500,
+            "width_percentage_points": 5.0,
+            "lower_C_over_B": 0.996159699620555,
+            "upper_C_over_B": 1.000407122550867
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9800,
+            "upper_rate_bp": 9900,
+            "width_percentage_points": 1.0,
+            "lower_C_over_B": 0.9963778428033523,
+            "upper_C_over_B": 1.0035985350972116
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9991295016860838,
+            "upper_C_over_B": 1.002344402685456
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9000,
+        9900
+      ],
+      "layout_bracket_envelope_width_pp": 9.0,
+      "density_bracket_within_1pp": true,
+      "stable": false,
+      "fine_scan_status": "UNRESOLVED_LAYOUT_DEPENDENT",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_nmnist.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_nmnist.csv"
+      }
+    }
+  },
+  "stm32": {
+    "mnist": {
+      "status": "STABLE_BRACKET",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 18,
+      "density_C_over_B": {
+        "0": 0.007415839633642706,
+        "100": 0.018903214711956898,
+        "500": 0.05810455030030523,
+        "1000": 0.10844635373587315,
+        "2500": 0.25824492724685083,
+        "5000": 0.5060306713701187,
+        "7500": 0.7538374423802187,
+        "9000": 0.9030004894527005,
+        "9500": 0.9523043204990341,
+        "9550": 0.9573550648752184,
+        "9600": 0.9624053166989679,
+        "9650": 0.9673590202989842,
+        "9700": 0.9710370238930223,
+        "9750": 0.9771680973914211,
+        "9800": 0.9808464681283857,
+        "9900": 0.9906556877632782,
+        "9990": 0.999238722925794,
+        "10000": 1.0004648708061534
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9990,
+          "upper_rate_bp": 10000,
+          "width_percentage_points": 0.1,
+          "lower_C_over_B": 0.999238722925794,
+          "upper_C_over_B": 1.0004648708061534
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9990,
+            "upper_rate_bp": 10000,
+            "width_percentage_points": 0.1,
+            "lower_C_over_B": 0.999238722925794,
+            "upper_C_over_B": 1.0004648708061534
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9990,
+        10000
+      ],
+      "layout_bracket_envelope_width_pp": 0.1,
+      "stable": true,
+      "sources": [
+        "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a3_mnist.csv"
+      ]
+    },
+    "shd": {
+      "status": "NO_CROSSING_IN_0_100_UNRESOLVED",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 18,
+      "density_C_over_B": {
+        "0": 0.009603229559226942,
+        "100": 0.02103673241010368,
+        "500": 0.06057314813978687,
+        "1000": 0.11015798094823677,
+        "2500": 0.259477802751721,
+        "5000": 0.5066293735919628,
+        "7500": 0.7537756064199255,
+        "9000": 0.9020602452617473,
+        "9500": 0.9514832910600831,
+        "9550": 0.9557234172606227,
+        "9600": 0.9612883246762968,
+        "9650": 0.9667706821229314,
+        "9700": 0.9708791682219353,
+        "9750": 0.9763597696954097,
+        "9800": 0.9804746247720058,
+        "9900": 0.9900599896957982,
+        "9990": 0.9982755019500765,
+        "10000": 0.9996447539924562
+      },
+      "density_brackets": [],
+      "layout_brackets": {
+        "1": [],
+        "2": [],
+        "3": []
+      },
+      "layout_bracket_envelope_bp": null,
+      "layout_bracket_envelope_width_pp": null,
+      "stable": false,
+      "sources": [
+        "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a3_shd.csv"
+      ]
+    },
+    "nmnist": {
+      "status": "STABLE_BRACKET",
+      "checks": {
+        "all_pass": true,
+        "outputs_equal": true,
+        "six_rounds": true
+      },
+      "densities_measured": 27,
+      "density_C_over_B": {
+        "0": 0.0043384170243363695,
+        "100": 0.015582542799513398,
+        "500": 0.05976425705258,
+        "1000": 0.11395130455973615,
+        "2500": 0.2774583682904002,
+        "5000": 0.5498076375055777,
+        "7500": 0.8221463043956209,
+        "9000": 0.9856465248153994,
+        "9050": 0.990834792025607,
+        "9100": 0.9964876547983407,
+        "9150": 1.0016737797817628,
+        "9200": 1.0073248602814124,
+        "9250": 1.0129804626668246,
+        "9300": 1.0181641017234855,
+        "9350": 1.0238187170363897,
+        "9400": 1.0289999771889733,
+        "9450": 1.0346575090333043,
+        "9500": 1.0398393239809207,
+        "9550": 1.0454957887054461,
+        "9600": 1.0511479750633406,
+        "9650": 1.056333461567512,
+        "9700": 1.061984482543794,
+        "9750": 1.0676416843225447,
+        "9800": 1.0723521026923795,
+        "9900": 1.0835692771692407,
+        "9990": 1.0927388532705844,
+        "10000": 1.0941141161035195
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9100,
+          "upper_rate_bp": 9150,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9964876547983407,
+          "upper_C_over_B": 1.0016737797817628
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.998764024771813,
+            "upper_C_over_B": 1.0038073414137085
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9962997751383517,
+            "upper_C_over_B": 1.0014852981699653
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9100,
+            "upper_rate_bp": 9150,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9964876547983407,
+            "upper_C_over_B": 1.0016737797817628
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9100,
+        9150
+      ],
+      "layout_bracket_envelope_width_pp": 0.5,
+      "stable": true,
+      "sources": [
+        "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a3_nmnist.csv",
+        "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a3fine_nmnist.csv"
+      ]
+    }
+  },
+  "A3_dual_platform_evidence": "COMPLETE",
+  "A3_dual_platform_status": "AMENDED_PROJECT_OWNER_REVIEW",
+  "A3_dual_platform": "PASS_WITH_REPORTED_UNRESOLVED",
+  "unresolved_reported": {
+    "esp32_nmnist": "layout-dependent, no common <=1pp envelope",
+    "stm32_shd": "C/B < 1 across 0-100%; no crossing"
+  },
+  "supervisor_approval": {
+    "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A3_SUPERVISOR_APPROVAL.json",
+    "sha256": "cbe16aea6016bfa2e1b700c3b71faef4a5e3e203d4b9d162e1398854ad3c5b73",
+    "decision": {
+      "A3_dual_platform": "PASS_WITH_REPORTED_UNRESOLVED",
+      "A3_dual_platform_status": "SUPERVISOR_APPROVED"
+    }
+  },
+  "A3_timing_hygiene": {
+    "mnist": "CONDITIONAL_TIMING",
+    "shd": "CONDITIONAL_TIMING",
+    "nmnist": "CONDITIONAL_TIMING"
+  },
+  "A3_fine_scan_timing": {
+    "mnist": "STABLE",
+    "shd": "STABLE",
+    "nmnist": "STABLE"
+  },
+  "A3_gate_scope": "LAYOUT_SET_SENSITIVITY_ONLY",
+  "historical_A3_dual_platform_status": "SUPERVISOR_APPROVED",
+  "historical_A3_dual_platform": "PASS_WITH_REPORTED_UNRESOLVED",
+  "A3_fine_timing": {
+    "mnist": "STABLE",
+    "shd": "STABLE",
+    "nmnist": "STABLE"
+  }
+}

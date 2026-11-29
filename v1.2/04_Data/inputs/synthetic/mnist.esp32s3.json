@@ -1,0 +1,13 @@
+{
+  "dataset": "mnist",
+  "platform": "esp32s3",
+  "input_set_sha256": "30ba153eaf284a724ff3fa5dafec22790387df52962402a8e5901bcb1bbf91ae",
+  "packed_binary_sha256": "778b4c19a55e17f02f6e6f384a7507f6871818efbfd5a2bfbffe93e4ebea56d2",
+  "case_count": 42,
+  "rounds_per_layout": 6,
+  "engine_order": [
+    "B",
+    "C"
+  ],
+  "measurement_status": "NOT_MEASURED"
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "shd",
+  "platform": "stm32f407",
+  "input_set_sha256": "1f47a8082e9b84a84147fe54f1cc0bd90692637120469031b82fa60e0a5a2ba6",
+  "packed_binary_sha256": "3c730e4a0985e5ac5b673e2ef849e9ec617ea490377a21e2af02bc298b4b08dd",
+  "case_count": 42,
+  "rounds_per_layout": 6,
+  "engine_order": [
+    "B",
+    "C"
+  ],
+  "measurement_status": "NOT_MEASURED"
+}

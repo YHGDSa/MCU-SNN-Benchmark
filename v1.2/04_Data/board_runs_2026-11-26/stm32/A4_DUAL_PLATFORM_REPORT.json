@@ -1,0 +1,753 @@
+{
+  "run_id": "CIE6053-A4-DUAL-PLATFORM-2026-11-26",
+  "generated_at": "2026-11-26T14:19:16.723301+00:00",
+  "esp32": {
+    "mnist": {
+      "run_id": "CIE6053-A4-ESP32-MNIST-2026-11-26",
+      "dataset": "mnist",
+      "platform": "ESP32-S3",
+      "mac": "<board-mac>",
+      "cases": 64,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "per_T": {
+        "4": {
+          "samples": 16,
+          "A_median_cycles": 2230097.5,
+          "B_median_cycles": 6898168.5,
+          "C_median_cycles": 4635363.5,
+          "median_of_A_over_B": 0.3232760170519354,
+          "median_of_A_over_C": 0.4807113742345117,
+          "median_of_C_over_B": 0.6719914375477054,
+          "s_range": [
+            0.30612244897959184,
+            0.7295918367346939
+          ],
+          "r_range": [
+            0.07653061224489796,
+            0.18239795918367346
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary; full-test A4 main is SHD/N-MNIST)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "8": {
+          "samples": 16,
+          "A_median_cycles": 2236235.5,
+          "B_median_cycles": 13773717.0,
+          "C_median_cycles": 9250439.75,
+          "median_of_A_over_B": 0.1623544480071119,
+          "median_of_A_over_C": 0.24171371436714056,
+          "median_of_C_over_B": 0.6716555803072823,
+          "s_range": [
+            0.6147959183673469,
+            1.4540816326530612
+          ],
+          "r_range": [
+            0.07684948979591837,
+            0.18176020408163265
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary; full-test A4 main is SHD/N-MNIST)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "16": {
+          "samples": 16,
+          "A_median_cycles": 2231774.25,
+          "B_median_cycles": 27523922.25,
+          "C_median_cycles": 18460001.0,
+          "median_of_A_over_B": 0.08108493816415278,
+          "median_of_A_over_C": 0.1209992304486362,
+          "median_of_C_over_B": 0.6706897137699972,
+          "s_range": [
+            1.239795918367347,
+            2.8979591836734695
+          ],
+          "r_range": [
+            0.07748724489795919,
+            0.18112244897959184
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary; full-test A4 main is SHD/N-MNIST)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "25": {
+          "samples": 16,
+          "A_median_cycles": 2236844.0,
+          "B_median_cycles": 42994279.5,
+          "C_median_cycles": 28842333.5,
+          "median_of_A_over_B": 0.0520268979443052,
+          "median_of_A_over_C": 0.07762432317707302,
+          "median_of_C_over_B": 0.6708359435430795,
+          "s_range": [
+            1.9604591836734695,
+            4.519132653061225
+          ],
+          "r_range": [
+            0.07841836734693877,
+            0.18076530612244898
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary; full-test A4 main is SHD/N-MNIST)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A4_ESP32_mnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a4_mnist_serial.log",
+      "input_sha256": "b1c985d0db26625f7d90c291346f8bcd9574342cc6f36119b577c2412a0baa68"
+    },
+    "shd": {
+      "run_id": "CIE6053-A4-ESP32-SHD-2026-11-26",
+      "dataset": "shd",
+      "platform": "ESP32-S3",
+      "mac": "<board-mac>",
+      "cases": 80,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "per_T": {
+        "4": {
+          "samples": 20,
+          "A_median_cycles": 1026963.5,
+          "B_median_cycles": 2981759.25,
+          "C_median_cycles": 2305931.5,
+          "median_of_A_over_B": 0.34456143468554634,
+          "median_of_A_over_C": 0.44698647239247635,
+          "median_of_C_over_B": 0.7703427395041333,
+          "s_range": [
+            0.5328571428571428,
+            2.5428571428571427
+          ],
+          "r_range": [
+            0.1332142857142857,
+            0.6357142857142857
+          ],
+          "desktop_snn_accuracy": 0.2411660777385159,
+          "desktop_ann_accuracy": 0.19920494699646643,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "8": {
+          "samples": 20,
+          "A_median_cycles": 1030469.0,
+          "B_median_cycles": 5994922.5,
+          "C_median_cycles": 4229993.5,
+          "median_of_A_over_B": 0.17149700291783498,
+          "median_of_A_over_C": 0.24381170531841173,
+          "median_of_C_over_B": 0.7046317839636256,
+          "s_range": [
+            1.5171428571428571,
+            4.19
+          ],
+          "r_range": [
+            0.18964285714285714,
+            0.52375
+          ],
+          "desktop_snn_accuracy": 0.3878091872791519,
+          "desktop_ann_accuracy": 0.2570671378091873,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "16": {
+          "samples": 20,
+          "A_median_cycles": 1032802.0,
+          "B_median_cycles": 11945061.75,
+          "C_median_cycles": 5626871.5,
+          "median_of_A_over_B": 0.08637846257296009,
+          "median_of_A_over_C": 0.1833258239986239,
+          "median_of_C_over_B": 0.471183318436861,
+          "s_range": [
+            1.6357142857142857,
+            5.081428571428572
+          ],
+          "r_range": [
+            0.10223214285714285,
+            0.31758928571428574
+          ],
+          "desktop_snn_accuracy": 0.5379858657243817,
+          "desktop_ann_accuracy": 0.5176678445229682,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "25": {
+          "samples": 20,
+          "A_median_cycles": 1031477.0,
+          "B_median_cycles": 18664031.25,
+          "C_median_cycles": 5614678.75,
+          "median_of_A_over_B": 0.05524219586525719,
+          "median_of_A_over_C": 0.18401750845238574,
+          "median_of_C_over_B": 0.3019769284702136,
+          "s_range": [
+            1.6357142857142857,
+            5.081428571428572
+          ],
+          "r_range": [
+            0.06542857142857143,
+            0.20325714285714286
+          ],
+          "desktop_snn_accuracy": 0.6060070671378092,
+          "desktop_ann_accuracy": 0.5609540636042403,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A4_ESP32_shd.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a4_shd_serial.log",
+      "input_sha256": "7319e158090047416dcd1eddb2b3b9e7320eeefc408a4bfc36b6eb890bdb7eb9"
+    },
+    "nmnist": {
+      "run_id": "CIE6053-A4-ESP32-NMNIST-2026-11-26",
+      "dataset": "nmnist",
+      "platform": "ESP32-S3",
+      "mac": "<board-mac>",
+      "cases": 80,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "per_T": {
+        "4": {
+          "samples": 20,
+          "A_median_cycles": 3334479.75,
+          "B_median_cycles": 10144108.25,
+          "C_median_cycles": 4484162.25,
+          "median_of_A_over_B": 0.32865188130252987,
+          "median_of_A_over_C": 0.7429349089078354,
+          "median_of_C_over_B": 0.4419387188214289,
+          "s_range": [
+            0.041089965397923874,
+            0.3568339100346021
+          ],
+          "r_range": [
+            0.010272491349480968,
+            0.08920847750865052
+          ],
+          "desktop_snn_accuracy": 0.527,
+          "desktop_ann_accuracy": 0.3459,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "8": {
+          "samples": 20,
+          "A_median_cycles": 3336242.75,
+          "B_median_cycles": 20283898.75,
+          "C_median_cycles": 8683223.5,
+          "median_of_A_over_B": 0.16451086792123482,
+          "median_of_A_over_C": 0.3843304429671567,
+          "median_of_C_over_B": 0.42809350629910975,
+          "s_range": [
+            0.13365051903114186,
+            0.5384948096885813
+          ],
+          "r_range": [
+            0.016706314878892733,
+            0.06731185121107267
+          ],
+          "desktop_snn_accuracy": 0.7532,
+          "desktop_ann_accuracy": 0.4476,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "16": {
+          "samples": 20,
+          "A_median_cycles": 3335765.0,
+          "B_median_cycles": 40550836.25,
+          "C_median_cycles": 17853274.75,
+          "median_of_A_over_B": 0.08226023964423618,
+          "median_of_A_over_C": 0.18657086062995704,
+          "median_of_C_over_B": 0.4402626000265809,
+          "s_range": [
+            0.3274221453287197,
+            1.0614186851211074
+          ],
+          "r_range": [
+            0.020463884083044982,
+            0.06633866782006921
+          ],
+          "desktop_snn_accuracy": 0.9059,
+          "desktop_ann_accuracy": 0.7342,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "25": {
+          "samples": 20,
+          "A_median_cycles": 3338211.75,
+          "B_median_cycles": 63354788.75,
+          "C_median_cycles": 25651177.75,
+          "median_of_A_over_B": 0.05268847563342519,
+          "median_of_A_over_C": 0.13012751341269613,
+          "median_of_C_over_B": 0.40485712328100293,
+          "s_range": [
+            0.5272491349480969,
+            1.4359861591695502
+          ],
+          "r_range": [
+            0.021089965397923877,
+            0.057439446366782006
+          ],
+          "desktop_snn_accuracy": 0.958,
+          "desktop_ann_accuracy": 0.9523,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A4_ESP32_nmnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a4_nmnist_serial.log",
+      "input_sha256": "cebfa7ed4ace2dc473988ef579673192bc891771c2ef53512984ee7b3fe9f8e1"
+    }
+  },
+  "stm32": {
+    "mnist": {
+      "run_id": "CIE6053-A4-STM32-MNIST-2026-11-26",
+      "dataset": "mnist",
+      "platform": "STM32F407VGT6",
+      "clock_hz": 168000000,
+      "cases": 64,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "A_source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_three_engine_results/summary.csv)",
+      "per_T": {
+        "4": {
+          "samples": 16,
+          "A_median_cycles": 292810.0,
+          "B_median_cycles": 4226866.0,
+          "C_median_cycles": 646330.0,
+          "median_of_A_over_B": 0.06927354687852944,
+          "median_of_A_over_C": 0.4535430850773694,
+          "median_of_C_over_B": 0.1529077250336809,
+          "s_range": [
+            0.30612244897959184,
+            0.7295918367346939
+          ],
+          "r_range": [
+            0.07653061224489796,
+            0.18239795918367346
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "8": {
+          "samples": 16,
+          "A_median_cycles": 292810.0,
+          "B_median_cycles": 8431627.0,
+          "C_median_cycles": 1267470.5,
+          "median_of_A_over_B": 0.03472757986092176,
+          "median_of_A_over_C": 0.23118915454381805,
+          "median_of_C_over_B": 0.15032090207663185,
+          "s_range": [
+            0.6147959183673469,
+            1.4540816326530612
+          ],
+          "r_range": [
+            0.07684948979591837,
+            0.18176020408163265
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "16": {
+          "samples": 16,
+          "A_median_cycles": 292810.0,
+          "B_median_cycles": 16841128.0,
+          "C_median_cycles": 2524570.0,
+          "median_of_A_over_B": 0.01738660260762244,
+          "median_of_A_over_C": 0.11605026609368058,
+          "median_of_C_over_B": 0.14990240164447977,
+          "s_range": [
+            1.239795918367347,
+            2.8979591836734695
+          ],
+          "r_range": [
+            0.07748724489795919,
+            0.18112244897959184
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        },
+        "25": {
+          "samples": 16,
+          "A_median_cycles": 292810.0,
+          "B_median_cycles": 26301823.0,
+          "C_median_cycles": 3933791.0,
+          "median_of_A_over_B": 0.01113268840720021,
+          "median_of_A_over_C": 0.07446727709141845,
+          "median_of_C_over_B": 0.14956073088744626,
+          "s_range": [
+            1.9604591836734695,
+            4.519132653061225
+          ],
+          "r_range": [
+            0.07841836734693877,
+            0.18076530612244898
+          ],
+          "desktop_snn_accuracy": 1.0,
+          "desktop_ann_accuracy": 1.0,
+          "desktop_accuracy_scope": "selected 16 frozen samples (MNIST auxiliary)",
+          "board_expected_pass": 96,
+          "board_expected_total": 96
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/A4_STM32_mnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a4_mnist_serial.log"
+    },
+    "shd": {
+      "run_id": "CIE6053-A4-STM32-SHD-2026-11-26",
+      "dataset": "shd",
+      "platform": "STM32F407VGT6",
+      "clock_hz": 168000000,
+      "cases": 80,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "A_source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_shd_results/summary.csv)",
+      "per_T": {
+        "4": {
+          "samples": 20,
+          "A_median_cycles": 139152.0,
+          "B_median_cycles": 1910271.5,
+          "C_median_cycles": 840162.5,
+          "median_of_A_over_B": 0.07284409572149202,
+          "median_of_A_over_C": 0.16566852520037884,
+          "median_of_C_over_B": 0.4398137065093049,
+          "s_range": [
+            0.5328571428571428,
+            2.5428571428571427
+          ],
+          "r_range": [
+            0.1332142857142857,
+            0.6357142857142857
+          ],
+          "desktop_snn_accuracy": 0.2411660777385159,
+          "desktop_ann_accuracy": 0.19920494699646643,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "8": {
+          "samples": 20,
+          "A_median_cycles": 139152.0,
+          "B_median_cycles": 3803315.0,
+          "C_median_cycles": 1560436.5,
+          "median_of_A_over_B": 0.036587029998830595,
+          "median_of_A_over_C": 0.08917631350249298,
+          "median_of_C_over_B": 0.410283483218592,
+          "s_range": [
+            1.5171428571428571,
+            4.19
+          ],
+          "r_range": [
+            0.18964285714285714,
+            0.52375
+          ],
+          "desktop_snn_accuracy": 0.3878091872791519,
+          "desktop_ann_accuracy": 0.2570671378091873,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "16": {
+          "samples": 20,
+          "A_median_cycles": 139152.0,
+          "B_median_cycles": 7589385.5,
+          "C_median_cycles": 1951714.0,
+          "median_of_A_over_B": 0.018335081278978704,
+          "median_of_A_over_C": 0.07130334894372416,
+          "median_of_C_over_B": 0.25716413545987327,
+          "s_range": [
+            1.6357142857142857,
+            5.081428571428572
+          ],
+          "r_range": [
+            0.10223214285714285,
+            0.31758928571428574
+          ],
+          "desktop_snn_accuracy": 0.5379858657243817,
+          "desktop_ann_accuracy": 0.5176678445229682,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "25": {
+          "samples": 20,
+          "A_median_cycles": 139152.0,
+          "B_median_cycles": 11848680.5,
+          "C_median_cycles": 1984929.0,
+          "median_of_A_over_B": 0.011744092517306792,
+          "median_of_A_over_C": 0.0701099949605642,
+          "median_of_C_over_B": 0.16752367168048332,
+          "s_range": [
+            1.6357142857142857,
+            5.081428571428572
+          ],
+          "r_range": [
+            0.06542857142857143,
+            0.20325714285714286
+          ],
+          "desktop_snn_accuracy": 0.6060070671378092,
+          "desktop_ann_accuracy": 0.5609540636042403,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/A4_STM32_shd.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a4_shd_serial.log"
+    },
+    "nmnist": {
+      "run_id": "CIE6053-A4-STM32-NMNIST-2026-11-26",
+      "dataset": "nmnist",
+      "platform": "STM32F407VGT6",
+      "clock_hz": 168000000,
+      "cases": 80,
+      "rounds": 6,
+      "status": "PASS",
+      "checks": {
+        "start_present": true,
+        "summary_pass": true,
+        "row_count_expected": true,
+        "four_T_values": true,
+        "six_rounds": true,
+        "order_alternates": true,
+        "all_match_pass": true,
+        "all_expected_pass": true,
+        "cycles_positive": true,
+        "bc_hashes_equal": true,
+        "hash_stable": true
+      },
+      "A_source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_nmnist_results/summary.csv)",
+      "per_T": {
+        "4": {
+          "samples": 20,
+          "A_median_cycles": 428849.5,
+          "B_median_cycles": 6831865.0,
+          "C_median_cycles": 441705.75,
+          "median_of_A_over_B": 0.06277195172913985,
+          "median_of_A_over_C": 0.9719174306096527,
+          "median_of_C_over_B": 0.0646539923533572,
+          "s_range": [
+            0.041089965397923874,
+            0.3568339100346021
+          ],
+          "r_range": [
+            0.010272491349480968,
+            0.08920847750865052
+          ],
+          "desktop_snn_accuracy": 0.527,
+          "desktop_ann_accuracy": 0.3459,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "8": {
+          "samples": 20,
+          "A_median_cycles": 428849.5,
+          "B_median_cycles": 13652511.0,
+          "C_median_cycles": 761105.0,
+          "median_of_A_over_B": 0.03141176740310492,
+          "median_of_A_over_C": 0.5642666097403417,
+          "median_of_C_over_B": 0.0557485393163923,
+          "s_range": [
+            0.13365051903114186,
+            0.5384948096885813
+          ],
+          "r_range": [
+            0.016706314878892733,
+            0.06731185121107267
+          ],
+          "desktop_snn_accuracy": 0.7532,
+          "desktop_ann_accuracy": 0.4476,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "16": {
+          "samples": 20,
+          "A_median_cycles": 428849.5,
+          "B_median_cycles": 27293753.0,
+          "C_median_cycles": 1509528.0,
+          "median_of_A_over_B": 0.015712368321067108,
+          "median_of_A_over_C": 0.28410804358253944,
+          "median_of_C_over_B": 0.05530689560760005,
+          "s_range": [
+            0.3274221453287197,
+            1.0614186851211074
+          ],
+          "r_range": [
+            0.020463884083044982,
+            0.06633866782006921
+          ],
+          "desktop_snn_accuracy": 0.9059,
+          "desktop_ann_accuracy": 0.7342,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        },
+        "25": {
+          "samples": 20,
+          "A_median_cycles": 428849.5,
+          "B_median_cycles": 42640158.0,
+          "C_median_cycles": 2094230.0,
+          "median_of_A_over_B": 0.010057408792905627,
+          "median_of_A_over_C": 0.20480321591030498,
+          "median_of_C_over_B": 0.04911425900728314,
+          "s_range": [
+            0.5272491349480969,
+            1.4359861591695502
+          ],
+          "r_range": [
+            0.021089965397923877,
+            0.057439446366782006
+          ],
+          "desktop_snn_accuracy": 0.958,
+          "desktop_ann_accuracy": 0.9523,
+          "desktop_accuracy_scope": "full official test",
+          "board_expected_pass": 120,
+          "board_expected_total": 120
+        }
+      },
+      "csv": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/A4_STM32_nmnist.csv",
+      "serial_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/a4_nmnist_serial.log"
+    }
+  },
+  "A4_dual_evidence": "COMPLETE",
+  "A4_dual_status": "AMENDED_PROJECT_OWNER_REVIEW",
+  "A4_full": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+  "A4_desktop_full_accuracy": "PASS",
+  "limitations": [
+    "Both platforms completed T=4/8/16/25 prefix timing with 6 rounds.",
+    "ANN timing is T-independent; B/C scales with T.",
+    "No end-to-end or energy claim is made."
+  ],
+  "supervisor_approval": {
+    "path": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/stm32/A4_SUPERVISOR_APPROVAL.json",
+    "sha256": "779f66f7e141927637be257a12190b30a3bfdb36e176833383f3e600119c58d0",
+    "decision": {
+      "A4_full": "PASS",
+      "A4_dual_status": "SUPERVISOR_APPROVED"
+    }
+  },
+  "A_cycles_source_status": "PROVISIONAL_CROSS_FIRMWARE",
+  "ratios_with_A_status": "PROVISIONAL_NOT_FORMAL",
+  "BC_ratios_status": "MIXED_SHD_CONDITIONAL",
+  "a_source_amendment": {
+    "file": "A4_A_SOURCE_AMENDMENT_2026-11-27.json",
+    "note": "A cycles in ESP32 A4 come from the A-only self-test firmware, not the B/C firmware; B/C remains valid."
+  },
+  "historical_A4_full": "PASS",
+  "historical_A4_dual_status": "SUPERVISOR_APPROVED",
+  "A4_BC_variable_T": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+  "BC_ratios_by_dataset": {
+    "shd": "CONDITIONAL_PASS_PENDING_SHD_HYGIENE_RERUN",
+    "mnist": "PASS",
+    "nmnist": "PASS"
+  },
+  "timing_hygiene": {
+    "audit": "A4_A3_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485",
+    "threshold_pct": 1.0
+  },
+  "stm32_a_source_by_dataset": {
+    "mnist": {
+      "source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_three_engine_results/summary.csv)",
+      "same_firmware_as_bc": false,
+      "status": "PROVISIONAL_CROSS_FIRMWARE_SAME_PLATFORM"
+    },
+    "shd": {
+      "source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_shd_results/summary.csv)",
+      "same_firmware_as_bc": false,
+      "status": "PROVISIONAL_CROSS_FIRMWARE_SAME_PLATFORM"
+    },
+    "nmnist": {
+      "source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_nmnist_results/summary.csv)",
+      "same_firmware_as_bc": false,
+      "status": "PROVISIONAL_CROSS_FIRMWARE_SAME_PLATFORM"
+    }
+  },
+  "A_cycles_source_status_both_platforms": "PROVISIONAL_CROSS_FIRMWARE"
+}

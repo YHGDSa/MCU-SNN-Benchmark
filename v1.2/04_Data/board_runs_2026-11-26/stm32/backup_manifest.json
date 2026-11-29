@@ -1,0 +1,11 @@
+{
+  "file": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\flash_backup_stm32_1MB.bin",
+  "bytes": 1048576,
+  "sha256": "ca7dc790074d9281793664ff28127d841b8b93b4eb90657a4ecf6b6698879ac4",
+  "device": "STM32F407VGT6",
+  "dpidr": "0x2ba01477",
+  "dev_id": "0x413",
+  "flash_size_bytes": 1048576,
+  "firmware_on_board": "UNKNOWN_EXTERNAL_LAB6_7_MNIST_XCUBE_AI",
+  "note": "Backup made before any A3 flashing; restore with OpenOCD program at 0x08000000."
+}

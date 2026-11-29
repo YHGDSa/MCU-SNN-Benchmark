@@ -1,0 +1,18 @@
+{
+  "clock_hz": 240000000,
+  "cases": 65,
+  "repeats": 6,
+  "verified_outputs": 780,
+  "mnist_cases": 16,
+  "mnist_median_ms": {
+    "esp32_dense": 179.24234270833333,
+    "esp32_sparse": 122.62206458333333,
+    "stm32_dense": 156.44819642857144,
+    "stm32_sparse": 21.733839285714286
+  },
+  "mnist_sparse_wins": 96,
+  "narrowest_measured_bracket": [
+    0.95,
+    0.99
+  ]
+}

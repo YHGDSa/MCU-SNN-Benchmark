@@ -1,0 +1,179 @@
+{
+  "compare_id": "CIE6053-COMPARE-rq5_flash_vs_dram_by_kernel-2026-11-27",
+  "generated_at": "2026-11-27T14:53:18.063195+00:00",
+  "left": "captures/shd_rq5_flash/capture.json",
+  "right": "captures/shd_rq5_dram/capture.json",
+  "pair_key": [
+    "level",
+    "layout",
+    "sample"
+  ],
+  "group_key": "kernel",
+  "note": "same inputs and same firmware source; only SHD weight placement differs",
+  "groups": {
+    "K0_empty": {
+      "n_pairs": 1,
+      "left_median_cycles": 15.0,
+      "right_median_cycles": 15.0,
+      "status": "PASS",
+      "median_of_paired_ratios": 1.0,
+      "ratio_of_medians": 1.0,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          1.0,
+          1.0
+        ],
+        "ratio_of_medians": [
+          1.0,
+          1.0
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 1.0,
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0
+      },
+      "round_range_pct": 0.0
+    },
+    "K1_C_zero": {
+      "n_pairs": 1,
+      "left_median_cycles": 122198.0,
+      "right_median_cycles": 122200.5,
+      "status": "PASS",
+      "median_of_paired_ratios": 0.9999795418185686,
+      "ratio_of_medians": 0.9999795418185686,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          0.9999795418185686,
+          0.9999795418185686
+        ],
+        "ratio_of_medians": [
+          0.9999795418185686,
+          0.9999795418185686
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 0.9999020072188015,
+        "1": 0.9999918166269773,
+        "2": 0.9999672673115007,
+        "3": 1.0000163672818037,
+        "4": 1.0,
+        "5": 0.9998199952544203
+      },
+      "round_range_pct": 0.019640738164405924
+    },
+    "K2_C_cells": {
+      "n_pairs": 30,
+      "left_median_cycles": 18654979.0,
+      "right_median_cycles": 10705065.25,
+      "status": "PASS",
+      "median_of_paired_ratios": 1.687848310063804,
+      "ratio_of_medians": 1.7426310409457804,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          1.6648770576956302,
+          1.7017006994833042
+        ],
+        "ratio_of_medians": [
+          1.6407669577844153,
+          1.9758510735399617
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 1.7226857873138137,
+        "1": 1.7769195325849791,
+        "2": 1.7226701715447246,
+        "3": 1.7769871625708487,
+        "4": 1.7226733899669875,
+        "5": 1.7769852536233763
+      },
+      "round_range_pct": 3.1530696893310672
+    },
+    "K3_C_real": {
+      "n_pairs": 3,
+      "left_median_cycles": 5009476.0,
+      "right_median_cycles": 1719841.5,
+      "status": "PASS",
+      "median_of_paired_ratios": 3.037328762302091,
+      "ratio_of_medians": 2.912754460222061,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          2.912754460222061,
+          3.36433127548072
+        ],
+        "ratio_of_medians": [
+          2.912754460222061,
+          3.36433127548072
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 2.911384198530096,
+        "1": 2.9127434517468984,
+        "2": 2.9133523776187586,
+        "3": 2.912765468780435,
+        "4": 2.9133693172799116,
+        "5": 2.9127536134133254
+      },
+      "round_range_pct": 0.06818470577734104
+    },
+    "K4_B_dense": {
+      "n_pairs": 30,
+      "left_median_cycles": 19144758.5,
+      "right_median_cycles": 11486997.25,
+      "status": "PASS",
+      "median_of_paired_ratios": 1.6666605147927824,
+      "ratio_of_medians": 1.6666460418975029,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          1.6656136647753244,
+          1.66670392654532
+        ],
+        "ratio_of_medians": [
+          1.6655874919678355,
+          1.6666976146463772
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 1.6653237711570246,
+        "1": 1.6680237050063005,
+        "2": 1.665340704734519,
+        "3": 1.6680287147447366,
+        "4": 1.6653507806302064,
+        "5": 1.6680217446820607
+      },
+      "round_range_pct": 0.16242748915020755
+    },
+    "K5_A_ann": {
+      "n_pairs": 3,
+      "left_median_cycles": 1019957.5,
+      "right_median_cycles": 1019624.0,
+      "status": "PASS",
+      "median_of_paired_ratios": 1.00032708135548,
+      "ratio_of_medians": 1.00032708135548,
+      "bootstrap_ci95": {
+        "median_of_paired_ratios": [
+          1.000273869466352,
+          1.0003530560927674
+        ],
+        "ratio_of_medians": [
+          1.000273869466352,
+          1.0003530560927674
+        ]
+      },
+      "per_round_median_ratios": {
+        "0": 1.0010309227788814,
+        "1": 1.0004649474727063,
+        "2": 1.000497320160398,
+        "3": 1.0002853912066163,
+        "4": 1.0002942125450267,
+        "5": 1.0001441463350058
+      },
+      "round_range_pct": 0.08866486367240523
+    }
+  },
+  "status": "PASS",
+  "n_pairs": 68
+}

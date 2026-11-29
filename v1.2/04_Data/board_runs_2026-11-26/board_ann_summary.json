@@ -1,0 +1,450 @@
+{
+  "run_id": "CIE6053-ESP32-ANN-BOARD-2026-11-26",
+  "generated_at": "2026-11-26T02:21:37.162322+00:00",
+  "board": {
+    "chip": "ESP32-S3 QFN56 rev v0.2",
+    "mac": "<board-mac>",
+    "flash": "16MB",
+    "psram": "8MB",
+    "port": "COM8",
+    "adapter": "CH343 VID_1A86&PID_55D3",
+    "clock_hz": 240000000,
+    "identity_matches_probe_log": true
+  },
+  "backup": {
+    "file": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/flash_backup/flash_full_16MB.bin",
+    "bytes": 16777216,
+    "sha256": "7acbe320d416b645a62e0ef2392bb8ee14a3fedf999a852bd7f71d30ae179222",
+    "source": "esptool read_flash 0 0x1000000 COM8",
+    "mac": "<board-mac>",
+    "read_log": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/flash_backup/read_flash.log"
+  },
+  "toolchain": {
+    "platformio": "6.2.0",
+    "espressif32": "6.12.0",
+    "arduino_esp32": "2.0.17",
+    "xtensa_gcc": "8.4.0",
+    "esptool": "4.11.0"
+  },
+  "datasets": {
+    "mnist": {
+      "frozen_source": "acceptance\\tier2\\esp32_ann\\mnist",
+      "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\mnist_ann",
+      "build_patches": {
+        "board_upload.flash_size": "16MB",
+        "extern_c_headers": [
+          "include/ann_model.h",
+          "include/ann_vectors.h"
+        ]
+      },
+      "frozen_source_sha256": {
+        "acceptance\\tier2\\esp32_ann\\mnist\\ann_vectors.npz": "a566ec5df23b4f499f3788b1277173e77eed0ca63bb72589c01925191bb75761",
+        "acceptance\\tier2\\esp32_ann\\mnist\\host_selftest.c": "f660b604eec8ae2b6c069a44cb6f130db4d68024d08e352c9df282e732140572",
+        "acceptance\\tier2\\esp32_ann\\mnist\\include\\ann_model.h": "e635e38de4bb894a0273f623875f9feb3783e0c3834d1e5e24429730a1ea35ac",
+        "acceptance\\tier2\\esp32_ann\\mnist\\include\\ann_vectors.h": "6b7bd2e37242972901ceae8fe37083019cf3597b4f8569a70bcbff4b63c238e2",
+        "acceptance\\tier2\\esp32_ann\\mnist\\manifest.json": "48896fe0659b7cfaa4c9df51e8a4b85cf0aa79cff7c977846612a0749a02b2c8",
+        "acceptance\\tier2\\esp32_ann\\mnist\\model.tflite": "6dd04e1cebe53ad9011a9a66680ad02ec015275f0ed5d9480893a50c5520d9b1",
+        "acceptance\\tier2\\esp32_ann\\mnist\\platformio.ini": "c7a8e8be466e2781cd057598dd1d6f69138870ae6dbe5a53b782b079a55b6807",
+        "acceptance\\tier2\\esp32_ann\\mnist\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+        "acceptance\\tier2\\esp32_ann\\mnist\\src\\ann_model.c": "4b6f8cece37b00f311a705940f9bbf16dfac6ec3ef6bc9991cf81af6a22135c3",
+        "acceptance\\tier2\\esp32_ann\\mnist\\src\\ann_vectors.c": "ff191d8a757d177cf6b36d06297aa9568194b3ffed3b563cad1e4760c0a286ee",
+        "acceptance\\tier2\\esp32_ann\\mnist\\src\\main.cpp": "39e90c5f710d6d11e69bfe33cf19ca430f7d52f1adf779e7182c9887f87b219b"
+      },
+      "size": {
+        "ram_used_bytes": 18432,
+        "flash_used_bytes": 454897,
+        "flash_partition_capacity_bytes": 3342336
+      },
+      "firmware": {
+        "bootloader.bin": {
+          "bytes": 14032,
+          "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+        },
+        "partitions.bin": {
+          "bytes": 3072,
+          "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+        },
+        "boot_app0.bin": {
+          "bytes": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        "firmware.bin": {
+          "bytes": 455264,
+          "sha256": "e63c78ae4ef085db51f333198dd3bf6d10e38f96f4778583b8d330383f55c282"
+        },
+        "firmware.elf": {
+          "bytes": 6781320,
+          "sha256": "d84b6d0a22b03a1ba45e9c22adc5fc36caafd0e13651a1d64037896b77b490ce"
+        }
+      },
+      "flash": {
+        "status": "PASS",
+        "mac": "<board-mac>",
+        "segments": [
+          {
+            "offset": 0,
+            "name": "bootloader.bin",
+            "path": "<local-path>",
+            "bytes": 14032,
+            "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+          },
+          {
+            "offset": 32768,
+            "name": "partitions.bin",
+            "path": "<local-path>",
+            "bytes": 3072,
+            "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+          },
+          {
+            "offset": 57344,
+            "name": "boot_app0.bin",
+            "path": "<local-path>",
+            "bytes": 8192,
+            "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+          },
+          {
+            "offset": 65536,
+            "name": "firmware.bin",
+            "path": "<local-path>",
+            "bytes": 455264,
+            "sha256": "e63c78ae4ef085db51f333198dd3bf6d10e38f96f4778583b8d330383f55c282"
+          }
+        ],
+        "verify": [
+          {
+            "name": "bootloader.bin",
+            "offset": 0,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "partitions.bin",
+            "offset": 32768,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "boot_app0.bin",
+            "offset": 57344,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "firmware.bin",
+            "offset": 65536,
+            "returncode": 0,
+            "ok": true
+          }
+        ]
+      },
+      "selftest": {
+        "status": "PASS",
+        "rounds": 6,
+        "vectors": 106,
+        "all_rounds_pass": true,
+        "checks_all_true": true,
+        "cycle_summary": {
+          "sum_of_vector_medians": 238178247.5,
+          "min_vector_median": 2222042.0,
+          "max_vector_median": 2280536.0,
+          "max_cv": 0.00017356569112394264
+        }
+      },
+      "abc_pairing_t25": {
+        "samples": 16,
+        "A_cycles_median": 2236844.0,
+        "B_cycles_median": 43018162.25,
+        "C_cycles_median": 29429295.5,
+        "median_of_A_over_B": 0.051997527603561355,
+        "median_of_A_over_C": 0.07599354566216471,
+        "median_of_C_over_B": 0.6841043004733743,
+        "samples_C_faster_than_A": 0
+      }
+    },
+    "shd": {
+      "frozen_source": "acceptance\\tier2\\esp32_ann\\shd",
+      "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\shd_ann",
+      "build_patches": {
+        "board_upload.flash_size": "16MB",
+        "extern_c_headers": [
+          "include/ann_model.h",
+          "include/ann_vectors.h"
+        ]
+      },
+      "frozen_source_sha256": {
+        "acceptance\\tier2\\esp32_ann\\shd\\ann_vectors.npz": "651cbef3e938418a93976793a91136f00b02d4c25a0becfe24e59fa0277a8164",
+        "acceptance\\tier2\\esp32_ann\\shd\\host_selftest.c": "f660b604eec8ae2b6c069a44cb6f130db4d68024d08e352c9df282e732140572",
+        "acceptance\\tier2\\esp32_ann\\shd\\include\\ann_model.h": "090c97249797bf7e25dac87daec1b2be71adb39a33f8251534a925cf30332db1",
+        "acceptance\\tier2\\esp32_ann\\shd\\include\\ann_vectors.h": "6ad8b3f47babe19cda4e9b89dcebc76b97889c0c2997b63a263a451eb90596b9",
+        "acceptance\\tier2\\esp32_ann\\shd\\manifest.json": "533fd387dd59a54dc3636b11e6f7dbc9e9c4e9a5cf96cb269d050308e6e90530",
+        "acceptance\\tier2\\esp32_ann\\shd\\model.tflite": "57b00bb2b3e526ddb794f97be130d6514a018c5d5b8162fb91e3a324ec6ed3ec",
+        "acceptance\\tier2\\esp32_ann\\shd\\platformio.ini": "c7a8e8be466e2781cd057598dd1d6f69138870ae6dbe5a53b782b079a55b6807",
+        "acceptance\\tier2\\esp32_ann\\shd\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+        "acceptance\\tier2\\esp32_ann\\shd\\src\\ann_model.c": "f08e78e89080a47f6a851c4333658abd450da785d1c3c0a907c59f674ee42f1d",
+        "acceptance\\tier2\\esp32_ann\\shd\\src\\ann_vectors.c": "26a74742afe61ed23352022fe33a374939625d4d245704e9b975c0aa478ea715",
+        "acceptance\\tier2\\esp32_ann\\shd\\src\\main.cpp": "39e90c5f710d6d11e69bfe33cf19ca430f7d52f1adf779e7182c9887f87b219b"
+      },
+      "size": {
+        "ram_used_bytes": 18432,
+        "flash_used_bytes": 402697,
+        "flash_partition_capacity_bytes": 3342336
+      },
+      "firmware": {
+        "bootloader.bin": {
+          "bytes": 14032,
+          "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+        },
+        "partitions.bin": {
+          "bytes": 3072,
+          "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+        },
+        "boot_app0.bin": {
+          "bytes": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        "firmware.bin": {
+          "bytes": 403056,
+          "sha256": "115350a9a50f22139d7fc9482fd597f82412f267fc72f5a9aa7f16a743fcadb0"
+        },
+        "firmware.elf": {
+          "bytes": 6732092,
+          "sha256": "8c8f3314c2585cefe60849616307935ff033e502d002f86f9f60fc40230a168e"
+        }
+      },
+      "flash": {
+        "status": "PASS",
+        "mac": "<board-mac>",
+        "segments": [
+          {
+            "offset": 0,
+            "name": "bootloader.bin",
+            "path": "<local-path>",
+            "bytes": 14032,
+            "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+          },
+          {
+            "offset": 32768,
+            "name": "partitions.bin",
+            "path": "<local-path>",
+            "bytes": 3072,
+            "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+          },
+          {
+            "offset": 57344,
+            "name": "boot_app0.bin",
+            "path": "<local-path>",
+            "bytes": 8192,
+            "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+          },
+          {
+            "offset": 65536,
+            "name": "firmware.bin",
+            "path": "<local-path>",
+            "bytes": 403056,
+            "sha256": "115350a9a50f22139d7fc9482fd597f82412f267fc72f5a9aa7f16a743fcadb0"
+          }
+        ],
+        "verify": [
+          {
+            "name": "bootloader.bin",
+            "offset": 0,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "partitions.bin",
+            "offset": 32768,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "boot_app0.bin",
+            "offset": 57344,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "firmware.bin",
+            "offset": 65536,
+            "returncode": 0,
+            "ok": true
+          }
+        ]
+      },
+      "selftest": {
+        "status": "PASS",
+        "rounds": 6,
+        "vectors": 122,
+        "all_rounds_pass": true,
+        "checks_all_true": true,
+        "cycle_summary": {
+          "sum_of_vector_medians": 125813353.0,
+          "min_vector_median": 1011435.0,
+          "max_vector_median": 1039805.0,
+          "max_cv": 0.0001987228309218117
+        }
+      },
+      "abc_pairing_t25": {
+        "samples": 20,
+        "A_cycles_median": 1031477.0,
+        "B_cycles_median": 18715515.75,
+        "C_cycles_median": 5563050.0,
+        "median_of_A_over_B": 0.05513647166314292,
+        "median_of_A_over_C": 0.18565523518066224,
+        "median_of_C_over_B": 0.2972258387209842,
+        "samples_C_faster_than_A": 0
+      }
+    },
+    "nmnist": {
+      "frozen_source": "acceptance\\tier2\\esp32_ann\\nmnist",
+      "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\nmnist_ann",
+      "build_patches": {
+        "board_upload.flash_size": "16MB",
+        "extern_c_headers": [
+          "include/ann_model.h",
+          "include/ann_vectors.h"
+        ]
+      },
+      "frozen_source_sha256": {
+        "acceptance\\tier2\\esp32_ann\\nmnist\\ann_vectors.npz": "d6b785cd9781d4012e3f454236a1ffe72641d5a7f0602b6669095ec2591ac8c9",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\host_selftest.c": "f660b604eec8ae2b6c069a44cb6f130db4d68024d08e352c9df282e732140572",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\include\\ann_model.h": "7326d92ee32eb606127d9d017e0ad4748d101b93b7b0f3130e574be25928cb99",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\include\\ann_vectors.h": "6ad8b3f47babe19cda4e9b89dcebc76b97889c0c2997b63a263a451eb90596b9",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\manifest.json": "ef1c3760cdefffae49fc992c9a30973db1673519c509ab78bd486b83f84b9698",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\model.tflite": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\platformio.ini": "c7a8e8be466e2781cd057598dd1d6f69138870ae6dbe5a53b782b079a55b6807",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_infer.c": "7aba20c436acc082baa3e3f635646d798b98745a05cbb62e9ca99862536febb3",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_model.c": "c1d0ffe4d2b3bc69dc9e3b558f16ec14d933453e0be625f5d5ffe88684b87f77",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\src\\ann_vectors.c": "f6206e4b650c6ed1eaed3f9ad227de83526a74005a10a32696704d800dedde6f",
+        "acceptance\\tier2\\esp32_ann\\nmnist\\src\\main.cpp": "39e90c5f710d6d11e69bfe33cf19ca430f7d52f1adf779e7182c9887f87b219b"
+      },
+      "size": {
+        "ram_used_bytes": 18432,
+        "flash_used_bytes": 701121,
+        "flash_partition_capacity_bytes": 3342336
+      },
+      "firmware": {
+        "bootloader.bin": {
+          "bytes": 14032,
+          "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+        },
+        "partitions.bin": {
+          "bytes": 3072,
+          "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+        },
+        "boot_app0.bin": {
+          "bytes": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        "firmware.bin": {
+          "bytes": 701488,
+          "sha256": "a82ed248cb9ca81e81c3d569c38a177277b1f2571e16edc842f32f68d94a461f"
+        },
+        "firmware.elf": {
+          "bytes": 7031192,
+          "sha256": "c13d3ae379162f6a6820595153e4a151dcf45e75c61897fdb6038ae6ec31513b"
+        }
+      },
+      "flash": {
+        "status": "PASS",
+        "mac": "<board-mac>",
+        "segments": [
+          {
+            "offset": 0,
+            "name": "bootloader.bin",
+            "path": "<local-path>",
+            "bytes": 14032,
+            "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+          },
+          {
+            "offset": 32768,
+            "name": "partitions.bin",
+            "path": "<local-path>",
+            "bytes": 3072,
+            "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+          },
+          {
+            "offset": 57344,
+            "name": "boot_app0.bin",
+            "path": "<local-path>",
+            "bytes": 8192,
+            "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+          },
+          {
+            "offset": 65536,
+            "name": "firmware.bin",
+            "path": "<local-path>",
+            "bytes": 701488,
+            "sha256": "a82ed248cb9ca81e81c3d569c38a177277b1f2571e16edc842f32f68d94a461f"
+          }
+        ],
+        "verify": [
+          {
+            "name": "bootloader.bin",
+            "offset": 0,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "partitions.bin",
+            "offset": 32768,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "boot_app0.bin",
+            "offset": 57344,
+            "returncode": 0,
+            "ok": true
+          },
+          {
+            "name": "firmware.bin",
+            "offset": 65536,
+            "returncode": 0,
+            "ok": true
+          }
+        ]
+      },
+      "selftest": {
+        "status": "PASS",
+        "rounds": 6,
+        "vectors": 122,
+        "all_rounds_pass": true,
+        "checks_all_true": true,
+        "cycle_summary": {
+          "sum_of_vector_medians": 408775489.5,
+          "min_vector_median": 3305282.0,
+          "max_vector_median": 3398525.0,
+          "max_cv": 0.00011977890412874841
+        }
+      },
+      "abc_pairing_t25": {
+        "samples": 20,
+        "A_cycles_median": 3338211.75,
+        "B_cycles_median": 63358251.0,
+        "C_cycles_median": 25628246.5,
+        "median_of_A_over_B": 0.05268837199484519,
+        "median_of_A_over_C": 0.13023655501631098,
+        "median_of_C_over_B": 0.40448911668056253,
+        "samples_C_faster_than_A": 0
+      }
+    }
+  },
+  "gates": {
+    "A_ann_board_selftest": "PASS_3_DATASETS_6_ROUNDS",
+    "A2_board_pairing": "PASS_SUPERVISOR_APPROVED",
+    "A2_full": "PASS",
+    "A5": "PENDING_CALIBRATION",
+    "A6": "PENDING_INDEPENDENT_IMAGES"
+  },
+  "board_access": "AUTHORIZED_FLASH_AND_SERIAL",
+  "limitations": [
+    "A and B/C were not interleaved; B/C come from the earlier same-board logs.",
+    "B/C measurement logs record 240 MHz but not the chip MAC; same-board identity rests on probe.log and this run's MAC check.",
+    "ANN timing covers ann_infer only, excluding UART, hashing, and vector checks.",
+    "The frozen ANN headers lacked extern C guards; guards were added only in the isolated build copy. Numeric C code was unchanged.",
+    "This is an ANN baseline result, not a full A2 pass; C never beats A in the paired samples."
+  ],
+  "a2_report": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/A2_INTERLEAVED_REPORT.json",
+  "note_on_gates": "A2 interleaved status is finalized in A2_INTERLEAVED_REPORT.json; this file remains the ANN-baseline summary."
+}

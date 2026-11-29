@@ -1,0 +1,883 @@
+{
+  "captured_at": "2026-11-26T02:19:15.102304+00:00",
+  "port": "COM8",
+  "baud": 115200,
+  "manifest": "acceptance/tier2/esp32_ann/shd/manifest.json",
+  "parsed": {
+    "clock_hz": 240000000,
+    "vectors": 122,
+    "runtime": "portable_int8_fc",
+    "rows": [
+      {
+        "name": "shd-syn-d00-l0",
+        "status": "PASS",
+        "cycles": 1029318,
+        "hash": 2254547184
+      },
+      {
+        "name": "shd-syn-d00-l1",
+        "status": "PASS",
+        "cycles": 1011435,
+        "hash": 2254547184
+      },
+      {
+        "name": "shd-syn-d00-l2",
+        "status": "PASS",
+        "cycles": 1015169,
+        "hash": 2254547184
+      },
+      {
+        "name": "shd-syn-d01-l0",
+        "status": "PASS",
+        "cycles": 1017954,
+        "hash": 1953115619
+      },
+      {
+        "name": "shd-syn-d01-l1",
+        "status": "PASS",
+        "cycles": 1019768,
+        "hash": 2459154177
+      },
+      {
+        "name": "shd-syn-d01-l2",
+        "status": "PASS",
+        "cycles": 1020116,
+        "hash": 4112275817
+      },
+      {
+        "name": "shd-syn-d02-l0",
+        "status": "PASS",
+        "cycles": 1028180,
+        "hash": 1480553857
+      },
+      {
+        "name": "shd-syn-d02-l1",
+        "status": "PASS",
+        "cycles": 1027343,
+        "hash": 864906790
+      },
+      {
+        "name": "shd-syn-d02-l2",
+        "status": "PASS",
+        "cycles": 1029461,
+        "hash": 3508402195
+      },
+      {
+        "name": "shd-syn-d03-l0",
+        "status": "PASS",
+        "cycles": 1031885,
+        "hash": 3173455957
+      },
+      {
+        "name": "shd-syn-d03-l1",
+        "status": "PASS",
+        "cycles": 1033619,
+        "hash": 1055927494
+      },
+      {
+        "name": "shd-syn-d03-l2",
+        "status": "PASS",
+        "cycles": 1036520,
+        "hash": 3480289726
+      },
+      {
+        "name": "shd-syn-d04-l0",
+        "status": "PASS",
+        "cycles": 1038128,
+        "hash": 331422217
+      },
+      {
+        "name": "shd-syn-d04-l1",
+        "status": "PASS",
+        "cycles": 1037288,
+        "hash": 2428749906
+      },
+      {
+        "name": "shd-syn-d04-l2",
+        "status": "PASS",
+        "cycles": 1034831,
+        "hash": 1178662526
+      },
+      {
+        "name": "shd-syn-d05-l0",
+        "status": "PASS",
+        "cycles": 1034021,
+        "hash": 3281369310
+      },
+      {
+        "name": "shd-syn-d05-l1",
+        "status": "PASS",
+        "cycles": 1036832,
+        "hash": 2417052469
+      },
+      {
+        "name": "shd-syn-d05-l2",
+        "status": "PASS",
+        "cycles": 1035077,
+        "hash": 956990374
+      },
+      {
+        "name": "shd-syn-d06-l0",
+        "status": "PASS",
+        "cycles": 1035179,
+        "hash": 1055929940
+      },
+      {
+        "name": "shd-syn-d06-l1",
+        "status": "PASS",
+        "cycles": 1036424,
+        "hash": 1055929940
+      },
+      {
+        "name": "shd-syn-d06-l2",
+        "status": "PASS",
+        "cycles": 1038038,
+        "hash": 1882419128
+      },
+      {
+        "name": "shd-syn-d07-l0",
+        "status": "PASS",
+        "cycles": 1037369,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d07-l1",
+        "status": "PASS",
+        "cycles": 1034378,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d07-l2",
+        "status": "PASS",
+        "cycles": 1033697,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d08-l0",
+        "status": "PASS",
+        "cycles": 1035512,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d08-l1",
+        "status": "PASS",
+        "cycles": 1034087,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d08-l2",
+        "status": "PASS",
+        "cycles": 1036922,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d09-l0",
+        "status": "PASS",
+        "cycles": 1037078,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d09-l1",
+        "status": "PASS",
+        "cycles": 1038686,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d09-l2",
+        "status": "PASS",
+        "cycles": 1038413,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d10-l0",
+        "status": "PASS",
+        "cycles": 1034918,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d10-l1",
+        "status": "PASS",
+        "cycles": 1033577,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d10-l2",
+        "status": "PASS",
+        "cycles": 1034102,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d11-l0",
+        "status": "PASS",
+        "cycles": 1034177,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d11-l1",
+        "status": "PASS",
+        "cycles": 1035139,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d11-l2",
+        "status": "PASS",
+        "cycles": 1037117,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d12-l0",
+        "status": "PASS",
+        "cycles": 1039805,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d12-l1",
+        "status": "PASS",
+        "cycles": 1036010,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d12-l2",
+        "status": "PASS",
+        "cycles": 1034093,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d13-l0",
+        "status": "PASS",
+        "cycles": 1036121,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d13-l1",
+        "status": "PASS",
+        "cycles": 1034993,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-syn-d13-l2",
+        "status": "PASS",
+        "cycles": 1035866,
+        "hash": 3518445877
+      },
+      {
+        "name": "shd-00-T04",
+        "status": "PASS",
+        "cycles": 1025375,
+        "hash": 677519989
+      },
+      {
+        "name": "shd-00-T08",
+        "status": "PASS",
+        "cycles": 1030310,
+        "hash": 3327061310
+      },
+      {
+        "name": "shd-00-T16",
+        "status": "PASS",
+        "cycles": 1035008,
+        "hash": 3581524510
+      },
+      {
+        "name": "shd-00-T25",
+        "status": "PASS",
+        "cycles": 1031462,
+        "hash": 2813799300
+      },
+      {
+        "name": "shd-01-T04",
+        "status": "PASS",
+        "cycles": 1026326,
+        "hash": 509526586
+      },
+      {
+        "name": "shd-01-T08",
+        "status": "PASS",
+        "cycles": 1029621,
+        "hash": 3023039684
+      },
+      {
+        "name": "shd-01-T16",
+        "status": "PASS",
+        "cycles": 1028571,
+        "hash": 517638836
+      },
+      {
+        "name": "shd-01-T25",
+        "status": "PASS",
+        "cycles": 1029636,
+        "hash": 1642002653
+      },
+      {
+        "name": "shd-02-T04",
+        "status": "PASS",
+        "cycles": 1029200,
+        "hash": 2457077359
+      },
+      {
+        "name": "shd-02-T08",
+        "status": "PASS",
+        "cycles": 1032326,
+        "hash": 3220876544
+      },
+      {
+        "name": "shd-02-T16",
+        "status": "PASS",
+        "cycles": 1034339,
+        "hash": 2823873359
+      },
+      {
+        "name": "shd-02-T25",
+        "status": "PASS",
+        "cycles": 1031873,
+        "hash": 629123196
+      },
+      {
+        "name": "shd-03-T04",
+        "status": "PASS",
+        "cycles": 1026231,
+        "hash": 3195451453
+      },
+      {
+        "name": "shd-03-T08",
+        "status": "PASS",
+        "cycles": 1030192,
+        "hash": 632448944
+      },
+      {
+        "name": "shd-03-T16",
+        "status": "PASS",
+        "cycles": 1030038,
+        "hash": 2971673686
+      },
+      {
+        "name": "shd-03-T25",
+        "status": "PASS",
+        "cycles": 1030647,
+        "hash": 33529283
+      },
+      {
+        "name": "shd-04-T04",
+        "status": "PASS",
+        "cycles": 1030091,
+        "hash": 154682793
+      },
+      {
+        "name": "shd-04-T08",
+        "status": "PASS",
+        "cycles": 1032045,
+        "hash": 4096006338
+      },
+      {
+        "name": "shd-04-T16",
+        "status": "PASS",
+        "cycles": 1034258,
+        "hash": 1349240878
+      },
+      {
+        "name": "shd-04-T25",
+        "status": "PASS",
+        "cycles": 1030889,
+        "hash": 3086480991
+      },
+      {
+        "name": "shd-05-T04",
+        "status": "PASS",
+        "cycles": 1025905,
+        "hash": 3602917448
+      },
+      {
+        "name": "shd-05-T08",
+        "status": "PASS",
+        "cycles": 1027828,
+        "hash": 3065798655
+      },
+      {
+        "name": "shd-05-T16",
+        "status": "PASS",
+        "cycles": 1029692,
+        "hash": 4074462431
+      },
+      {
+        "name": "shd-05-T25",
+        "status": "PASS",
+        "cycles": 1027220,
+        "hash": 3195355304
+      },
+      {
+        "name": "shd-06-T04",
+        "status": "PASS",
+        "cycles": 1027388,
+        "hash": 2873163683
+      },
+      {
+        "name": "shd-06-T08",
+        "status": "PASS",
+        "cycles": 1030628,
+        "hash": 3035153609
+      },
+      {
+        "name": "shd-06-T16",
+        "status": "PASS",
+        "cycles": 1032626,
+        "hash": 1814381008
+      },
+      {
+        "name": "shd-06-T25",
+        "status": "PASS",
+        "cycles": 1031942,
+        "hash": 1108468746
+      },
+      {
+        "name": "shd-07-T04",
+        "status": "PASS",
+        "cycles": 1025153,
+        "hash": 1388373346
+      },
+      {
+        "name": "shd-07-T08",
+        "status": "PASS",
+        "cycles": 1027511,
+        "hash": 525547058
+      },
+      {
+        "name": "shd-07-T16",
+        "status": "PASS",
+        "cycles": 1031477,
+        "hash": 3949548838
+      },
+      {
+        "name": "shd-07-T25",
+        "status": "PASS",
+        "cycles": 1031060,
+        "hash": 2595513367
+      },
+      {
+        "name": "shd-08-T04",
+        "status": "PASS",
+        "cycles": 1033393,
+        "hash": 3183980304
+      },
+      {
+        "name": "shd-08-T08",
+        "status": "PASS",
+        "cycles": 1038074,
+        "hash": 3965657941
+      },
+      {
+        "name": "shd-08-T16",
+        "status": "PASS",
+        "cycles": 1037708,
+        "hash": 948306504
+      },
+      {
+        "name": "shd-08-T25",
+        "status": "PASS",
+        "cycles": 1034777,
+        "hash": 3695713553
+      },
+      {
+        "name": "shd-09-T04",
+        "status": "PASS",
+        "cycles": 1029550,
+        "hash": 1297170409
+      },
+      {
+        "name": "shd-09-T08",
+        "status": "PASS",
+        "cycles": 1030849,
+        "hash": 2344747503
+      },
+      {
+        "name": "shd-09-T16",
+        "status": "PASS",
+        "cycles": 1033150,
+        "hash": 430499426
+      },
+      {
+        "name": "shd-09-T25",
+        "status": "PASS",
+        "cycles": 1031239,
+        "hash": 1222369690
+      },
+      {
+        "name": "shd-10-T04",
+        "status": "PASS",
+        "cycles": 1026413,
+        "hash": 3420476727
+      },
+      {
+        "name": "shd-10-T08",
+        "status": "PASS",
+        "cycles": 1031556,
+        "hash": 2859101725
+      },
+      {
+        "name": "shd-10-T16",
+        "status": "PASS",
+        "cycles": 1030074,
+        "hash": 1591610201
+      },
+      {
+        "name": "shd-10-T25",
+        "status": "PASS",
+        "cycles": 1027893,
+        "hash": 1025205244
+      },
+      {
+        "name": "shd-11-T04",
+        "status": "PASS",
+        "cycles": 1028530,
+        "hash": 638741598
+      },
+      {
+        "name": "shd-11-T08",
+        "status": "PASS",
+        "cycles": 1028513,
+        "hash": 2513535241
+      },
+      {
+        "name": "shd-11-T16",
+        "status": "PASS",
+        "cycles": 1029668,
+        "hash": 1702081900
+      },
+      {
+        "name": "shd-11-T25",
+        "status": "PASS",
+        "cycles": 1031045,
+        "hash": 1120755938
+      },
+      {
+        "name": "shd-12-T04",
+        "status": "PASS",
+        "cycles": 1021664,
+        "hash": 2793360171
+      },
+      {
+        "name": "shd-12-T08",
+        "status": "PASS",
+        "cycles": 1030927,
+        "hash": 379741107
+      },
+      {
+        "name": "shd-12-T16",
+        "status": "PASS",
+        "cycles": 1033519,
+        "hash": 2025965322
+      },
+      {
+        "name": "shd-12-T25",
+        "status": "PASS",
+        "cycles": 1031986,
+        "hash": 1485449497
+      },
+      {
+        "name": "shd-13-T04",
+        "status": "PASS",
+        "cycles": 1028397,
+        "hash": 2327181925
+      },
+      {
+        "name": "shd-13-T08",
+        "status": "PASS",
+        "cycles": 1028020,
+        "hash": 2978528373
+      },
+      {
+        "name": "shd-13-T16",
+        "status": "PASS",
+        "cycles": 1032978,
+        "hash": 1117193882
+      },
+      {
+        "name": "shd-13-T25",
+        "status": "PASS",
+        "cycles": 1035036,
+        "hash": 2269032388
+      },
+      {
+        "name": "shd-14-T04",
+        "status": "PASS",
+        "cycles": 1026539,
+        "hash": 1707703976
+      },
+      {
+        "name": "shd-14-T08",
+        "status": "PASS",
+        "cycles": 1032456,
+        "hash": 2410079453
+      },
+      {
+        "name": "shd-14-T16",
+        "status": "PASS",
+        "cycles": 1036953,
+        "hash": 870009134
+      },
+      {
+        "name": "shd-14-T25",
+        "status": "PASS",
+        "cycles": 1032582,
+        "hash": 2468195462
+      },
+      {
+        "name": "shd-15-T04",
+        "status": "PASS",
+        "cycles": 1028390,
+        "hash": 486879878
+      },
+      {
+        "name": "shd-15-T08",
+        "status": "PASS",
+        "cycles": 1028844,
+        "hash": 1638518847
+      },
+      {
+        "name": "shd-15-T16",
+        "status": "PASS",
+        "cycles": 1030289,
+        "hash": 1247088089
+      },
+      {
+        "name": "shd-15-T25",
+        "status": "PASS",
+        "cycles": 1032329,
+        "hash": 402964535
+      },
+      {
+        "name": "shd-16-T04",
+        "status": "PASS",
+        "cycles": 1031891,
+        "hash": 2182661866
+      },
+      {
+        "name": "shd-16-T08",
+        "status": "PASS",
+        "cycles": 1033886,
+        "hash": 231286652
+      },
+      {
+        "name": "shd-16-T16",
+        "status": "PASS",
+        "cycles": 1035410,
+        "hash": 1571510988
+      },
+      {
+        "name": "shd-16-T25",
+        "status": "PASS",
+        "cycles": 1031492,
+        "hash": 3165782970
+      },
+      {
+        "name": "shd-17-T04",
+        "status": "PASS",
+        "cycles": 1024673,
+        "hash": 400454390
+      },
+      {
+        "name": "shd-17-T08",
+        "status": "PASS",
+        "cycles": 1027721,
+        "hash": 4222878617
+      },
+      {
+        "name": "shd-17-T16",
+        "status": "PASS",
+        "cycles": 1026731,
+        "hash": 3803233991
+      },
+      {
+        "name": "shd-17-T25",
+        "status": "PASS",
+        "cycles": 1026891,
+        "hash": 4018392217
+      },
+      {
+        "name": "shd-18-T04",
+        "status": "PASS",
+        "cycles": 1030294,
+        "hash": 1580514070
+      },
+      {
+        "name": "shd-18-T08",
+        "status": "PASS",
+        "cycles": 1031395,
+        "hash": 2952007664
+      },
+      {
+        "name": "shd-18-T16",
+        "status": "PASS",
+        "cycles": 1035322,
+        "hash": 3009955799
+      },
+      {
+        "name": "shd-18-T25",
+        "status": "PASS",
+        "cycles": 1032383,
+        "hash": 2972142620
+      },
+      {
+        "name": "shd-19-T04",
+        "status": "PASS",
+        "cycles": 1025129,
+        "hash": 3405486374
+      },
+      {
+        "name": "shd-19-T08",
+        "status": "PASS",
+        "cycles": 1029026,
+        "hash": 308558784
+      },
+      {
+        "name": "shd-19-T16",
+        "status": "PASS",
+        "cycles": 1030623,
+        "hash": 3827323837
+      },
+      {
+        "name": "shd-19-T25",
+        "status": "PASS",
+        "cycles": 1031631,
+        "hash": 580999386
+      }
+    ],
+    "summary": {
+      "status": "PASS",
+      "passed": 122,
+      "total": 122
+    }
+  },
+  "checks": {
+    "clock_240mhz": true,
+    "vector_count_matches": true,
+    "all_rows_pass": true,
+    "all_hashes_match": true,
+    "summary_pass": true,
+    "no_duplicate_names": true
+  },
+  "status": "PASS",
+  "cycles": {
+    "shd-syn-d00-l0": 1029318,
+    "shd-syn-d00-l1": 1011435,
+    "shd-syn-d00-l2": 1015169,
+    "shd-syn-d01-l0": 1017954,
+    "shd-syn-d01-l1": 1019768,
+    "shd-syn-d01-l2": 1020116,
+    "shd-syn-d02-l0": 1028180,
+    "shd-syn-d02-l1": 1027343,
+    "shd-syn-d02-l2": 1029461,
+    "shd-syn-d03-l0": 1031885,
+    "shd-syn-d03-l1": 1033619,
+    "shd-syn-d03-l2": 1036520,
+    "shd-syn-d04-l0": 1038128,
+    "shd-syn-d04-l1": 1037288,
+    "shd-syn-d04-l2": 1034831,
+    "shd-syn-d05-l0": 1034021,
+    "shd-syn-d05-l1": 1036832,
+    "shd-syn-d05-l2": 1035077,
+    "shd-syn-d06-l0": 1035179,
+    "shd-syn-d06-l1": 1036424,
+    "shd-syn-d06-l2": 1038038,
+    "shd-syn-d07-l0": 1037369,
+    "shd-syn-d07-l1": 1034378,
+    "shd-syn-d07-l2": 1033697,
+    "shd-syn-d08-l0": 1035512,
+    "shd-syn-d08-l1": 1034087,
+    "shd-syn-d08-l2": 1036922,
+    "shd-syn-d09-l0": 1037078,
+    "shd-syn-d09-l1": 1038686,
+    "shd-syn-d09-l2": 1038413,
+    "shd-syn-d10-l0": 1034918,
+    "shd-syn-d10-l1": 1033577,
+    "shd-syn-d10-l2": 1034102,
+    "shd-syn-d11-l0": 1034177,
+    "shd-syn-d11-l1": 1035139,
+    "shd-syn-d11-l2": 1037117,
+    "shd-syn-d12-l0": 1039805,
+    "shd-syn-d12-l1": 1036010,
+    "shd-syn-d12-l2": 1034093,
+    "shd-syn-d13-l0": 1036121,
+    "shd-syn-d13-l1": 1034993,
+    "shd-syn-d13-l2": 1035866,
+    "shd-00-T04": 1025375,
+    "shd-00-T08": 1030310,
+    "shd-00-T16": 1035008,
+    "shd-00-T25": 1031462,
+    "shd-01-T04": 1026326,
+    "shd-01-T08": 1029621,
+    "shd-01-T16": 1028571,
+    "shd-01-T25": 1029636,
+    "shd-02-T04": 1029200,
+    "shd-02-T08": 1032326,
+    "shd-02-T16": 1034339,
+    "shd-02-T25": 1031873,
+    "shd-03-T04": 1026231,
+    "shd-03-T08": 1030192,
+    "shd-03-T16": 1030038,
+    "shd-03-T25": 1030647,
+    "shd-04-T04": 1030091,
+    "shd-04-T08": 1032045,
+    "shd-04-T16": 1034258,
+    "shd-04-T25": 1030889,
+    "shd-05-T04": 1025905,
+    "shd-05-T08": 1027828,
+    "shd-05-T16": 1029692,
+    "shd-05-T25": 1027220,
+    "shd-06-T04": 1027388,
+    "shd-06-T08": 1030628,
+    "shd-06-T16": 1032626,
+    "shd-06-T25": 1031942,
+    "shd-07-T04": 1025153,
+    "shd-07-T08": 1027511,
+    "shd-07-T16": 1031477,
+    "shd-07-T25": 1031060,
+    "shd-08-T04": 1033393,
+    "shd-08-T08": 1038074,
+    "shd-08-T16": 1037708,
+    "shd-08-T25": 1034777,
+    "shd-09-T04": 1029550,
+    "shd-09-T08": 1030849,
+    "shd-09-T16": 1033150,
+    "shd-09-T25": 1031239,
+    "shd-10-T04": 1026413,
+    "shd-10-T08": 1031556,
+    "shd-10-T16": 1030074,
+    "shd-10-T25": 1027893,
+    "shd-11-T04": 1028530,
+    "shd-11-T08": 1028513,
+    "shd-11-T16": 1029668,
+    "shd-11-T25": 1031045,
+    "shd-12-T04": 1021664,
+    "shd-12-T08": 1030927,
+    "shd-12-T16": 1033519,
+    "shd-12-T25": 1031986,
+    "shd-13-T04": 1028397,
+    "shd-13-T08": 1028020,
+    "shd-13-T16": 1032978,
+    "shd-13-T25": 1035036,
+    "shd-14-T04": 1026539,
+    "shd-14-T08": 1032456,
+    "shd-14-T16": 1036953,
+    "shd-14-T25": 1032582,
+    "shd-15-T04": 1028390,
+    "shd-15-T08": 1028844,
+    "shd-15-T16": 1030289,
+    "shd-15-T25": 1032329,
+    "shd-16-T04": 1031891,
+    "shd-16-T08": 1033886,
+    "shd-16-T16": 1035410,
+    "shd-16-T25": 1031492,
+    "shd-17-T04": 1024673,
+    "shd-17-T08": 1027721,
+    "shd-17-T16": 1026731,
+    "shd-17-T25": 1026891,
+    "shd-18-T04": 1030294,
+    "shd-18-T08": 1031395,
+    "shd-18-T16": 1035322,
+    "shd-18-T25": 1032383,
+    "shd-19-T04": 1025129,
+    "shd-19-T08": 1029026,
+    "shd-19-T16": 1030623,
+    "shd-19-T25": 1031631
+  }
+}

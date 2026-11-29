@@ -1,0 +1,18 @@
+{
+  "dataset": "shd",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a4_shd",
+  "cases": 80,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "input_source": "acceptance/tier2/inputs/prefix/shd.npz",
+  "input_sha256": "7319e158090047416dcd1eddb2b3b9e7320eeefc408a4bfc36b6eb890bdb7eb9",
+  "kernel_patch": "runtime steps parameter; T=25 semantics unchanged",
+  "copied_sha256": {
+    "<local-path>": "45c952945ff7ad3dff8b4726db1b13b83440f6199c958228d7d965c47f2136e4",
+    "<local-path>": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d"
+  }
+}

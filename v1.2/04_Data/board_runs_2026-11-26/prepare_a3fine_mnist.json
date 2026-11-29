@@ -1,0 +1,115 @@
+{
+  "dataset": "mnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a3fine_mnist",
+  "cases": 12,
+  "densities_bp": [
+    9550,
+    9600,
+    9650,
+    9700
+  ],
+  "layouts": 3,
+  "rounds": 6,
+  "input_manifest": [
+    {
+      "case": "r9550-layout-1",
+      "rate_bp": 9550,
+      "cells_per_step": 749,
+      "actual_r": 0.9553571428571429,
+      "bytes": 2450,
+      "sha256": "74c22ee715b936a89e7d99fc193e9f676385cded895cdc7af010d6dfcc4d378a"
+    },
+    {
+      "case": "r9550-layout-2",
+      "rate_bp": 9550,
+      "cells_per_step": 749,
+      "actual_r": 0.9553571428571429,
+      "bytes": 2450,
+      "sha256": "f76e0327ef9b4379e8283c74be08adb4d4cc68a492bda1ab5c0a1501a74f4ae4"
+    },
+    {
+      "case": "r9550-layout-3",
+      "rate_bp": 9550,
+      "cells_per_step": 749,
+      "actual_r": 0.9553571428571429,
+      "bytes": 2450,
+      "sha256": "b2ecec5eedd2c3aa8daa9db030e14a46567bab7d355f48717463faf1da4c72e6"
+    },
+    {
+      "case": "r9600-layout-1",
+      "rate_bp": 9600,
+      "cells_per_step": 753,
+      "actual_r": 0.9604591836734694,
+      "bytes": 2450,
+      "sha256": "fc37813b2dab1e2b1736c082ab13973dd4796093d5b877a001be4db909f39ee4"
+    },
+    {
+      "case": "r9600-layout-2",
+      "rate_bp": 9600,
+      "cells_per_step": 753,
+      "actual_r": 0.9604591836734694,
+      "bytes": 2450,
+      "sha256": "cd6b6895ef1cecbd1ad749684a06bb896feea485b58eb5514df31883f8dbc652"
+    },
+    {
+      "case": "r9600-layout-3",
+      "rate_bp": 9600,
+      "cells_per_step": 753,
+      "actual_r": 0.9604591836734694,
+      "bytes": 2450,
+      "sha256": "c9eb038386ea4e55b900fc027495dcace0aafab670faf0a3d7ae47216fcbbc56"
+    },
+    {
+      "case": "r9650-layout-1",
+      "rate_bp": 9650,
+      "cells_per_step": 757,
+      "actual_r": 0.9655612244897959,
+      "bytes": 2450,
+      "sha256": "8faba4327db8a952099ae8f901909f5fd36d75a7da10189d795000233197a023"
+    },
+    {
+      "case": "r9650-layout-2",
+      "rate_bp": 9650,
+      "cells_per_step": 757,
+      "actual_r": 0.9655612244897959,
+      "bytes": 2450,
+      "sha256": "3f9afbc9c1ee98523c324a6d755761b25f18631bda74972e919706f1022b0b73"
+    },
+    {
+      "case": "r9650-layout-3",
+      "rate_bp": 9650,
+      "cells_per_step": 757,
+      "actual_r": 0.9655612244897959,
+      "bytes": 2450,
+      "sha256": "ff4de4d3ff26296b8ad8d94c7674e31a544574b3c2fc33a91a56ebc5d2939e6d"
+    },
+    {
+      "case": "r9700-layout-1",
+      "rate_bp": 9700,
+      "cells_per_step": 760,
+      "actual_r": 0.9693877551020408,
+      "bytes": 2450,
+      "sha256": "f789bcfcfee0da7467a8fb98c0f9b64a921c5300be678b7b4221f3fc7d4ac190"
+    },
+    {
+      "case": "r9700-layout-2",
+      "rate_bp": 9700,
+      "cells_per_step": 760,
+      "actual_r": 0.9693877551020408,
+      "bytes": 2450,
+      "sha256": "702e7d62dd1caee4a79e3c67d067ab1e57fd3b0799cbe6de83c94a55ff589a1b"
+    },
+    {
+      "case": "r9700-layout-3",
+      "rate_bp": 9700,
+      "cells_per_step": 760,
+      "actual_r": 0.9693877551020408,
+      "bytes": 2450,
+      "sha256": "a102ab34e4c68bd49caa9acdec83529635456c0ce12a439f11d1b24a102f2f36"
+    }
+  ],
+  "copied_sha256": {
+    "<local-path>": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+    "<local-path>": "caeeb9a9552b1d0fd22c3073fc5b1bd8812784727b6d5fdb7cb09b95e8ff716c"
+  }
+}

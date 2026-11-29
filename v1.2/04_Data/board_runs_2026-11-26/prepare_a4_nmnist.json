@@ -1,0 +1,18 @@
+{
+  "dataset": "nmnist",
+  "build_dir": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\build\\a4_nmnist",
+  "cases": 80,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "input_source": "acceptance/tier2/inputs/prefix/nmnist.npz",
+  "input_sha256": "cebfa7ed4ace2dc473988ef579673192bc891771c2ef53512984ee7b3fe9f8e1",
+  "kernel_patch": "runtime steps parameter; T=25 semantics unchanged",
+  "copied_sha256": {
+    "<local-path>": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+    "<local-path>": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d"
+  }
+}

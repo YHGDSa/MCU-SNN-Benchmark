@@ -1,0 +1,19 @@
+{
+  "dataset": "nmnist",
+  "levels": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.975,
+    0.98,
+    0.99,
+    1.0
+  ],
+  "cases": 30,
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a5_nmnist\\stm32_a5.bin",
+  "bytes": 521736,
+  "sha256": "083133004c406e218e7e45b90927c4fa40681e0b8e0d69cc644bb81690ff69b1"
+}

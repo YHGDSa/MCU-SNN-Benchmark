@@ -1,0 +1,252 @@
+{
+  "run_id": "CIE6053-A3-FINE-SCAN-ESP32-2026-11-26",
+  "generated_at": "2026-11-26T05:29:06.200732+00:00",
+  "datasets": {
+    "mnist": {
+      "density_C_over_B": {
+        "0": 0.0052794591230772665,
+        "100": 0.08408522526107391,
+        "500": 0.09355035712447912,
+        "1000": 0.1027458677916421,
+        "2500": 0.25903375533482803,
+        "5000": 0.5767139336211125,
+        "7500": 0.8266053357998324,
+        "9000": 0.976082171540222,
+        "9500": 0.9987127429794567,
+        "9550": 0.9984183299118561,
+        "9600": 0.9987821030736577,
+        "9650": 0.9991873233906572,
+        "9700": 0.9994935571642839,
+        "9750": 1.000712239226905,
+        "9800": 1.000981270545908,
+        "9900": 1.0019321188484411,
+        "9990": 1.0025803982120924,
+        "10000": 1.0026476494873513
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9994935571642839,
+          "upper_C_over_B": 1.000712239226905
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9995604827586769,
+            "upper_C_over_B": 1.0005186268647763
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9994935571642839,
+            "upper_C_over_B": 1.0007600923276516
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9993999143133949,
+            "upper_C_over_B": 1.0008396171971612
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9700,
+        9750
+      ],
+      "layout_bracket_envelope_width_pp": 0.5,
+      "density_bracket_within_1pp": true,
+      "stable": true,
+      "fine_scan_status": "STABLE",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_mnist.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_mnist.csv"
+      }
+    },
+    "shd": {
+      "density_C_over_B": {
+        "0": 0.007078756071745583,
+        "100": 0.06246444770974056,
+        "500": 0.082449872803309,
+        "1000": 0.10332995044563771,
+        "2500": 0.20538514920967793,
+        "5000": 0.3834738112649741,
+        "7500": 0.7072370702771732,
+        "9000": 0.981360467144198,
+        "9500": 0.999441201763751,
+        "9550": 1.0000257716393666,
+        "9600": 1.0006069625717886,
+        "9650": 1.00106203712149,
+        "9700": 1.0013557251285803,
+        "9750": 1.0017695817885353,
+        "9800": 1.002127921072344,
+        "9900": 1.0030353032600698,
+        "9990": 1.0038703622832466,
+        "10000": 1.0039514504884366
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9500,
+          "upper_rate_bp": 9550,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.999441201763751,
+          "upper_C_over_B": 1.0000257716393666
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9999297298693022,
+            "upper_C_over_B": 1.000565420066924
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9550,
+            "upper_rate_bp": 9600,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9979224731915872,
+            "upper_C_over_B": 1.0006069625717886
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9500,
+            "upper_rate_bp": 9550,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9996050951653934,
+            "upper_C_over_B": 1.0000687502467842
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9500,
+        9600
+      ],
+      "layout_bracket_envelope_width_pp": 1.0,
+      "density_bracket_within_1pp": true,
+      "stable": true,
+      "fine_scan_status": "STABLE",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_shd.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_shd.csv"
+      }
+    },
+    "nmnist": {
+      "density_C_over_B": {
+        "0": 0.0036524921032632883,
+        "100": 0.03206421833119416,
+        "500": 0.046654153927172516,
+        "1000": 0.07726984001233055,
+        "2500": 0.24268975030652704,
+        "5000": 0.5289022220079944,
+        "7500": 0.7789505714780632,
+        "9000": 0.929019016378446,
+        "9500": 0.9787399775891358,
+        "9550": 0.984028396296412,
+        "9600": 0.9891485133229583,
+        "9650": 0.9940271666596453,
+        "9700": 0.9991765175397482,
+        "9750": 1.002355358560793,
+        "9800": 1.0027471672334396,
+        "9900": 1.003593406365483,
+        "9990": 1.0043505284695862,
+        "10000": 1.004449536945084
+      },
+      "density_brackets": [
+        {
+          "lower_rate_bp": 9700,
+          "upper_rate_bp": 9750,
+          "width_percentage_points": 0.5,
+          "lower_C_over_B": 0.9991765175397482,
+          "upper_C_over_B": 1.002355358560793
+        }
+      ],
+      "layout_brackets": {
+        "1": [
+          {
+            "lower_rate_bp": 9000,
+            "upper_rate_bp": 9500,
+            "width_percentage_points": 5.0,
+            "lower_C_over_B": 0.996159699620555,
+            "upper_C_over_B": 1.000407122550867
+          }
+        ],
+        "2": [
+          {
+            "lower_rate_bp": 9800,
+            "upper_rate_bp": 9900,
+            "width_percentage_points": 1.0,
+            "lower_C_over_B": 0.9963778428033523,
+            "upper_C_over_B": 1.0035985350972116
+          }
+        ],
+        "3": [
+          {
+            "lower_rate_bp": 9700,
+            "upper_rate_bp": 9750,
+            "width_percentage_points": 0.5,
+            "lower_C_over_B": 0.9991295016860838,
+            "upper_C_over_B": 1.002344402685456
+          }
+        ]
+      },
+      "layout_bracket_envelope_bp": [
+        9000,
+        9900
+      ],
+      "layout_bracket_envelope_width_pp": 9.0,
+      "density_bracket_within_1pp": true,
+      "stable": false,
+      "fine_scan_status": "UNRESOLVED_LAYOUT_DEPENDENT",
+      "sources": {
+        "full_grid": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3grid_nmnist.csv",
+        "fine_scan": "acceptance/tier2/a5_a6_prep/board_runs_2026-11-26/a3fine_nmnist.csv"
+      }
+    }
+  },
+  "ESP32_A3_FINE_SCAN": "COMPLETE_WITH_NMNIST_UNRESOLVED_LAYOUT_DEPENDENT",
+  "ESP32_A3_FULL": "COMPLETE_WITH_NMNIST_UNRESOLVED_LAYOUT_DEPENDENT",
+  "A3_dual_platform": "PENDING_A3_BOTH_PLATFORMS",
+  "stm32_status": "BLOCKED_HARDWARE_REMOVED_BY_USER",
+  "checks": {
+    "three_datasets_measured": true,
+    "fine_scan_4_densities_12_cases_6_rounds": true,
+    "fine_scan_outputs_equal": true,
+    "mnist_stable": true,
+    "shd_stable": true,
+    "nmnist_layout_dependent_disclosed": true,
+    "stm32_blocked": true
+  },
+  "limitations": [
+    "MNIST and SHD close with layout-bracket envelopes <=1pp; N-MNIST does not.",
+    "N-MNIST layout 1 crosses between 90-95%, layout 2 between 98-99%, layout 3 between 97-97.5%; no common 1pp window exists.",
+    "Fine scan uses the same three layout modes and production kernel as the full grid.",
+    "STM32 remains BLOCKED_HARDWARE_REMOVED_BY_USER; the dual-platform A3 gate stays pending."
+  ],
+  "timing_hygiene": {
+    "A3_fine_scan": {
+      "mnist": "STABLE",
+      "shd": "STABLE",
+      "nmnist": "STABLE"
+    },
+    "bracket_note": "Fine-scan timing is stable; brackets remain layout-set sensitivity, not all-random reproduction.",
+    "audit": "A4_A3_CACHE_HYGIENE_AUDIT.json",
+    "audit_sha256": "47a74251b26d20059f465cf948e2dc72fe318d8bd2214aa119f3c1ee546e6485",
+    "threshold_pct": 1.0
+  }
+}

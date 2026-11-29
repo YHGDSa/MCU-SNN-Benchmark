@@ -1,0 +1,115 @@
+{
+  "run_id": "CIE6053-A4-STM32-NMNIST-2026-11-26",
+  "dataset": "nmnist",
+  "platform": "STM32F407VGT6",
+  "clock_hz": 168000000,
+  "cases": 80,
+  "rounds": 6,
+  "status": "PASS",
+  "checks": {
+    "start_present": true,
+    "summary_pass": true,
+    "row_count_expected": true,
+    "four_T_values": true,
+    "six_rounds": true,
+    "order_alternates": true,
+    "all_match_pass": true,
+    "all_expected_pass": true,
+    "cycles_positive": true,
+    "bc_hashes_equal": true,
+    "hash_stable": true
+  },
+  "A_source": "frozen STM32 A2 ANN median cycles (handoff/artifacts/stm32_nmnist_results/summary.csv)",
+  "per_T": {
+    "4": {
+      "samples": 20,
+      "A_median_cycles": 428849.5,
+      "B_median_cycles": 6831865.0,
+      "C_median_cycles": 441705.75,
+      "median_of_A_over_B": 0.06277195172913985,
+      "median_of_A_over_C": 0.9719174306096527,
+      "median_of_C_over_B": 0.0646539923533572,
+      "s_range": [
+        0.041089965397923874,
+        0.3568339100346021
+      ],
+      "r_range": [
+        0.010272491349480968,
+        0.08920847750865052
+      ],
+      "desktop_snn_accuracy": 0.527,
+      "desktop_ann_accuracy": 0.3459,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120
+    },
+    "8": {
+      "samples": 20,
+      "A_median_cycles": 428849.5,
+      "B_median_cycles": 13652511.0,
+      "C_median_cycles": 761105.0,
+      "median_of_A_over_B": 0.03141176740310492,
+      "median_of_A_over_C": 0.5642666097403417,
+      "median_of_C_over_B": 0.0557485393163923,
+      "s_range": [
+        0.13365051903114186,
+        0.5384948096885813
+      ],
+      "r_range": [
+        0.016706314878892733,
+        0.06731185121107267
+      ],
+      "desktop_snn_accuracy": 0.7532,
+      "desktop_ann_accuracy": 0.4476,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120
+    },
+    "16": {
+      "samples": 20,
+      "A_median_cycles": 428849.5,
+      "B_median_cycles": 27293753.0,
+      "C_median_cycles": 1509528.0,
+      "median_of_A_over_B": 0.015712368321067108,
+      "median_of_A_over_C": 0.28410804358253944,
+      "median_of_C_over_B": 0.05530689560760005,
+      "s_range": [
+        0.3274221453287197,
+        1.0614186851211074
+      ],
+      "r_range": [
+        0.020463884083044982,
+        0.06633866782006921
+      ],
+      "desktop_snn_accuracy": 0.9059,
+      "desktop_ann_accuracy": 0.7342,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120
+    },
+    "25": {
+      "samples": 20,
+      "A_median_cycles": 428849.5,
+      "B_median_cycles": 42640158.0,
+      "C_median_cycles": 2094230.0,
+      "median_of_A_over_B": 0.010057408792905627,
+      "median_of_A_over_C": 0.20480321591030498,
+      "median_of_C_over_B": 0.04911425900728314,
+      "s_range": [
+        0.5272491349480969,
+        1.4359861591695502
+      ],
+      "r_range": [
+        0.021089965397923877,
+        0.057439446366782006
+      ],
+      "desktop_snn_accuracy": 0.958,
+      "desktop_ann_accuracy": 0.9523,
+      "desktop_accuracy_scope": "full official test",
+      "board_expected_pass": 120,
+      "board_expected_total": 120
+    }
+  },
+  "csv": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\A4_STM32_nmnist.csv",
+  "serial_log": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a4_nmnist_serial.log"
+}

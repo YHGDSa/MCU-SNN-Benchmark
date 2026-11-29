@@ -1,0 +1,24 @@
+{
+  "verified_outputs": 264,
+  "closest_measured_bracket": [
+    {
+      "input_spike_rate": 0.975,
+      "paired_measurements": 12,
+      "delta_cycles_median": -3735.5,
+      "delta_cycles_min": -5262,
+      "delta_cycles_max": -3140,
+      "sparse_faster": 12,
+      "dense_faster": 0
+    },
+    {
+      "input_spike_rate": 0.98,
+      "paired_measurements": 12,
+      "delta_cycles_median": 18414.0,
+      "delta_cycles_min": 7648,
+      "delta_cycles_max": 21266,
+      "sparse_faster": 0,
+      "dense_faster": 12
+    }
+  ],
+  "mixed_sign_rates": []
+}

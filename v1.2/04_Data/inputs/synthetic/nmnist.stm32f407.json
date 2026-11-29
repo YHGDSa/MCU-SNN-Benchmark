@@ -1,0 +1,13 @@
+{
+  "dataset": "nmnist",
+  "platform": "stm32f407",
+  "input_set_sha256": "29c3162e6f2588e09ad17edaf1ec3f0ad806d8288794a9f34e71f66a2701ff63",
+  "packed_binary_sha256": "1a28b362b4962f809b2c140d04f511f16d41731356cb0eb25cd958d04e29a6d7",
+  "case_count": 42,
+  "rounds_per_layout": 6,
+  "engine_order": [
+    "B",
+    "C"
+  ],
+  "measurement_status": "NOT_MEASURED"
+}

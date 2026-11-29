@@ -1,0 +1,67 @@
+{
+  "flashed_at": "2026-11-26T04:08:40.009185+00:00",
+  "port": "COM8",
+  "dataset": "shd",
+  "build_name": "a3_shd_control",
+  "tag": "a3_shd_control",
+  "mac_before_flash": "<board-mac>",
+  "expected_mac": "<board-mac>",
+  "identity_ok": true,
+  "segments": [
+    {
+      "offset": 0,
+      "name": "bootloader.bin",
+      "path": "<local-path>",
+      "bytes": 14032,
+      "sha256": "1033730a6df733f53a7a347353c1c5450547f76e98e0746da633079310a563b9"
+    },
+    {
+      "offset": 32768,
+      "name": "partitions.bin",
+      "path": "<local-path>",
+      "bytes": 3072,
+      "sha256": "1d9cca96de0fe07ad7fc0648b9878ddecd9ce565e38b589ad20fea698ed4c80c"
+    },
+    {
+      "offset": 57344,
+      "name": "boot_app0.bin",
+      "path": "<local-path>",
+      "bytes": 8192,
+      "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+    },
+    {
+      "offset": 65536,
+      "name": "firmware.bin",
+      "path": "<local-path>",
+      "bytes": 326608,
+      "sha256": "8dcb14673ff1ed5bf76da40eaf125f34008c3b87b4b27cf4024e1f941a720a45"
+    }
+  ],
+  "verify": [
+    {
+      "name": "bootloader.bin",
+      "offset": 0,
+      "returncode": 0,
+      "ok": true
+    },
+    {
+      "name": "partitions.bin",
+      "offset": 32768,
+      "returncode": 0,
+      "ok": true
+    },
+    {
+      "name": "boot_app0.bin",
+      "offset": 57344,
+      "returncode": 0,
+      "ok": true
+    },
+    {
+      "name": "firmware.bin",
+      "offset": 65536,
+      "returncode": 0,
+      "ok": true
+    }
+  ],
+  "status": "PASS"
+}

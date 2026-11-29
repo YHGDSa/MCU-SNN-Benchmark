@@ -1,0 +1,206 @@
+{
+  "firmware_selftest": {
+    "cases": [
+      {
+        "name": "zeros-0980-layout-1",
+        "hash": 4253937111,
+        "input_spike_rate": 0.95,
+        "zero_bits": 980
+      },
+      {
+        "name": "zeros-0980-layout-2",
+        "hash": 1131551283,
+        "input_spike_rate": 0.95,
+        "zero_bits": 980
+      },
+      {
+        "name": "zeros-0980-layout-3",
+        "hash": 2772692839,
+        "input_spike_rate": 0.95,
+        "zero_bits": 980
+      },
+      {
+        "name": "zeros-0882-layout-1",
+        "hash": 3628527614,
+        "input_spike_rate": 0.955,
+        "zero_bits": 882
+      },
+      {
+        "name": "zeros-0882-layout-2",
+        "hash": 4099180247,
+        "input_spike_rate": 0.955,
+        "zero_bits": 882
+      },
+      {
+        "name": "zeros-0882-layout-3",
+        "hash": 2096269882,
+        "input_spike_rate": 0.955,
+        "zero_bits": 882
+      },
+      {
+        "name": "zeros-0784-layout-1",
+        "hash": 4033573622,
+        "input_spike_rate": 0.96,
+        "zero_bits": 784
+      },
+      {
+        "name": "zeros-0784-layout-2",
+        "hash": 2408449832,
+        "input_spike_rate": 0.96,
+        "zero_bits": 784
+      },
+      {
+        "name": "zeros-0784-layout-3",
+        "hash": 1408138218,
+        "input_spike_rate": 0.96,
+        "zero_bits": 784
+      },
+      {
+        "name": "zeros-0735-layout-1",
+        "hash": 932066675,
+        "input_spike_rate": 0.9625,
+        "zero_bits": 735
+      },
+      {
+        "name": "zeros-0735-layout-2",
+        "hash": 3222509271,
+        "input_spike_rate": 0.9625,
+        "zero_bits": 735
+      },
+      {
+        "name": "zeros-0735-layout-3",
+        "hash": 1927006493,
+        "input_spike_rate": 0.9625,
+        "zero_bits": 735
+      },
+      {
+        "name": "zeros-0686-layout-1",
+        "hash": 2920235268,
+        "input_spike_rate": 0.965,
+        "zero_bits": 686
+      },
+      {
+        "name": "zeros-0686-layout-2",
+        "hash": 1996029699,
+        "input_spike_rate": 0.965,
+        "zero_bits": 686
+      },
+      {
+        "name": "zeros-0686-layout-3",
+        "hash": 1733637044,
+        "input_spike_rate": 0.965,
+        "zero_bits": 686
+      },
+      {
+        "name": "zeros-0637-layout-1",
+        "hash": 1927426715,
+        "input_spike_rate": 0.9675,
+        "zero_bits": 637
+      },
+      {
+        "name": "zeros-0637-layout-2",
+        "hash": 1626253925,
+        "input_spike_rate": 0.9675,
+        "zero_bits": 637
+      },
+      {
+        "name": "zeros-0637-layout-3",
+        "hash": 4060400289,
+        "input_spike_rate": 0.9675,
+        "zero_bits": 637
+      },
+      {
+        "name": "zeros-0588-layout-1",
+        "hash": 1377694185,
+        "input_spike_rate": 0.97,
+        "zero_bits": 588
+      },
+      {
+        "name": "zeros-0588-layout-2",
+        "hash": 296839112,
+        "input_spike_rate": 0.97,
+        "zero_bits": 588
+      },
+      {
+        "name": "zeros-0588-layout-3",
+        "hash": 3810312505,
+        "input_spike_rate": 0.97,
+        "zero_bits": 588
+      },
+      {
+        "name": "zeros-0539-layout-1",
+        "hash": 2541808198,
+        "input_spike_rate": 0.9725,
+        "zero_bits": 539
+      },
+      {
+        "name": "zeros-0539-layout-2",
+        "hash": 3135959122,
+        "input_spike_rate": 0.9725,
+        "zero_bits": 539
+      },
+      {
+        "name": "zeros-0539-layout-3",
+        "hash": 1367237508,
+        "input_spike_rate": 0.9725,
+        "zero_bits": 539
+      },
+      {
+        "name": "zeros-0490-layout-1",
+        "hash": 2112562981,
+        "input_spike_rate": 0.975,
+        "zero_bits": 490
+      },
+      {
+        "name": "zeros-0490-layout-2",
+        "hash": 475980140,
+        "input_spike_rate": 0.975,
+        "zero_bits": 490
+      },
+      {
+        "name": "zeros-0490-layout-3",
+        "hash": 1771983326,
+        "input_spike_rate": 0.975,
+        "zero_bits": 490
+      },
+      {
+        "name": "zeros-0392-layout-1",
+        "hash": 110345465,
+        "input_spike_rate": 0.98,
+        "zero_bits": 392
+      },
+      {
+        "name": "zeros-0392-layout-2",
+        "hash": 993507124,
+        "input_spike_rate": 0.98,
+        "zero_bits": 392
+      },
+      {
+        "name": "zeros-0392-layout-3",
+        "hash": 2407156155,
+        "input_spike_rate": 0.98,
+        "zero_bits": 392
+      },
+      {
+        "name": "zeros-0196-layout-1",
+        "hash": 325940035,
+        "input_spike_rate": 0.99,
+        "zero_bits": 196
+      },
+      {
+        "name": "zeros-0196-layout-2",
+        "hash": 1928310141,
+        "input_spike_rate": 0.99,
+        "zero_bits": 196
+      },
+      {
+        "name": "zeros-0196-layout-3",
+        "hash": 1906895158,
+        "input_spike_rate": 0.99,
+        "zero_bits": 196
+      }
+    ]
+  },
+  "bit_count": 19600,
+  "seed": 20261125
+}

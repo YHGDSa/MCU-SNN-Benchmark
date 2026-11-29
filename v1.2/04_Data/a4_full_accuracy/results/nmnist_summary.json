@@ -1,0 +1,169 @@
+{
+  "dataset": "nmnist",
+  "split": "official test",
+  "total": 10000,
+  "steps": {
+    "4": {
+      "snn": {
+        "correct": 5270,
+        "total": 10000,
+        "accuracy": 0.527
+      },
+      "ann": {
+        "correct": 3459,
+        "total": 10000,
+        "accuracy": 0.3459
+      },
+      "occupied_cells": {
+        "total": 4981153,
+        "mean_per_sample": 498.1153
+      },
+      "s": {
+        "min": 0.025951557093425604,
+        "p05": 0.07785467128027682,
+        "median": 0.22102076124567474,
+        "p95": 0.31833910034602075,
+        "max": 0.4282006920415225,
+        "mean": 0.21544779411764708
+      },
+      "r": {
+        "min": 0.006487889273356401,
+        "p05": 0.019463667820069204,
+        "median": 0.055255190311418685,
+        "p95": 0.07958477508650519,
+        "max": 0.10705017301038063,
+        "mean": 0.05386194852941177
+      },
+      "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+      "r_definition": "occupied_cells/(T*channels)"
+    },
+    "8": {
+      "snn": {
+        "correct": 7532,
+        "total": 10000,
+        "accuracy": 0.7532
+      },
+      "ann": {
+        "correct": 4476,
+        "total": 10000,
+        "accuracy": 0.4476
+      },
+      "occupied_cells": {
+        "total": 8554359,
+        "mean_per_sample": 855.4359
+      },
+      "s": {
+        "min": 0.08607266435986159,
+        "p05": 0.1820717993079585,
+        "median": 0.37759515570934254,
+        "p95": 0.5177335640138409,
+        "max": 0.6630622837370242,
+        "mean": 0.3699982266435986
+      },
+      "r": {
+        "min": 0.010759083044982699,
+        "p05": 0.022758974913494812,
+        "median": 0.04719939446366782,
+        "p95": 0.0647166955017301,
+        "max": 0.08288278546712803,
+        "mean": 0.046249778330449826
+      },
+      "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+      "r_definition": "occupied_cells/(T*channels)"
+    },
+    "16": {
+      "snn": {
+        "correct": 9059,
+        "total": 10000,
+        "accuracy": 0.9059
+      },
+      "ann": {
+        "correct": 7342,
+        "total": 10000,
+        "accuracy": 0.7342
+      },
+      "occupied_cells": {
+        "total": 17004196,
+        "mean_per_sample": 1700.4196
+      },
+      "s": {
+        "min": 0.18079584775086505,
+        "p05": 0.3944636678200692,
+        "median": 0.7469723183391004,
+        "p95": 1.022923875432526,
+        "max": 1.296280276816609,
+        "mean": 0.7354756055363322
+      },
+      "r": {
+        "min": 0.011299740484429065,
+        "p05": 0.024653979238754325,
+        "median": 0.046685769896193774,
+        "p95": 0.06393274221453288,
+        "max": 0.08101751730103807,
+        "mean": 0.04596722534602076
+      },
+      "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+      "r_definition": "occupied_cells/(T*channels)"
+    },
+    "25": {
+      "snn": {
+        "correct": 9580,
+        "total": 10000,
+        "accuracy": 0.958
+      },
+      "ann": {
+        "correct": 9523,
+        "total": 10000,
+        "accuracy": 0.9523
+      },
+      "occupied_cells": {
+        "total": 24272577,
+        "mean_per_sample": 2427.2577
+      },
+      "s": {
+        "min": 0.2763840830449827,
+        "p05": 0.6197880622837371,
+        "median": 1.0631487889273357,
+        "p95": 1.421712802768166,
+        "max": 1.7577854671280277,
+        "mean": 1.0498519463667821
+      },
+      "r": {
+        "min": 0.011055363321799308,
+        "p05": 0.024791522491349482,
+        "median": 0.042525951557093426,
+        "p95": 0.056868512110726646,
+        "max": 0.07031141868512111,
+        "mean": 0.04199407785467129
+      },
+      "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+      "r_definition": "occupied_cells/(T*channels)"
+    }
+  },
+  "runtime_spec": {
+    "input_shape": [
+      1,
+      2312
+    ],
+    "output_shape": [
+      1,
+      10
+    ],
+    "input_quantization": [
+      0.0017254902049899101,
+      -128
+    ],
+    "output_quantization": [
+      0.21490438282489777,
+      32
+    ]
+  },
+  "t25_frozen_metrics_crosscheck": {
+    "snn_expected_correct": 9580,
+    "snn_observed_correct": 9580,
+    "ann_expected_correct": 9523,
+    "ann_observed_correct": 9523,
+    "snn_match": true,
+    "ann_match": true
+  }
+}

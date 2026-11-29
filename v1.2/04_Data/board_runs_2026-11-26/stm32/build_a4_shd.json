@@ -1,0 +1,13 @@
+{
+  "dataset": "shd",
+  "cases": 80,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a4_shd\\stm32_a4.bin",
+  "binary_bytes": 226808,
+  "binary_sha256": "3ee2a4385450a5f2ea3426205d45aeef86fbb0f90ab112a9c2229dddadac474d"
+}

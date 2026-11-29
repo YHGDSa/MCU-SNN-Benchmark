@@ -1,0 +1,16 @@
+{
+  "dataset": "nmnist",
+  "platform": "stm32f407",
+  "input_set_sha256": "cebfa7ed4ace2dc473988ef579673192bc891771c2ef53512984ee7b3fe9f8e1",
+  "packed_binary_sha256": "e0e72c9168cb89405f1f7fc60fb41576a1aaea508239b75c53f8cc3cb0eec097",
+  "case_count": 80,
+  "steps": [
+    4,
+    8,
+    16,
+    25
+  ],
+  "offsets": "packed_offsets in NPZ",
+  "gate_scope": "t_prefix",
+  "measurement_status": "NOT_MEASURED"
+}

@@ -1,6 +1,6 @@
-# Evidence scope
+# Baseline evidence scope · 2026-11-26
 
-The published figures, logs, CSVs, and reports are selected from the 2026-11-26 course-project presentation bundle. The selection contains experiment records and omits machine-specific manifests, board images, toolchain paths, and raw dataset archives.
+The baseline figures, logs, CSVs, and reports are selected from the 2026-11-26 course-project presentation bundle. See the [v1.2 file map](../v1.2/README.md) for the final board campaign and source.
 
 | Result | Source | Scope |
 | --- | --- | --- |
@@ -9,6 +9,6 @@ The published figures, logs, CSVs, and reports are selected from the 2026-11-26 
 | A4 time-step sweep | [CSV files and report](../data/a4/) | ESP32-S3 board traces for four time steps. Dataset accuracy numbers in the source report are from a separate desktop run. |
 | A5 layout cost | [CSV and reports](../data/a5/) | ESP32-S3 synthetic K2 measurements. Model calibration remains open. |
 
-Replay checks are based on recorded measurements. The output-hash check compares B and C for each ESP32-S3 A2 sample across six rounds. It does not recalculate model outputs from the original inputs and weights. The public snapshot cannot rebuild firmware or repeat board measurements.
+Baseline replay uses recorded measurements. The output-hash check compares B and C for each ESP32-S3 A2 sample across six rounds. Recalculating model outputs or repeating board measurements requires the original setup.
 
 ![K2 layout effects at matched input cell counts](../charts/05_a5_layout.png)

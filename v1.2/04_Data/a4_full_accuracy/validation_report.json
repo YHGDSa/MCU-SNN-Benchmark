@@ -1,0 +1,2046 @@
+{
+  "validation_id": "CIE6053-A4-FULL-OFFICIAL-TEST-2026-11-26",
+  "version": "1.0.0",
+  "generated_at": "2026-11-25T21:09:53.504291+00:00",
+  "status": "PASS",
+  "scope": "Independent full official-test desktop recomputation; no board access",
+  "protocol_sha256": "05b4d2ae01d426c3e2f45ace301cb840a2a8f107264f870e798ff22fe2a2e498",
+  "generator_sha256": "f9926b2104b832b8c74a1eb532ba53e1d652d0f4c44e13dd0154874e4496b9a5",
+  "validator_sha256": "9acd6d92c411b36ebd7daf4b474fe645f33ac7635c629de5d76cde4e08eddbb7",
+  "a4_manifest_sha256": "16a471025a639bc53395ff8ffb4cf83c8f6f0029e1153cafb0e2a810201e99d9",
+  "tier2_input_manifest_sha256": "21768ac930426d73564cc5a7fac39c8377bae96293427fb922e2d70048800525",
+  "totals": {
+    "samples": 12264,
+    "cases": 49056,
+    "shd_samples": 2264,
+    "nmnist_samples": 10000,
+    "required_independent_prediction_correctness_s_r_mismatches": 0,
+    "ann_output_hash_differences": 1,
+    "ann_prediction_differences": 0,
+    "default_vs_generic_output_vector_differences": 1,
+    "default_vs_generic_output_element_differences": 1,
+    "default_vs_generic_argmax_differences": 0,
+    "generic_vs_integer_reference_output_vector_differences": 0,
+    "generic_vs_integer_reference_output_element_differences": 0,
+    "generic_vs_integer_reference_argmax_differences": 0,
+    "frozen_runtime_output_reproduction_mismatches": 0
+  },
+  "runtime_identity": {
+    "tensorflow_version": "2.21.0",
+    "interpreter": "tf.lite.Interpreter",
+    "default_op_resolver": "AUTO",
+    "num_threads": 1,
+    "default_delegate": "XNNPACK creation observed in controlled probe",
+    "comparison_op_resolver": "BUILTIN_WITHOUT_DEFAULT_DELEGATES",
+    "generic_scalar_rounding": "TFLITE_SINGLE_ROUNDING arithmetic right shift; negative exact-half ties toward positive infinity",
+    "default_delegate_boundary_rounding": "unresolved at SHD 1507/T8; recorded as a delegate limitation"
+  },
+  "comparisons": {
+    "default_runtime_reproduction": {
+      "cases": 49056,
+      "frozen_output_hash_differences": 0,
+      "frozen_prediction_differences": 0
+    },
+    "generic_runtime_reproduction": {
+      "cases": 49056,
+      "frozen_output_hash_differences": 1,
+      "frozen_prediction_differences": 0,
+      "note": "Frozen hashes represent the default path; the single SHD difference is expected."
+    },
+    "integer_reference_vs_generic": {
+      "cases": 49056,
+      "output_vector_differences": 0,
+      "output_element_differences": 0,
+      "argmax_differences": 0
+    },
+    "default_vs_generic_limitation": {
+      "cases": 49056,
+      "output_vector_differences": 1,
+      "output_element_differences": 1,
+      "argmax_differences": 0,
+      "boundary": "SHD test_index=1507, T=8, output index 9"
+    }
+  },
+  "multiplier_source": {
+    "frozen_v2_20_url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.20.0/tensorflow/lite/kernels/kernel_util.cc",
+    "inspected_installed_v2_21_url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.21.0/tensorflow/lite/kernels/kernel_util.cc",
+    "snippet": "const double input_product_scale = static_cast<double>(input->params.scale * filter->params.scale); *multiplier = input_product_scale / static_cast<double>(output->params.scale);",
+    "python_equivalent": "float(np.float32(input_scale) * np.float32(filter_scale)) / float(output_scale)",
+    "nmnist_second_layer": {
+      "runtime_q31": 1694281016,
+      "runtime_shift": -8,
+      "legacy_python_double_q31": 1694280979
+    }
+  },
+  "checks_summary": {
+    "PASS": 83
+  },
+  "datasets": {
+    "shd": {
+      "samples": 2264,
+      "cases": 9056,
+      "summary": {
+        "dataset": "shd",
+        "split": "official test",
+        "total": 2264,
+        "steps": {
+          "4": {
+            "snn": {
+              "correct": 546,
+              "total": 2264,
+              "accuracy": 0.2411660777385159
+            },
+            "ann": {
+              "correct": 451,
+              "total": 2264,
+              "accuracy": 0.19920494699646643
+            },
+            "occupied_cells": {
+              "total": 2313763,
+              "mean_per_sample": 1021.9801236749116
+            },
+            "s": {
+              "min": 0.16142857142857142,
+              "p05": 0.4875714285714286,
+              "median": 1.5264285714285715,
+              "p95": 2.413428571428571,
+              "max": 2.7742857142857145,
+              "mean": 1.459971605249874
+            },
+            "r": {
+              "min": 0.040357142857142855,
+              "p05": 0.12189285714285715,
+              "median": 0.38160714285714287,
+              "p95": 0.6033571428571427,
+              "max": 0.6935714285714286,
+              "mean": 0.3649929013124685
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "8": {
+            "snn": {
+              "correct": 878,
+              "total": 2264,
+              "accuracy": 0.3878091872791519
+            },
+            "ann": {
+              "correct": 582,
+              "total": 2264,
+              "accuracy": 0.2570671378091873
+            },
+            "occupied_cells": {
+              "total": 4769335,
+              "mean_per_sample": 2106.5967314487634
+            },
+            "s": {
+              "min": 1.4214285714285715,
+              "p05": 1.9747142857142856,
+              "median": 3.0021428571428572,
+              "p95": 4.085714285714285,
+              "max": 4.622857142857143,
+              "mean": 3.0094239020696616
+            },
+            "r": {
+              "min": 0.17767857142857144,
+              "p05": 0.2468392857142857,
+              "median": 0.37526785714285715,
+              "p95": 0.5107142857142857,
+              "max": 0.5778571428571428,
+              "mean": 0.3761779877587077
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "16": {
+            "snn": {
+              "correct": 1218,
+              "total": 2264,
+              "accuracy": 0.5379858657243817
+            },
+            "ann": {
+              "correct": 1172,
+              "total": 2264,
+              "accuracy": 0.5176678445229682
+            },
+            "occupied_cells": {
+              "total": 5769785,
+              "mean_per_sample": 2548.4916077738517
+            },
+            "s": {
+              "min": 1.5871428571428572,
+              "p05": 2.2471428571428573,
+              "median": 3.5757142857142856,
+              "p95": 5.42,
+              "max": 6.658571428571428,
+              "mean": 3.6407022968197875
+            },
+            "r": {
+              "min": 0.09919642857142857,
+              "p05": 0.14044642857142858,
+              "median": 0.22348214285714285,
+              "p95": 0.33875,
+              "max": 0.4161607142857143,
+              "mean": 0.22754389355123672
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "25": {
+            "snn": {
+              "correct": 1372,
+              "total": 2264,
+              "accuracy": 0.6060070671378092
+            },
+            "ann": {
+              "correct": 1270,
+              "total": 2264,
+              "accuracy": 0.5609540636042403
+            },
+            "occupied_cells": {
+              "total": 5773949,
+              "mean_per_sample": 2550.3308303886924
+            },
+            "s": {
+              "min": 1.5871428571428572,
+              "p05": 2.2471428571428573,
+              "median": 3.5771428571428574,
+              "p95": 5.424285714285714,
+              "max": 6.711428571428572,
+              "mean": 3.6433297576981327
+            },
+            "r": {
+              "min": 0.06348571428571428,
+              "p05": 0.08988571428571429,
+              "median": 0.1430857142857143,
+              "p95": 0.21697142857142857,
+              "max": 0.26845714285714284,
+              "mean": 0.14573319030792528
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          }
+        }
+      },
+      "comparisons": {
+        "default_runtime_reproduction": {
+          "frozen_output_hash_differences": 0,
+          "frozen_prediction_differences": 0
+        },
+        "generic_runtime_reproduction": {
+          "frozen_output_hash_differences": 1,
+          "frozen_prediction_differences": 0
+        },
+        "integer_reference_vs_generic": {
+          "output_vector_differences": 0,
+          "output_element_differences": 0,
+          "argmax_differences": 0
+        },
+        "default_vs_generic_limitation": {
+          "output_vector_differences": 1,
+          "output_element_differences": 1,
+          "argmax_differences": 0
+        }
+      },
+      "q31_multiplier_evidence": [
+        {
+          "input_product_scale_float32": 2.2725687813363038e-05,
+          "effective_multiplier_double": 0.00038563611300593964,
+          "multiplier_q31": 1696045561,
+          "shift": -11,
+          "legacy_python_double_multiplier_q31": 1696045558,
+          "legacy_python_double_shift": -11,
+          "layer": 0,
+          "input_scale": 0.0023529413156211376,
+          "filter_scale": 0.009658416733145714,
+          "output_scale": 0.05893039330840111
+        },
+        {
+          "input_product_scale_float32": 0.0005941620911471546,
+          "effective_multiplier_double": 0.0020248558792664447,
+          "multiplier_q31": 1113176292,
+          "shift": -8,
+          "legacy_python_double_multiplier_q31": 1113176255,
+          "legacy_python_double_shift": -8,
+          "layer": 1,
+          "input_scale": 0.05893039330840111,
+          "filter_scale": 0.010082438588142395,
+          "output_scale": 0.2934342622756958
+        }
+      ],
+      "t25_frozen_metrics_crosscheck": {
+        "snn_expected_correct": 1372,
+        "snn_observed_correct": 1372,
+        "ann_expected_correct": 1270,
+        "ann_observed_correct": 1270,
+        "snn_match": true,
+        "ann_match": true
+      },
+      "independent_field_mismatches": {
+        "ann_output_fnv1a": 1
+      },
+      "required_independent_field_mismatch_count": 0,
+      "independent_field_mismatch_count": 1,
+      "independent_output_hash_differences": 1,
+      "tflite_runtime_output_reproduction_mismatches": 0,
+      "independent_single_rounding_vs_runtime_output_differences": 1,
+      "independent_single_rounding_vs_runtime_prediction_differences": 0,
+      "independent_reference_vs_frozen_prediction_differences": 0,
+      "default_vs_generic_output_vector_differences": 1,
+      "default_vs_generic_output_element_differences": 1,
+      "default_vs_generic_argmax_differences": 0,
+      "generic_vs_single_reference_output_vector_differences": 0,
+      "generic_vs_single_reference_output_element_differences": 0,
+      "generic_vs_single_reference_argmax_differences": 0,
+      "generic_vs_frozen_output_hash_differences": 1,
+      "generic_vs_frozen_argmax_differences": 0,
+      "default_generic_difference_examples": [
+        {
+          "test_index": 1507,
+          "steps": 8,
+          "changed_output_indices": [
+            9
+          ],
+          "default_xnnpack_int8": [
+            27
+          ],
+          "generic_int8": [
+            26
+          ],
+          "default_argmax": 4,
+          "generic_argmax": 4
+        }
+      ],
+      "generic_reference_difference_examples": [],
+      "ann_output_difference_examples": [
+        {
+          "test_index": 1507,
+          "steps": 8,
+          "changed_output_indices": [
+            9
+          ],
+          "runtime_int8": [
+            27
+          ],
+          "single_reference_int8": [
+            26
+          ],
+          "runtime_argmax": 4,
+          "single_reference_argmax": 4
+        }
+      ],
+      "runtime_boundary": {
+        "input_sha256": "036c065ee38f489e5c41a56c8be91cccdf878eb30f99b30c166da2a97f8c7b5f",
+        "input_fnv1a": 3654174424,
+        "input_product_scale_float32": 2.2725687813363038e-05,
+        "effective_multiplier_double": 0.00038563611300593964,
+        "multiplier_q31": 1696045561,
+        "shift": -11,
+        "default_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          27,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "builtin_without_default_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          26,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "single_reference_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          26,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "default_argmax": 4,
+        "builtin_without_default_argmax": 4,
+        "single_reference_argmax": 4,
+        "first_layer_differences": [
+          {
+            "hidden_index": 10,
+            "accumulator": 164663,
+            "multiplier_q31": 1696045561,
+            "shift": -11,
+            "total_shift": 42,
+            "product": 279275950210943,
+            "scaled_value": 63.49999926236319,
+            "default_int8": -64,
+            "builtin_without_default_int8": -65,
+            "single_reference_int8": -65
+          }
+        ]
+      },
+      "raw_reconstruction": {
+        "status": "PASS",
+        "checks": {
+          "source_sha256": true,
+          "source_bytes_present": true,
+          "all_samples_rebuilt": true,
+          "all_labels_match": true,
+          "all_packed_rasters_match": true,
+          "all_counts_match": true,
+          "raw_event_total": true,
+          "last_event": true
+        },
+        "source_sha256": "bfd3d30d08a1eab1e9549f1b7f08d36044f38efa260f32241bafdf6e42bd2326",
+        "source_bytes": 38137408,
+        "raw_events": 18631462,
+        "last_event_seconds": 1.169921875,
+        "mismatch_count": 0,
+        "mismatch_examples": []
+      }
+    },
+    "nmnist": {
+      "samples": 10000,
+      "cases": 40000,
+      "summary": {
+        "dataset": "nmnist",
+        "split": "official test",
+        "total": 10000,
+        "steps": {
+          "4": {
+            "snn": {
+              "correct": 5270,
+              "total": 10000,
+              "accuracy": 0.527
+            },
+            "ann": {
+              "correct": 3459,
+              "total": 10000,
+              "accuracy": 0.3459
+            },
+            "occupied_cells": {
+              "total": 4981153,
+              "mean_per_sample": 498.1153
+            },
+            "s": {
+              "min": 0.025951557093425604,
+              "p05": 0.07785467128027682,
+              "median": 0.22102076124567474,
+              "p95": 0.31833910034602075,
+              "max": 0.4282006920415225,
+              "mean": 0.21544779411764708
+            },
+            "r": {
+              "min": 0.006487889273356401,
+              "p05": 0.019463667820069204,
+              "median": 0.055255190311418685,
+              "p95": 0.07958477508650519,
+              "max": 0.10705017301038063,
+              "mean": 0.05386194852941177
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "8": {
+            "snn": {
+              "correct": 7532,
+              "total": 10000,
+              "accuracy": 0.7532
+            },
+            "ann": {
+              "correct": 4476,
+              "total": 10000,
+              "accuracy": 0.4476
+            },
+            "occupied_cells": {
+              "total": 8554359,
+              "mean_per_sample": 855.4359
+            },
+            "s": {
+              "min": 0.08607266435986159,
+              "p05": 0.1820717993079585,
+              "median": 0.37759515570934254,
+              "p95": 0.5177335640138409,
+              "max": 0.6630622837370242,
+              "mean": 0.3699982266435986
+            },
+            "r": {
+              "min": 0.010759083044982699,
+              "p05": 0.022758974913494812,
+              "median": 0.04719939446366782,
+              "p95": 0.0647166955017301,
+              "max": 0.08288278546712803,
+              "mean": 0.046249778330449826
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "16": {
+            "snn": {
+              "correct": 9059,
+              "total": 10000,
+              "accuracy": 0.9059
+            },
+            "ann": {
+              "correct": 7342,
+              "total": 10000,
+              "accuracy": 0.7342
+            },
+            "occupied_cells": {
+              "total": 17004196,
+              "mean_per_sample": 1700.4196
+            },
+            "s": {
+              "min": 0.18079584775086505,
+              "p05": 0.3944636678200692,
+              "median": 0.7469723183391004,
+              "p95": 1.022923875432526,
+              "max": 1.296280276816609,
+              "mean": 0.7354756055363322
+            },
+            "r": {
+              "min": 0.011299740484429065,
+              "p05": 0.024653979238754325,
+              "median": 0.046685769896193774,
+              "p95": 0.06393274221453288,
+              "max": 0.08101751730103807,
+              "mean": 0.04596722534602076
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          },
+          "25": {
+            "snn": {
+              "correct": 9580,
+              "total": 10000,
+              "accuracy": 0.958
+            },
+            "ann": {
+              "correct": 9523,
+              "total": 10000,
+              "accuracy": 0.9523
+            },
+            "occupied_cells": {
+              "total": 24272577,
+              "mean_per_sample": 2427.2577
+            },
+            "s": {
+              "min": 0.2763840830449827,
+              "p05": 0.6197880622837371,
+              "median": 1.0631487889273357,
+              "p95": 1.421712802768166,
+              "max": 1.7577854671280277,
+              "mean": 1.0498519463667821
+            },
+            "r": {
+              "min": 0.011055363321799308,
+              "p05": 0.024791522491349482,
+              "median": 0.042525951557093426,
+              "p95": 0.056868512110726646,
+              "max": 0.07031141868512111,
+              "mean": 0.04199407785467129
+            },
+            "s_definition": "occupied_cells/channels; may exceed 1 because a channel can occupy multiple time bins",
+            "r_definition": "occupied_cells/(T*channels)"
+          }
+        }
+      },
+      "comparisons": {
+        "default_runtime_reproduction": {
+          "frozen_output_hash_differences": 0,
+          "frozen_prediction_differences": 0
+        },
+        "generic_runtime_reproduction": {
+          "frozen_output_hash_differences": 0,
+          "frozen_prediction_differences": 0
+        },
+        "integer_reference_vs_generic": {
+          "output_vector_differences": 0,
+          "output_element_differences": 0,
+          "argmax_differences": 0
+        },
+        "default_vs_generic_limitation": {
+          "output_vector_differences": 0,
+          "output_element_differences": 0,
+          "argmax_differences": 0
+        }
+      },
+      "q31_multiplier_evidence": [
+        {
+          "input_product_scale_float32": 2.331649011466652e-05,
+          "effective_multiplier_double": 0.0005019095062789483,
+          "multiplier_q31": 1103710676,
+          "shift": -10,
+          "legacy_python_double_multiplier_q31": 1103710636,
+          "legacy_python_double_shift": -10,
+          "layer": 0,
+          "input_scale": 0.0017254902049899101,
+          "filter_scale": 0.01351296529173851,
+          "output_scale": 0.046455565840005875
+        },
+        {
+          "input_product_scale_float32": 0.0006623093504458666,
+          "effective_multiplier_double": 0.003081879214094533,
+          "multiplier_q31": 1694281016,
+          "shift": -8,
+          "legacy_python_double_multiplier_q31": 1694280979,
+          "legacy_python_double_shift": -8,
+          "layer": 1,
+          "input_scale": 0.046455565840005875,
+          "filter_scale": 0.014256834983825684,
+          "output_scale": 0.21490438282489777
+        }
+      ],
+      "t25_frozen_metrics_crosscheck": {
+        "snn_expected_correct": 9580,
+        "snn_observed_correct": 9580,
+        "ann_expected_correct": 9523,
+        "ann_observed_correct": 9523,
+        "snn_match": true,
+        "ann_match": true
+      },
+      "independent_field_mismatches": {},
+      "required_independent_field_mismatch_count": 0,
+      "independent_field_mismatch_count": 0,
+      "independent_output_hash_differences": 0,
+      "tflite_runtime_output_reproduction_mismatches": 0,
+      "independent_single_rounding_vs_runtime_output_differences": 0,
+      "independent_single_rounding_vs_runtime_prediction_differences": 0,
+      "independent_reference_vs_frozen_prediction_differences": 0,
+      "default_vs_generic_output_vector_differences": 0,
+      "default_vs_generic_output_element_differences": 0,
+      "default_vs_generic_argmax_differences": 0,
+      "generic_vs_single_reference_output_vector_differences": 0,
+      "generic_vs_single_reference_output_element_differences": 0,
+      "generic_vs_single_reference_argmax_differences": 0,
+      "generic_vs_frozen_output_hash_differences": 0,
+      "generic_vs_frozen_argmax_differences": 0,
+      "default_generic_difference_examples": [],
+      "generic_reference_difference_examples": [],
+      "ann_output_difference_examples": [],
+      "runtime_boundary": null,
+      "raw_reconstruction": {
+        "status": "PASS",
+        "checks": {
+          "source_sha256": true,
+          "source_bytes_present": true,
+          "all_samples_rebuilt": true,
+          "all_labels_match": true,
+          "all_packed_rasters_match": true,
+          "all_counts_match": true,
+          "raw_event_total": true,
+          "last_event": true
+        },
+        "source_sha256": "6ecfd5d85dbb49a631961d8dc3101871c5be53e645004ee34064f6557d169f09",
+        "source_bytes": 169674850,
+        "raw_events": 42036067,
+        "last_event_seconds": 0.33604,
+        "mismatch_count": 0,
+        "mismatch_examples": []
+      }
+    }
+  },
+  "checks": [
+    {
+      "check": "official single rounding sends negative exact-half ties toward positive infinity",
+      "status": "PASS",
+      "detail": {
+        "formula": "(product + (1 << (shift-1))) >> shift",
+        "shift_1_products_-3_to_3": [
+          -1,
+          -1,
+          0,
+          0,
+          1,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "check": "A4 manifest binds the current generator",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "A4 manifest scope is full official test, not selected samples",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: complete raw official split reconstructs frozen cache",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "checks": {
+          "source_sha256": true,
+          "source_bytes_present": true,
+          "all_samples_rebuilt": true,
+          "all_labels_match": true,
+          "all_packed_rasters_match": true,
+          "all_counts_match": true,
+          "raw_event_total": true,
+          "last_event": true
+        },
+        "source_sha256": "bfd3d30d08a1eab1e9549f1b7f08d36044f38efa260f32241bafdf6e42bd2326",
+        "source_bytes": 38137408,
+        "raw_events": 18631462,
+        "last_event_seconds": 1.169921875,
+        "mismatch_count": 0,
+        "mismatch_examples": []
+      }
+    },
+    {
+      "check": "shd: exported full split/T identity and shape",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: q31 uses float32 product then double divide before frexp/round",
+      "status": "PASS",
+      "detail": {
+        "source": {
+          "frozen_v2_20": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.20.0/tensorflow/lite/kernels/kernel_util.cc",
+          "inspected_installed_v2_21": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.21.0/tensorflow/lite/kernels/kernel_util.cc"
+        },
+        "source_snippet": "const double input_product_scale = static_cast<double>(input->params.scale * filter->params.scale); *multiplier = input_product_scale / static_cast<double>(output->params.scale);",
+        "layers": [
+          {
+            "input_product_scale_float32": 2.2725687813363038e-05,
+            "effective_multiplier_double": 0.00038563611300593964,
+            "multiplier_q31": 1696045561,
+            "shift": -11,
+            "legacy_python_double_multiplier_q31": 1696045558,
+            "legacy_python_double_shift": -11,
+            "layer": 0,
+            "input_scale": 0.0023529413156211376,
+            "filter_scale": 0.009658416733145714,
+            "output_scale": 0.05893039330840111
+          },
+          {
+            "input_product_scale_float32": 0.0005941620911471546,
+            "effective_multiplier_double": 0.0020248558792664447,
+            "multiplier_q31": 1113176292,
+            "shift": -8,
+            "legacy_python_double_multiplier_q31": 1113176255,
+            "legacy_python_double_shift": -8,
+            "layer": 1,
+            "input_scale": 0.05893039330840111,
+            "filter_scale": 0.010082438588142395,
+            "output_scale": 0.2934342622756958
+          }
+        ]
+      }
+    },
+    {
+      "check": "shd: default and generic runtime interfaces match",
+      "status": "PASS",
+      "detail": {
+        "runtime_output_dtype": "int8",
+        "frozen_output_hash_dtype": "int8",
+        "value_comparison_before_hash_cast": true
+      }
+    },
+    {
+      "check": "shd: required per-sample/T fields independently recompute exactly",
+      "status": "PASS",
+      "detail": {
+        "cases": 9056,
+        "required_field_mismatches": {},
+        "ann_output_hash_differences": 1,
+        "examples": {
+          "ann_output_fnv1a": [
+            {
+              "index": [
+                1507,
+                1
+              ],
+              "independent": 2708496192,
+              "exported": 1344780103
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": "shd: frozen TFLite outputs reproduce exported output hashes",
+      "status": "PASS",
+      "detail": {
+        "mismatches": 0
+      }
+    },
+    {
+      "check": "shd: single-rounding reference matches frozen runtime within acknowledged limitation",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 1,
+        "argmax_differences": 0,
+        "expected_output_vector_differences": 1,
+        "examples": [
+          {
+            "test_index": 1507,
+            "steps": 8,
+            "changed_output_indices": [
+              9
+            ],
+            "runtime_int8": [
+              27
+            ],
+            "single_reference_int8": [
+              26
+            ],
+            "runtime_argmax": 4,
+            "single_reference_argmax": 4
+          }
+        ],
+        "runtime_boundary": {
+          "input_sha256": "036c065ee38f489e5c41a56c8be91cccdf878eb30f99b30c166da2a97f8c7b5f",
+          "input_fnv1a": 3654174424,
+          "input_product_scale_float32": 2.2725687813363038e-05,
+          "effective_multiplier_double": 0.00038563611300593964,
+          "multiplier_q31": 1696045561,
+          "shift": -11,
+          "default_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            27,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "builtin_without_default_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            26,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "single_reference_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            26,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "default_argmax": 4,
+          "builtin_without_default_argmax": 4,
+          "single_reference_argmax": 4,
+          "first_layer_differences": [
+            {
+              "hidden_index": 10,
+              "accumulator": 164663,
+              "multiplier_q31": 1696045561,
+              "shift": -11,
+              "total_shift": 42,
+              "product": 279275950210943,
+              "scaled_value": 63.49999926236319,
+              "default_int8": -64,
+              "builtin_without_default_int8": -65,
+              "single_reference_int8": -65
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": "shd: default XNNPACK and generic differ only at the acknowledged delegate boundary",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 1,
+        "output_element_differences": 1,
+        "argmax_differences": 0,
+        "examples": [
+          {
+            "test_index": 1507,
+            "steps": 8,
+            "changed_output_indices": [
+              9
+            ],
+            "default_xnnpack_int8": [
+              27
+            ],
+            "generic_int8": [
+              26
+            ],
+            "default_argmax": 4,
+            "generic_argmax": 4
+          }
+        ]
+      }
+    },
+    {
+      "check": "shd: generic runtime matches single-rounding integer reference on full split",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 0,
+        "output_element_differences": 0,
+        "argmax_differences": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "shd: generic runtime agrees with reference predictions and differs from frozen only at known boundary",
+      "status": "PASS",
+      "detail": {
+        "generic_vs_frozen_output_hash_differences": 1,
+        "generic_vs_frozen_argmax_differences": 0
+      }
+    },
+    {
+      "check": "shd: independent reference predictions match frozen predictions",
+      "status": "PASS",
+      "detail": {
+        "prediction_differences": 0
+      }
+    },
+    {
+      "check": "shd: independent summary field dataset",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: independent summary field split",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: independent summary field total",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: independent summary field steps",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "shd: T25 full-test accuracy matches frozen metrics",
+      "status": "PASS",
+      "detail": {
+        "snn_expected_correct": 1372,
+        "snn_observed_correct": 1372,
+        "ann_expected_correct": 1270,
+        "ann_observed_correct": 1270,
+        "snn_match": true,
+        "ann_match": true
+      }
+    },
+    {
+      "check": "shd: T25 occupied/s/r matches Phase 1 full-test audit",
+      "status": "PASS",
+      "detail": {
+        "tolerance": "absolute <= 2e-15 for independently aggregated floating summaries"
+      }
+    },
+    {
+      "check": "shd: CSV rows and values match full NPZ",
+      "status": "PASS",
+      "detail": {
+        "expected_rows": 9056
+      }
+    },
+    {
+      "check": "nmnist: complete raw official split reconstructs frozen cache",
+      "status": "PASS",
+      "detail": {
+        "status": "PASS",
+        "checks": {
+          "source_sha256": true,
+          "source_bytes_present": true,
+          "all_samples_rebuilt": true,
+          "all_labels_match": true,
+          "all_packed_rasters_match": true,
+          "all_counts_match": true,
+          "raw_event_total": true,
+          "last_event": true
+        },
+        "source_sha256": "6ecfd5d85dbb49a631961d8dc3101871c5be53e645004ee34064f6557d169f09",
+        "source_bytes": 169674850,
+        "raw_events": 42036067,
+        "last_event_seconds": 0.33604,
+        "mismatch_count": 0,
+        "mismatch_examples": []
+      }
+    },
+    {
+      "check": "nmnist: exported full split/T identity and shape",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "nmnist: q31 uses float32 product then double divide before frexp/round",
+      "status": "PASS",
+      "detail": {
+        "source": {
+          "frozen_v2_20": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.20.0/tensorflow/lite/kernels/kernel_util.cc",
+          "inspected_installed_v2_21": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.21.0/tensorflow/lite/kernels/kernel_util.cc"
+        },
+        "source_snippet": "const double input_product_scale = static_cast<double>(input->params.scale * filter->params.scale); *multiplier = input_product_scale / static_cast<double>(output->params.scale);",
+        "layers": [
+          {
+            "input_product_scale_float32": 2.331649011466652e-05,
+            "effective_multiplier_double": 0.0005019095062789483,
+            "multiplier_q31": 1103710676,
+            "shift": -10,
+            "legacy_python_double_multiplier_q31": 1103710636,
+            "legacy_python_double_shift": -10,
+            "layer": 0,
+            "input_scale": 0.0017254902049899101,
+            "filter_scale": 0.01351296529173851,
+            "output_scale": 0.046455565840005875
+          },
+          {
+            "input_product_scale_float32": 0.0006623093504458666,
+            "effective_multiplier_double": 0.003081879214094533,
+            "multiplier_q31": 1694281016,
+            "shift": -8,
+            "legacy_python_double_multiplier_q31": 1694280979,
+            "legacy_python_double_shift": -8,
+            "layer": 1,
+            "input_scale": 0.046455565840005875,
+            "filter_scale": 0.014256834983825684,
+            "output_scale": 0.21490438282489777
+          }
+        ]
+      }
+    },
+    {
+      "check": "nmnist: second-layer runtime q31 is 1694281016, not legacy double-order 1694280979",
+      "status": "PASS",
+      "detail": {
+        "input_product_scale_float32": 0.0006623093504458666,
+        "effective_multiplier_double": 0.003081879214094533,
+        "multiplier_q31": 1694281016,
+        "shift": -8,
+        "legacy_python_double_multiplier_q31": 1694280979,
+        "legacy_python_double_shift": -8,
+        "layer": 1,
+        "input_scale": 0.046455565840005875,
+        "filter_scale": 0.014256834983825684,
+        "output_scale": 0.21490438282489777
+      }
+    },
+    {
+      "check": "nmnist: default and generic runtime interfaces match",
+      "status": "PASS",
+      "detail": {
+        "runtime_output_dtype": "int8",
+        "frozen_output_hash_dtype": "int8",
+        "value_comparison_before_hash_cast": true
+      }
+    },
+    {
+      "check": "nmnist: required per-sample/T fields independently recompute exactly",
+      "status": "PASS",
+      "detail": {
+        "cases": 40000,
+        "required_field_mismatches": {},
+        "ann_output_hash_differences": 0,
+        "examples": {}
+      }
+    },
+    {
+      "check": "nmnist: frozen TFLite outputs reproduce exported output hashes",
+      "status": "PASS",
+      "detail": {
+        "mismatches": 0
+      }
+    },
+    {
+      "check": "nmnist: single-rounding reference matches frozen runtime within acknowledged limitation",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 0,
+        "argmax_differences": 0,
+        "expected_output_vector_differences": 0,
+        "examples": [],
+        "runtime_boundary": null
+      }
+    },
+    {
+      "check": "nmnist: default XNNPACK and generic differ only at the acknowledged delegate boundary",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 0,
+        "output_element_differences": 0,
+        "argmax_differences": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "nmnist: generic runtime matches single-rounding integer reference on full split",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 0,
+        "output_element_differences": 0,
+        "argmax_differences": 0,
+        "examples": []
+      }
+    },
+    {
+      "check": "nmnist: generic runtime agrees with reference predictions and differs from frozen only at known boundary",
+      "status": "PASS",
+      "detail": {
+        "generic_vs_frozen_output_hash_differences": 0,
+        "generic_vs_frozen_argmax_differences": 0
+      }
+    },
+    {
+      "check": "nmnist: independent reference predictions match frozen predictions",
+      "status": "PASS",
+      "detail": {
+        "prediction_differences": 0
+      }
+    },
+    {
+      "check": "nmnist: independent summary field dataset",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "nmnist: independent summary field split",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "nmnist: independent summary field total",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "nmnist: independent summary field steps",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "nmnist: T25 full-test accuracy matches frozen metrics",
+      "status": "PASS",
+      "detail": {
+        "snn_expected_correct": 9580,
+        "snn_observed_correct": 9580,
+        "ann_expected_correct": 9523,
+        "ann_observed_correct": 9523,
+        "snn_match": true,
+        "ann_match": true
+      }
+    },
+    {
+      "check": "nmnist: T25 occupied/s/r matches Phase 1 full-test audit",
+      "status": "PASS",
+      "detail": {
+        "tolerance": "absolute <= 2e-15 for independently aggregated floating summaries"
+      }
+    },
+    {
+      "check": "nmnist: CSV rows and values match full NPZ",
+      "status": "PASS",
+      "detail": {
+        "expected_rows": 40000
+      }
+    },
+    {
+      "check": "A4 full-split integer-reference limitation is exactly SHD 1507/T8",
+      "status": "PASS",
+      "detail": {
+        "output_vector_differences": 1,
+        "argmax_differences": 0,
+        "reference_vs_frozen_prediction_differences": 0,
+        "ann_output_hash_differences": 1,
+        "required_field_mismatches": 0
+      }
+    },
+    {
+      "check": "A4 default/generic/reference paths are separately identified on the full split",
+      "status": "PASS",
+      "detail": {
+        "default_vs_generic": {
+          "output_vector_differences": 1,
+          "output_element_differences": 1,
+          "argmax_differences": 0
+        },
+        "generic_vs_single_reference": {
+          "output_vector_differences": 0,
+          "output_element_differences": 0,
+          "argmax_differences": 0
+        },
+        "generic_vs_frozen_default": {
+          "output_hash_differences": 1,
+          "argmax_differences": 0
+        }
+      }
+    },
+    {
+      "check": "SHD 1507/T8 regression binds the exact input, hidden index, class-9 values, and unchanged argmax",
+      "status": "PASS",
+      "detail": {
+        "output_boundary": [
+          {
+            "test_index": 1507,
+            "steps": 8,
+            "changed_output_indices": [
+              9
+            ],
+            "default_xnnpack_int8": [
+              27
+            ],
+            "generic_int8": [
+              26
+            ],
+            "default_argmax": 4,
+            "generic_argmax": 4
+          }
+        ],
+        "runtime_boundary": {
+          "input_sha256": "036c065ee38f489e5c41a56c8be91cccdf878eb30f99b30c166da2a97f8c7b5f",
+          "input_fnv1a": 3654174424,
+          "input_product_scale_float32": 2.2725687813363038e-05,
+          "effective_multiplier_double": 0.00038563611300593964,
+          "multiplier_q31": 1696045561,
+          "shift": -11,
+          "default_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            27,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "builtin_without_default_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            26,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "single_reference_final": [
+            41,
+            28,
+            -16,
+            1,
+            56,
+            47,
+            -66,
+            31,
+            -10,
+            26,
+            28,
+            26,
+            26,
+            47,
+            27,
+            26,
+            -40,
+            6,
+            -60,
+            37
+          ],
+          "default_argmax": 4,
+          "builtin_without_default_argmax": 4,
+          "single_reference_argmax": 4,
+          "first_layer_differences": [
+            {
+              "hidden_index": 10,
+              "accumulator": 164663,
+              "multiplier_q31": 1696045561,
+              "shift": -11,
+              "total_shift": 42,
+              "product": 279275950210943,
+              "scaled_value": 63.49999926236319,
+              "default_int8": -64,
+              "builtin_without_default_int8": -65,
+              "single_reference_int8": -65
+            }
+          ]
+        }
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "a8e7db0844dde2bf5f865fdb0e3166f92a3b6bb080350e2690540a2ec5c367af",
+        "actual_sha256": "a8e7db0844dde2bf5f865fdb0e3166f92a3b6bb080350e2690540a2ec5c367af",
+        "expected_bytes": 857944,
+        "actual_bytes": 857944
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "bafda321136c0748dfbcd1f48ef575a002e7f02674d2e4e7c19b9b8cf195699d",
+        "actual_sha256": "bafda321136c0748dfbcd1f48ef575a002e7f02674d2e4e7c19b9b8cf195699d",
+        "expected_bytes": 2103730,
+        "actual_bytes": 2103730
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "0547158c6a99f78b022a79a6216e96057bb83923a2029b1376272b46c21fc28c",
+        "actual_sha256": "0547158c6a99f78b022a79a6216e96057bb83923a2029b1376272b46c21fc28c",
+        "expected_bytes": 4644,
+        "actual_bytes": 4644
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "bfd3d30d08a1eab1e9549f1b7f08d36044f38efa260f32241bafdf6e42bd2326",
+        "actual_sha256": "bfd3d30d08a1eab1e9549f1b7f08d36044f38efa260f32241bafdf6e42bd2326",
+        "expected_bytes": 38137408,
+        "actual_bytes": 38137408
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "320aac98e3eefa5540a1c0260e98480120ab3b681e3aa6063000cbd61ce02183",
+        "actual_sha256": "320aac98e3eefa5540a1c0260e98480120ab3b681e3aa6063000cbd61ce02183",
+        "expected_bytes": 362,
+        "actual_bytes": 362
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "3befafb361f1f55be4ad73e0847d380187cc972a003caf5a240a25402db8c481",
+        "actual_sha256": "3befafb361f1f55be4ad73e0847d380187cc972a003caf5a240a25402db8c481",
+        "expected_bytes": 4980928,
+        "actual_bytes": 4980928
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "0dd77c83b6b55a5b7dc20e463a38605835b4bc8971b2a0b564237b7c6b4ad00b",
+        "actual_sha256": "0dd77c83b6b55a5b7dc20e463a38605835b4bc8971b2a0b564237b7c6b4ad00b",
+        "expected_bytes": 1584928,
+        "actual_bytes": 1584928
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "fce185c89100694b29d8669a36d2f6097540393913ca4fa177a7f4a622620c21",
+        "actual_sha256": "fce185c89100694b29d8669a36d2f6097540393913ca4fa177a7f4a622620c21",
+        "expected_bytes": 2392,
+        "actual_bytes": 2392
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "f0989dcf5dc0932c8a8412c57a82df704a4c05afa1b3c491f52d16944349e907",
+        "actual_sha256": "f0989dcf5dc0932c8a8412c57a82df704a4c05afa1b3c491f52d16944349e907",
+        "expected_bytes": 2872,
+        "actual_bytes": 2872
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "cd0fa0ff37373313bf3e5c088ba51632166bb84fc5875f1f99d710fc5ff978be",
+        "actual_sha256": "cd0fa0ff37373313bf3e5c088ba51632166bb84fc5875f1f99d710fc5ff978be",
+        "expected_bytes": 188502,
+        "actual_bytes": 188502
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "a10131d615c68971a0b392b3b6cee7b6b7b9539a0f9e295be2d3793da614175f",
+        "actual_sha256": "a10131d615c68971a0b392b3b6cee7b6b7b9539a0f9e295be2d3793da614175f",
+        "expected_bytes": 36451,
+        "actual_bytes": 36451
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "45c952945ff7ad3dff8b4726db1b13b83440f6199c958228d7d965c47f2136e4",
+        "actual_sha256": "45c952945ff7ad3dff8b4726db1b13b83440f6199c958228d7d965c47f2136e4",
+        "expected_bytes": 204793,
+        "actual_bytes": 204793
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "94c985cbf239f004b83947c8584eb4cafd026d234ef617d9a6e9a7cf4ddaf00c",
+        "actual_sha256": "94c985cbf239f004b83947c8584eb4cafd026d234ef617d9a6e9a7cf4ddaf00c",
+        "expected_bytes": 500,
+        "actual_bytes": 500
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "57b00bb2b3e526ddb794f97be130d6514a018c5d5b8162fb91e3a324ec6ed3ec",
+        "actual_sha256": "57b00bb2b3e526ddb794f97be130d6514a018c5d5b8162fb91e3a324ec6ed3ec",
+        "expected_bytes": 48152,
+        "actual_bytes": 48152
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "6a4b6b9e0a0944d846365ffb200d3feb02b1b8fe1ac50d654c35cdfbf1bd5a16",
+        "actual_sha256": "6a4b6b9e0a0944d846365ffb200d3feb02b1b8fe1ac50d654c35cdfbf1bd5a16",
+        "expected_bytes": 606,
+        "actual_bytes": 606
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+        "actual_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+        "expected_bytes": 3634,
+        "actual_bytes": 3634
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "549835fc3edc024f3f2c4e6b76a68f4c7458d714dd407aaaa7854de06d4ff71e",
+        "actual_sha256": "549835fc3edc024f3f2c4e6b76a68f4c7458d714dd407aaaa7854de06d4ff71e",
+        "expected_bytes": 3740156,
+        "actual_bytes": 3740156
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "24005970623455d28dace744e17970af46155ef628b1ea21535f93698f6a1da7",
+        "actual_sha256": "24005970623455d28dace744e17970af46155ef628b1ea21535f93698f6a1da7",
+        "expected_bytes": 9524646,
+        "actual_bytes": 9524646
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "3cb12e010046574ac69905f058cb1195ab727e5d07a68ec19c22195ba4aad3a9",
+        "actual_sha256": "3cb12e010046574ac69905f058cb1195ab727e5d07a68ec19c22195ba4aad3a9",
+        "expected_bytes": 4585,
+        "actual_bytes": 4585
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "6ecfd5d85dbb49a631961d8dc3101871c5be53e645004ee34064f6557d169f09",
+        "actual_sha256": "6ecfd5d85dbb49a631961d8dc3101871c5be53e645004ee34064f6557d169f09",
+        "expected_bytes": 169674850,
+        "actual_bytes": 169674850
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "e66774c4cd503994fa9d74383ec841a3eb9508441524c56950c988a0288eeb7f",
+        "actual_sha256": "e66774c4cd503994fa9d74383ec841a3eb9508441524c56950c988a0288eeb7f",
+        "expected_bytes": 364,
+        "actual_bytes": 364
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "5ae6cf9879c7b7bbbb073a0ab9711471ca5d355000fbeb8c5fadc546e09c00d9",
+        "actual_sha256": "5ae6cf9879c7b7bbbb073a0ab9711471ca5d355000fbeb8c5fadc546e09c00d9",
+        "expected_bytes": 72250128,
+        "actual_bytes": 72250128
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "0f9c92b9999f112f5c1438a356defab473fccaeebd10af3a6df0a15b4b6e328f",
+        "actual_sha256": "0f9c92b9999f112f5c1438a356defab473fccaeebd10af3a6df0a15b4b6e328f",
+        "expected_bytes": 23120128,
+        "actual_bytes": 23120128
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "7e07d89f98e94633648c8c80b31b6726aa84c46684970f69bbef6693c5a03111",
+        "actual_sha256": "7e07d89f98e94633648c8c80b31b6726aa84c46684970f69bbef6693c5a03111",
+        "expected_bytes": 10128,
+        "actual_bytes": 10128
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "511ca6430d15f4ad58073c2180009ae58d2d531d54f3130f22a02f521722bf02",
+        "actual_sha256": "511ca6430d15f4ad58073c2180009ae58d2d531d54f3130f22a02f521722bf02",
+        "expected_bytes": 2915,
+        "actual_bytes": 2915
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "cd0fa0ff37373313bf3e5c088ba51632166bb84fc5875f1f99d710fc5ff978be",
+        "actual_sha256": "cd0fa0ff37373313bf3e5c088ba51632166bb84fc5875f1f99d710fc5ff978be",
+        "expected_bytes": 188502,
+        "actual_bytes": 188502
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "8345bcb7fe30d26c5e660306ac74336acdd9bbcf29d9c2e03c747c43d730213a",
+        "actual_sha256": "8345bcb7fe30d26c5e660306ac74336acdd9bbcf29d9c2e03c747c43d730213a",
+        "expected_bytes": 120495,
+        "actual_bytes": 120495
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+        "actual_sha256": "92d92880ad1c7e3e5d2077cd42fe3e791459428971ea54d6abca92a5ce4f7dc6",
+        "expected_bytes": 655342,
+        "actual_bytes": 655342
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "839b4c1bc8daee1e6b59a2f4243e648e38fe44fe0cbafa6a446999e540a0a271",
+        "actual_sha256": "839b4c1bc8daee1e6b59a2f4243e648e38fe44fe0cbafa6a446999e540a0a271",
+        "expected_bytes": 489,
+        "actual_bytes": 489
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88",
+        "actual_sha256": "48a5ee23d187cb8ee5084b55dcfe7ab67864a03786d6fde5b7ed7410ec13ba88",
+        "expected_bytes": 150640,
+        "actual_bytes": 150640
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "b4a7047fbf7fc90ff2fc606ee26e040ef5096be6f205c1ef2a77317a7f7db2a4",
+        "actual_sha256": "b4a7047fbf7fc90ff2fc606ee26e040ef5096be6f205c1ef2a77317a7f7db2a4",
+        "expected_bytes": 612,
+        "actual_bytes": 612
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+        "actual_sha256": "a89266cf2bc2e0497f1d7b4001aebc605fd7ed2add9464f88b1a01bf0373333d",
+        "expected_bytes": 3634,
+        "actual_bytes": 3634
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "05b4d2ae01d426c3e2f45ace301cb840a2a8f107264f870e798ff22fe2a2e498",
+        "actual_sha256": "05b4d2ae01d426c3e2f45ace301cb840a2a8f107264f870e798ff22fe2a2e498",
+        "expected_bytes": 15942,
+        "actual_bytes": 15942
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "f9926b2104b832b8c74a1eb532ba53e1d652d0f4c44e13dd0154874e4496b9a5",
+        "actual_sha256": "f9926b2104b832b8c74a1eb532ba53e1d652d0f4c44e13dd0154874e4496b9a5",
+        "expected_bytes": 23635,
+        "actual_bytes": 23635
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "9acd6d92c411b36ebd7daf4b474fe645f33ac7635c629de5d76cde4e08eddbb7",
+        "actual_sha256": "9acd6d92c411b36ebd7daf4b474fe645f33ac7635c629de5d76cde4e08eddbb7",
+        "expected_bytes": 70779,
+        "actual_bytes": 70779
+      }
+    },
+    {
+      "check": "source/artifact hash: <local-path>",
+      "status": "PASS",
+      "detail": {
+        "expected_sha256": "b5d3a7297b7b653b2ec81a71266e650258f86202abe3365b369365a582334cae",
+        "actual_sha256": "b5d3a7297b7b653b2ec81a71266e650258f86202abe3365b369365a582334cae",
+        "expected_bytes": 10682,
+        "actual_bytes": 10682
+      }
+    },
+    {
+      "check": "A4 finalization preserves A2/A3/A5/A6 and exact A4 gate",
+      "status": "PASS",
+      "detail": {
+        "A2": "DESKTOP_EXPORT_VALIDATED_BOARD_PENDING",
+        "A3": "DESKTOP_VALIDATED_BOARD_PENDING",
+        "A4": "DESKTOP_VALIDATED_FULL_ACCURACY_AND_BOARD_PENDING",
+        "A5": "PENDING_CALIBRATION",
+        "A6": "PENDING_INDEPENDENT_IMAGES"
+      }
+    },
+    {
+      "check": "A2 hash rebind starts from an unchanged PASS result",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "check": "A2 report binds the final A4 input revision and refreshed export",
+      "status": "PASS",
+      "detail": {
+        "input_manifest_sha256": "21768ac930426d73564cc5a7fac39c8377bae96293427fb922e2d70048800525",
+        "export_manifest_sha256": "9d78fa4d9ad812f84fe3936ed1b567568a5ea74b68e2c89fbaca5dce13fcc2b9"
+      }
+    },
+    {
+      "check": "A2 export binds the final A4 input revision and unchanged dataset manifests",
+      "status": "PASS",
+      "detail": {
+        "input_manifest_sha256": "21768ac930426d73564cc5a7fac39c8377bae96293427fb922e2d70048800525"
+      }
+    }
+  ],
+  "methods": {
+    "snn": "Independent per-sample int64 currents/state/readout, versus generator batched bound-safe int32 currents",
+    "ann": "Independent int64 flatbuffer FC single-q31-product reference with TensorFlow's float32-product/double-division multiplier preparation; checked separately against frozen default XNNPACK and BUILTIN_WITHOUT_DEFAULT_DELEGATES generic execution",
+    "ann_input_rounding": "Independent ties-away scalar ANN input quantization; observed zero differences from frozen np.rint LUT semantics",
+    "ann_output_rounding": "Official TFLITE_SINGLE_ROUNDING arithmetic right shift; negative exact-half ties toward positive infinity",
+    "s_r": "Recomputed from unpacked binary time/channel occupancy, not raw event count"
+  },
+  "implementation_differences": {
+    "ann_input": "Count-derived event rates, not raw pixels",
+    "ann_requantization": {
+      "comparisons": {
+        "default_runtime_reproduction": {
+          "cases": 49056,
+          "frozen_output_hash_differences": 0,
+          "frozen_prediction_differences": 0
+        },
+        "generic_runtime_reproduction": {
+          "cases": 49056,
+          "frozen_output_hash_differences": 1,
+          "frozen_prediction_differences": 0,
+          "note": "Frozen hashes represent the default path; the single SHD difference is expected."
+        },
+        "integer_reference_vs_generic": {
+          "cases": 49056,
+          "output_vector_differences": 0,
+          "output_element_differences": 0,
+          "argmax_differences": 0
+        },
+        "default_vs_generic_limitation": {
+          "cases": 49056,
+          "output_vector_differences": 1,
+          "output_element_differences": 1,
+          "argmax_differences": 0,
+          "boundary": "SHD test_index=1507, T=8, output index 9"
+        }
+      },
+      "observed_runtime": "Frozen TensorFlow Lite 2.20 CPU outputs; installed runtime checked separately; generic scalar path uses TFLITE_SINGLE_ROUNDING; default XNNPACK boundary path unresolved",
+      "runtime_identity": {
+        "tensorflow_version": "2.21.0",
+        "interpreter": "tf.lite.Interpreter",
+        "default_op_resolver": "AUTO",
+        "num_threads": 1,
+        "default_delegate": "XNNPACK creation observed in controlled probe",
+        "comparison_op_resolver": "BUILTIN_WITHOUT_DEFAULT_DELEGATES",
+        "generic_scalar_rounding": "TFLITE_SINGLE_ROUNDING arithmetic right shift; negative exact-half ties toward positive infinity",
+        "default_delegate_boundary_rounding": "unresolved at SHD 1507/T8; recorded as a delegate limitation"
+      },
+      "runtime_paths": {
+        "default": "tf.lite.Interpreter/AUTO; XNNPACK creation confirmed by controlled log; frozen A4 output path",
+        "generic": "tf.lite.Interpreter/BUILTIN_WITHOUT_DEFAULT_DELEGATES; separately executed generic builtin path",
+        "integer_reference": "Independent single q31 product rounding; not a TFLite delegate identity"
+      },
+      "reference_and_a2_exported_c_runtime": "single q31 product rounding; TensorFlow float32-product/double-division multiplier order",
+      "reference_rounding": "TFLITE_SINGLE_ROUNDING: (product + (1 << (shift-1))) >> shift; arithmetic right shift; negative exact-half ties toward positive infinity",
+      "runtime_output_hash_interface": "Compare numeric values first; hash runtime.astype(np.int8).tobytes() to preserve frozen int8 FNV definition; NPZ/CSV unchanged",
+      "multiplier_source": {
+        "frozen_v2_20_url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.20.0/tensorflow/lite/kernels/kernel_util.cc",
+        "inspected_installed_v2_21_url": "https://raw.githubusercontent.com/tensorflow/tensorflow/v2.21.0/tensorflow/lite/kernels/kernel_util.cc",
+        "snippet": "const double input_product_scale = static_cast<double>(input->params.scale * filter->params.scale); *multiplier = input_product_scale / static_cast<double>(output->params.scale);",
+        "python_equivalent": "float(np.float32(input_scale) * np.float32(filter_scale)) / float(output_scale)",
+        "nmnist_second_layer": {
+          "runtime_q31": 1694281016,
+          "runtime_shift": -8,
+          "legacy_python_double_q31": 1694280979
+        }
+      },
+      "multiplier_evidence_by_dataset": {
+        "shd": [
+          {
+            "input_product_scale_float32": 2.2725687813363038e-05,
+            "effective_multiplier_double": 0.00038563611300593964,
+            "multiplier_q31": 1696045561,
+            "shift": -11,
+            "legacy_python_double_multiplier_q31": 1696045558,
+            "legacy_python_double_shift": -11,
+            "layer": 0,
+            "input_scale": 0.0023529413156211376,
+            "filter_scale": 0.009658416733145714,
+            "output_scale": 0.05893039330840111
+          },
+          {
+            "input_product_scale_float32": 0.0005941620911471546,
+            "effective_multiplier_double": 0.0020248558792664447,
+            "multiplier_q31": 1113176292,
+            "shift": -8,
+            "legacy_python_double_multiplier_q31": 1113176255,
+            "legacy_python_double_shift": -8,
+            "layer": 1,
+            "input_scale": 0.05893039330840111,
+            "filter_scale": 0.010082438588142395,
+            "output_scale": 0.2934342622756958
+          }
+        ],
+        "nmnist": [
+          {
+            "input_product_scale_float32": 2.331649011466652e-05,
+            "effective_multiplier_double": 0.0005019095062789483,
+            "multiplier_q31": 1103710676,
+            "shift": -10,
+            "legacy_python_double_multiplier_q31": 1103710636,
+            "legacy_python_double_shift": -10,
+            "layer": 0,
+            "input_scale": 0.0017254902049899101,
+            "filter_scale": 0.01351296529173851,
+            "output_scale": 0.046455565840005875
+          },
+          {
+            "input_product_scale_float32": 0.0006623093504458666,
+            "effective_multiplier_double": 0.003081879214094533,
+            "multiplier_q31": 1694281016,
+            "shift": -8,
+            "legacy_python_double_multiplier_q31": 1694280979,
+            "legacy_python_double_shift": -8,
+            "layer": 1,
+            "input_scale": 0.046455565840005875,
+            "filter_scale": 0.014256834983825684,
+            "output_scale": 0.21490438282489777
+          }
+        ]
+      },
+      "default_vs_generic": {
+        "output_vector_differences": 1,
+        "output_element_differences": 1,
+        "argmax_differences": 0
+      },
+      "generic_vs_single_reference": {
+        "output_vector_differences": 0,
+        "output_element_differences": 0,
+        "argmax_differences": 0
+      },
+      "generic_vs_frozen_default": {
+        "output_hash_differences": 1,
+        "argmax_differences": 0
+      },
+      "default_vs_single_reference": {
+        "output_vector_differences": 1,
+        "argmax_differences": 0
+      },
+      "full_prefix_output_vector_differences": 1,
+      "full_prefix_argmax_differences": 0,
+      "independent_reference_vs_frozen_prediction_differences": 0,
+      "boundary_case": {
+        "dataset": "shd",
+        "test_index": 1507,
+        "steps": 8,
+        "input_sha256": "036c065ee38f489e5c41a56c8be91cccdf878eb30f99b30c166da2a97f8c7b5f",
+        "first_differing_layer": "hidden",
+        "first_differing_hidden_index": 10,
+        "default_final_changed_index": 9,
+        "default_final_int8": 27,
+        "builtin_without_default_final_int8": 26,
+        "single_reference_final_int8": 26
+      },
+      "reproducible_delegate_comparison": {
+        "input_sha256": "036c065ee38f489e5c41a56c8be91cccdf878eb30f99b30c166da2a97f8c7b5f",
+        "input_fnv1a": 3654174424,
+        "input_product_scale_float32": 2.2725687813363038e-05,
+        "effective_multiplier_double": 0.00038563611300593964,
+        "multiplier_q31": 1696045561,
+        "shift": -11,
+        "default_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          27,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "builtin_without_default_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          26,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "single_reference_final": [
+          41,
+          28,
+          -16,
+          1,
+          56,
+          47,
+          -66,
+          31,
+          -10,
+          26,
+          28,
+          26,
+          26,
+          47,
+          27,
+          26,
+          -40,
+          6,
+          -60,
+          37
+        ],
+        "default_argmax": 4,
+        "builtin_without_default_argmax": 4,
+        "single_reference_argmax": 4,
+        "first_layer_differences": [
+          {
+            "hidden_index": 10,
+            "accumulator": 164663,
+            "multiplier_q31": 1696045561,
+            "shift": -11,
+            "total_shift": 42,
+            "product": 279275950210943,
+            "scaled_value": 63.49999926236319,
+            "default_int8": -64,
+            "builtin_without_default_int8": -65,
+            "single_reference_int8": -65
+          }
+        ]
+      },
+      "a2_existing_scope": "350 canonical vectors; no expanded regression scope"
+    },
+    "variable_t": "Frozen weights and raster prefixes; no retraining or firmware execution",
+    "board": "No timing, serial, flashing, or measurement"
+  },
+  "a4_subgates": {
+    "full_test_accuracy_desktop": "PASS",
+    "board_timing": "PENDING_AUTHORIZATION_AND_MEASUREMENT",
+    "variable_t_firmware": "PENDING_BUILD_AND_BOARD_VALIDATION"
+  },
+  "gate_status": {
+    "A2": "DESKTOP_EXPORT_VALIDATED_BOARD_PENDING",
+    "A3": "DESKTOP_VALIDATED_BOARD_PENDING",
+    "A4": "DESKTOP_VALIDATED_FULL_ACCURACY_AND_BOARD_PENDING",
+    "A5": "PENDING_CALIBRATION",
+    "A6": "PENDING_INDEPENDENT_IMAGES"
+  },
+  "a2_hash_chain_rebinding": {
+    "reason": "Additive A4 full-accuracy metadata in the shared Tier 2 input manifest",
+    "a2_export_rerun": false,
+    "a2_numerical_rerun": false,
+    "old_input_manifest_sha256": "21768ac930426d73564cc5a7fac39c8377bae96293427fb922e2d70048800525",
+    "new_input_manifest_sha256": "21768ac930426d73564cc5a7fac39c8377bae96293427fb922e2d70048800525",
+    "old_export_manifest_sha256": "ae3e9bf86cf0e3f55636dbfc94c67f5ceb4eefe4fac20da3fa9a7a65c0318d48",
+    "new_export_manifest_sha256": "9d78fa4d9ad812f84fe3936ed1b567568a5ea74b68e2c89fbaca5dce13fcc2b9",
+    "a2_report_sha256": "34ba55563d7c580190e5f3ce6ab3302f89714d1de204e14793e39bbb3c629035"
+  },
+  "evidence_manifest": "acceptance/tier2/a4_full_accuracy/evidence_manifest.json",
+  "limitations": [
+    "No board timing or variable-T firmware execution is claimed.",
+    "SHD/N-MNIST ANN inputs are count-derived event rates, not original pixel images.",
+    "T=4/8/16 use the frozen compile-time T=25 weights and prefix rasters; they are not retrained models.",
+    "The default XNNPACK runtime differs from the separately executed BUILTIN_WITHOUT_DEFAULT_DELEGATES generic runtime at exactly one SHD sample/T (test_index=1507, T=8; 1/9056 SHD and 1/49056 A4 cases), with zero argmax differences. Default execution produces -64 at hidden index 10 and final class-9 value 27; generic produces -65 and 26. Across all 49,056 cases the generic runtime matches the single-rounding integer reference exactly, so this is retained as a frozen default-runtime/delegate limitation, not attributed to a missing second rounding stage in A2 C/reference. No reference adjustment was made to chase XNNPACK output. A2 equivalence remains limited to its unchanged 350 canonical cases.",
+    "The default XNNPACK runtime differs from the separately executed BUILTIN_WITHOUT_DEFAULT_DELEGATES generic runtime at exactly one SHD sample/T (test_index=1507, T=8; 1/9056 SHD and 1/49056 A4 cases), with zero argmax differences. Default execution produces -64 at hidden index 10 and final class-9 value 27; generic produces -65 and 26. Across all 49,056 cases the generic runtime matches the single-rounding integer reference exactly, so this is retained as a frozen default-runtime/delegate limitation, not attributed to a missing second rounding stage in A2 C/reference. No reference adjustment was made to chase XNNPACK output. A2 equivalence remains limited to its unchanged 350 canonical cases.",
+    "The default XNNPACK runtime differs from the separately executed BUILTIN_WITHOUT_DEFAULT_DELEGATES generic runtime at exactly one SHD sample/T (test_index=1507, T=8; 1/9056 SHD and 1/49056 A4 cases), with zero argmax differences. Default execution produces -64 at hidden index 10 and final class-9 value 27; generic produces -65 and 26. Across all 49,056 cases the generic runtime matches the single-rounding integer reference exactly, so this is retained as a frozen default-runtime/delegate limitation, not attributed to a missing second rounding stage in A2 C/reference. No reference adjustment was made to chase XNNPACK output. A2 equivalence remains limited to its unchanged 350 canonical cases.",
+    "The default XNNPACK runtime differs from the separately executed BUILTIN_WITHOUT_DEFAULT_DELEGATES generic runtime at exactly one SHD sample/T (test_index=1507, T=8; 1/9056 SHD and 1/49056 A4 cases), with zero argmax differences. Default execution produces -64 at hidden index 10 and final class-9 value 27; generic produces -65 and 26. Across all 49,056 cases the generic runtime matches the single-rounding integer reference exactly, so this is retained as a frozen default-runtime/delegate limitation, not attributed to a missing second rounding stage in A2 C/reference. No reference adjustment was made to chase XNNPACK output. A2 equivalence remains limited to its unchanged 350 canonical cases.",
+    "The installed runtime is TensorFlow 2.21.0 despite the frozen artifact label 2.20. The runtime identity uses the version, Interpreter/AUTO/one-thread settings, and controlled XNNPACK creation log; it does not claim a public delegate-list inspection. The generic scalar path is verified against official single q31 product rounding; only the default XNNPACK boundary path remains unresolved. Phase 1 frozen artifacts were not rewritten."
+  ],
+  "board_access": "NONE"
+}

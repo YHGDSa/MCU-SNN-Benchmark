@@ -1,0 +1,10 @@
+{
+  "dataset": "nmnist",
+  "engine": "C",
+  "purpose": "standalone resource image; one engine only",
+  "elf": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_nmnist_c\\stm32_a6.elf",
+  "bin": "acceptance\\tier2\\a5_a6_prep\\board_runs_2026-11-26\\stm32\\a6_nmnist_c\\stm32_a6.bin",
+  "binary_bytes": 294720,
+  "binary_sha256": "b5affdcf20c48f6d5f5d4c7cf6976cdbb6dab502e3e4d26616e937e20cd6ac45",
+  "elf_sha256": "5ba358e4bf3b168e582d9e7f6c68e019b3ce6b157ca1615652fd2f935fd390be"
+}
